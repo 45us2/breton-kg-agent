@@ -43,11 +43,21 @@ def traces(n):
     return [[d["form"], ", ".join(d["candidates"] or []), d["choice"], d["accepted"]] for d in map(json.loads, lines)]
 
 
+def recorded(word):
+    """Last run of the ReAct agent on this word in the logs, if any."""
+    path = f"{LOG}/react_{DEFAULT}.jsonl"
+    runs = map(json.loads, open(path, encoding="utf-8")) if os.path.exists(path) else []
+    return next(((r["lemma"], r["steps"], r["sentence"]) for r in reversed(list(runs)) if norm(r["word"]) == norm(word)), None)
+
+
 def watch(word, sentence):
     try:
         lemma, steps = solve_all([(word.strip(), sentence or word)])[0]
-    except SystemExit as e:
-        raise gr.Error(str(e))
+    except SystemExit as e:                      # no key or no credit: show a recorded run instead
+        if not (past := recorded(word.strip())):
+            raise gr.Error(str(e))
+        lemma, steps, seen_in = past
+        gr.Info(f"{e} Showing a recorded run, for the sentence: {seen_in}")
     return lemma, [[n, s.get("thought", ""), s.get("tool", "(answer)"),
                     json.dumps(s.get("args", s.get("lemma", "")), ensure_ascii=False), s.get("observation", "")]
                    for n, s in enumerate(steps, 1)]
@@ -63,8 +73,9 @@ with gr.Blocks(title="Breton morphological KG") as demo:
         w = gr.Textbox(label="Word", value="gontadenn")
         ws = gr.Textbox(label="Sentence", value="Lennet he devoa ur gontadenn d'he bugel")
         wl = gr.Textbox(label="Lemma")
-        wt = gr.Dataframe(headers=["step", "thought", "tool", "arguments", "observation"], wrap=True)
-        gr.Button("Run the agent (needs an API key)").click(watch, [w, ws], [wl, wt])
+        wt = gr.Dataframe(headers=["step", "thought", "tool", "arguments", "observation"], wrap=True,
+                          column_widths=["8%", "30%", "14%", "18%", "30%"])
+        gr.Button("Run the agent (without an API key: recorded runs, e.g. gontadenn, gompren, ket)").click(watch, [w, ws], [wl, wt])
     with gr.Tab("Explore the graph"):
         l = gr.Textbox(label="Lemma", value="bezañ")
         o2 = gr.Dataframe(headers=["form", "rule", "origin"])

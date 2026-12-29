@@ -25,7 +25,7 @@ The data is included: UD_Breton-KEB (`data/br_keb-ud-test.conllu`) and 3,000 Bre
 ## Try it without an API key
 
 ```bash
-python -m bkg.app                                     # web interface: http://localhost:7860
+python -m bkg.app                                     # web interface: http://localhost:7860 (the agent tab replays recorded runs)
 python -m bkg.evaluate --system rules --split test    # agent graph alone: 82.3%
 python -m bkg.analyse                                 # error types, confidence intervals, precision of the links
 ```

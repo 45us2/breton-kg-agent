@@ -1,0 +1,7 @@
+# secrets: never commit
+.env
+
+__pycache__/
+.vscode/
+
+# kept on purpose: data/ (corpus, gold data, agent graphs), logs/ (traces), results/ (scores)

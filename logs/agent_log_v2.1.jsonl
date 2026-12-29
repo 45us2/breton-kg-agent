@@ -1,0 +1,309 @@
+{"form": "evit", "candidates": ["evitañ", "evañ", "evezh", "ev"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "bet", "candidates": ["pet"], "choice": "bezañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "komzet", "candidates": ["komz", "gomz", "gomzet"], "choice": "komz", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "ket", "candidates": ["get"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "d'an", "candidates": ["d'al"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "met", "candidates": ["metal"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "implijet", "candidates": ["implij", "implijout", "implijetañ", "implijañ"], "choice": "implijout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "unan", "candidates": ["un", "unaniñ"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "savet", "candidates": ["sav"], "choice": "sevel", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "unanet", "candidates": ["unan", "unaniñ"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "bras", "candidates": ["brasañ", "br", "pr"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "anvet", "candidates": ["anv"], "choice": "anv", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "lakaet", "candidates": ["lakaat", "laka"], "choice": "lakaat", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "reas", "candidates": ["re", "reiñ", "real"], "choice": "reiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "get", "candidates": ["ket"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "bihan", "candidates": ["bihanañ"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "skrivet", "candidates": ["skrivañ", "skriv", "skriviñ"], "choice": "skrivañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kavet", "candidates": ["kavout", "gav", "gavout", "kav"], "choice": "kavout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "nemet", "candidates": ["nemetañ"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "krouet", "candidates": ["krouiñ", "grouiñ", "grou"], "choice": "krouiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "jean", "candidates": ["je"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "ebet", "candidates": ["eb"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "dindan", "candidates": ["dindanañ"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "embannet", "candidates": ["embann"], "choice": "embann", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "alaman", "candidates": ["alam"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "kement", "candidates": ["gement", "kemal"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "lavaret", "candidates": ["lavar", "lavarout"], "choice": "lavar", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "vont", "candidates": ["mont", "bont"], "choice": "mont", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "roet", "candidates": ["ro"], "choice": "reiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "vras", "candidates": ["bras", "vrasañ", "brasañ", "br"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "roman", "candidates": ["rom"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "kaset", "candidates": ["kas", "gas"], "choice": "kas", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gwelet", "candidates": ["gwelout", "gwel"], "choice": "gwelout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "renket", "candidates": ["renk", "renkañ"], "choice": "renkañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "italian", "candidates": ["italiat"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "eget", "candidates": ["egetañ", "eg"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "anavezet", "candidates": ["anavezout", "anavezetañ", "anavez"], "choice": "anavezout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "lazhet", "candidates": ["lazhañ", "lazh"], "choice": "lazhañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "distaget", "candidates": ["distag", "distagañ"], "choice": "distagañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "ganet", "candidates": ["kan", "kanet", "kanañ", "gan"], "choice": "ganet", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "degemeret", "candidates": ["degemer", "tegemer"], "choice": "degemer", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "diazezet", "candidates": ["diazez", "diazezañ"], "choice": "diazezañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "tapet", "candidates": ["tapout", "tap", "dap", "dapout"], "choice": "tapout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dilennet", "candidates": ["dilenn"], "choice": "dilenn", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kent", "candidates": ["kentañ", "gentañ", "gent"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "lâret", "candidates": ["lâr"], "choice": "lâr", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "brudet", "candidates": ["brud", "brudetañ", "brudañ"], "choice": "brudañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "levezonet", "candidates": ["levezon", "levezoniñ"], "choice": "levezoniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kuit", "candidates": ["ku"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "ijinet", "candidates": ["ijinañ", "ijin"], "choice": "ijinañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "isrannet", "candidates": ["isrannañ"], "choice": "isrannañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "diwan", "candidates": ["diwezh", "diwanañ", "diw"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "diorroet", "candidates": ["diorroiñ"], "choice": "diorroiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "tan", "candidates": ["dan", "danat"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "teuas", "candidates": ["teu", "deu", "deuas"], "choice": "teu", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "japan", "candidates": ["japanat"], "choice": "japanat", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "merket", "candidates": ["merkañ", "merk"], "choice": "merkañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "troet", "candidates": ["dro", "tro"], "choice": "troiñ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "sellet", "candidates": ["sell", "sellout"], "choice": "sellet", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "kemeret", "candidates": ["kemer", "gemer"], "choice": "kemer", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "sinet", "candidates": ["sin", "sinañ", "sinat"], "choice": "sinañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "liammet", "candidates": ["liamm", "liammañ"], "choice": "liammañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kas", "candidates": ["gas"], "choice": "kas", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "aozet", "candidates": ["aozañ"], "choice": "aozañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "alan", "candidates": ["al"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "dalc'het", "candidates": ["dalc'h", "talc'h"], "choice": "dalc'h", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "aloubet", "candidates": ["aloubiñ", "aloub"], "choice": "aloubiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "renet", "candidates": ["ren"], "choice": "ren", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "unvan", "candidates": ["unvaniñ", "unvezh"], "choice": "unvaniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "rannet", "candidates": ["rann", "rannañ"], "choice": "rannañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "staliet", "candidates": ["staliañ"], "choice": "staliañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "tont", "candidates": ["dont"], "choice": "tont", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "chomet", "candidates": ["chom"], "choice": "chom", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "savas", "candidates": ["sav"], "choice": "sevel", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kan", "candidates": ["kanañ", "gan", "ganañ", "kaniñ"], "choice": "kanañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "lesanvet", "candidates": ["lesanv"], "choice": "lesanvet", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "klasket", "candidates": ["klask", "glask"], "choice": "klask", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "digoret", "candidates": ["digor"], "choice": "digor", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "tibet", "candidates": ["tibetat", "dibet"], "choice": "dibet", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kinniget", "candidates": ["kinnig", "ginnig"], "choice": "kinnig", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "degaset", "candidates": ["degas", "tegas"], "choice": "degas", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "pont", "candidates": ["bont"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "desket", "candidates": ["deskiñ", "teskiñ"], "choice": "deskiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "skignet", "candidates": ["skignañ", "skign"], "choice": "skignañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "tennet", "candidates": ["denn", "tennañ", "tenn", "dennañ"], "choice": "tennañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "zeuas", "candidates": ["teu", "teuas", "zeu", "deu"], "choice": "teu", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "ugent", "candidates": ["ug"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "plas", "candidates": ["bl", "blas", "plasañ"], "choice": "plasañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "tredan", "candidates": ["dredan"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "vihan", "candidates": ["bihan", "bihanañ", "vihanañ"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "gas", "candidates": ["kas"], "choice": "kas", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "buan", "candidates": ["bu"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "staget", "candidates": ["stag", "stagañ"], "choice": "stagañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kroget", "candidates": ["krog", "grog"], "choice": "kregiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "mervent", "candidates": ["merval"], "choice": "mervel", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kont", "candidates": ["kontañ", "gont", "gontañ"], "choice": "kontañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "keit", "candidates": ["ke", "keal", "ge", "keitat"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "marvet", "candidates": ["marv"], "choice": "marv", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "bennaket", "candidates": ["bennak"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "enrollet", "candidates": ["enrollañ", "enrolliñ", "enroll"], "choice": "enrollañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gounezet", "candidates": ["gounez"], "choice": "gounezout", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "studiet", "candidates": ["studi", "studiañ", "studial"], "choice": "studiñ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "bodet", "candidates": ["bodañ", "bod", "pod"], "choice": "bodañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kemmet", "candidates": ["kemm", "kemmañ", "gemm", "gemmañ"], "choice": "kemmañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "divizet", "candidates": ["divizout", "diviz", "tiviz"], "choice": "divizout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hellfe", "candidates": ["c'hell", "gellout", "gell"], "choice": "gallout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "saint", "candidates": ["saout", "sa"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "tizhet", "candidates": ["tizhout", "tizh", "dizhout", "dizh"], "choice": "dizhout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "c'han", "candidates": ["kan", "c'h", "kanañ", "gan"], "choice": "c'han", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "meneget", "candidates": ["menegiñ", "meneg"], "choice": "menegiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "ledan", "candidates": ["led", "ledañ", "ledanañ"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "indian", "candidates": ["indiat"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "boas", "candidates": ["boasañ", "boat", "bo", "po"], "choice": "boa", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "foran", "candidates": ["for", "por"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "gwerzhet", "candidates": ["gwerzhañ", "gwerzh"], "choice": "gwerzhañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gevret", "candidates": ["kevrat", "gevrat"], "choice": "kevrat", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gouestlet", "candidates": ["gouestlañ"], "choice": "gouestlañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "lidet", "candidates": ["lid", "lidañ"], "choice": "lidañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "klevet", "candidates": ["glevet", "glevout", "glev", "klev"], "choice": "klevout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dremenet", "candidates": ["tremen", "dremen", "tremenet"], "choice": "dremen", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kanet", "candidates": ["ganet", "kan", "kanañ", "gan"], "choice": "kanañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "poent", "candidates": ["boent", "po", "boat", "bo"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "treuzlizherennet", "candidates": ["treuzlizherennañ"], "choice": "treuzlizherennañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "displeget", "candidates": ["displegañ"], "choice": "displegañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dizoloet", "candidates": ["tizolo"], "choice": "dizolo", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "kelennet", "candidates": ["kelenn", "gelenn"], "choice": "kelenn", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "zont", "candidates": ["dont", "tont"], "choice": "dont", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "disklêriet", "candidates": ["disklêriañ"], "choice": "disklêriañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kollet", "candidates": ["koll", "goll"], "choice": "koll", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "lec'hiet", "candidates": ["lec'hiañ"], "choice": "lec'hiañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "difennet", "candidates": ["difenn", "tifenn"], "choice": "difenn", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "termenet", "candidates": ["termen", "dermen", "termeniñ", "dermeniñ"], "choice": "termeniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "krogas", "candidates": ["krog", "grog", "grogas"], "choice": "krogat", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "varvas", "candidates": ["marv", "varv", "barv"], "choice": "marvout", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "harzet", "candidates": ["harz"], "choice": "harzañ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "heuliet", "candidates": ["heuliañ"], "choice": "heuliañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gwan", "candidates": ["gw", "gwezh"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "dibabet", "candidates": ["dibab"], "choice": "dibab", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "nac'het", "candidates": ["nac'hañ", "nac'h"], "choice": "nac'hañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "tremenet", "candidates": ["tremen", "dremenet", "dremen"], "choice": "tremen", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "produet", "candidates": ["produiñ", "produ", "broduiñ", "brodu"], "choice": "produiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hoariet", "candidates": ["c'hoari"], "choice": "c'hoari", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "van", "candidates": ["man", "ban"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "dilezet", "candidates": ["dilez"], "choice": "dilez", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "miret", "candidates": ["mirout", "mir"], "choice": "mirout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "chomas", "candidates": ["chom"], "choice": "chom", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "glas", "candidates": ["klas"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "dieubet", "candidates": ["dieub", "dieubiñ"], "choice": "dieubiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "roas", "candidates": ["ro"], "choice": "reiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "fuzuilhet", "candidates": ["fuzuilh"], "choice": "fuzuilhañ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "mouezhiet", "candidates": ["mouezhiañ"], "choice": "mouezhiañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "skarzhet", "candidates": ["skarzhañ"], "choice": "skarzhañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "yeas", "candidates": ["ye"], "choice": "ya", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "welet", "candidates": ["gwelet", "wel", "gwelout", "welout"], "choice": "gwelet", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "distrujet", "candidates": ["distruj", "distrujañ"], "choice": "distrujañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "aotreet", "candidates": ["aotre"], "choice": "aotren", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "treset", "candidates": ["dres", "tres", "dresañ", "tresañ"], "choice": "tresañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kafe", "candidates": ["kaout", "gaout", "ka", "ga"], "choice": "kaout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hoarvezet", "candidates": ["c'hoarvez", "c'hoarvezout"], "choice": "c'hoarvezout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dastumet", "candidates": ["dastum"], "choice": "dastum", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "rejont", "candidates": ["re", "reiñ", "real"], "choice": "reiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "lakaas", "candidates": ["lakaat", "laka"], "choice": "lakaat", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "ouzhpennet", "candidates": ["ouzhpenn", "ouzhpennañ"], "choice": "ouzhpennañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "karget", "candidates": ["garg", "karg"], "choice": "kargañ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "german", "candidates": ["kerman"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "gounit", "candidates": ["koun", "goun"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "diskouezet", "candidates": ["diskouez", "tiskouez"], "choice": "diskouez", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dije", "candidates": ["ti", "di", "dial"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hellont", "candidates": ["c'hell", "gellout", "gell"], "choice": "c'hallout", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "rediet", "candidates": ["rediañ"], "choice": "rediañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "berzet", "candidates": ["berz"], "choice": "berzañ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "adsavet", "candidates": ["adsav"], "choice": "adsav", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "mesket", "candidates": ["mesk", "meskañ"], "choice": "meskañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "degas", "candidates": ["tegas"], "choice": "tegas", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kondaonet", "candidates": ["kondaoniñ"], "choice": "kondaoniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "meret", "candidates": ["merañ", "mer"], "choice": "merañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hafe", "candidates": ["kaout", "gaout", "kafe", "ka"], "choice": "kaout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "cheñchet", "candidates": ["cheñch"], "choice": "cheñch", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "voent", "candidates": ["vo", "voal", "moal", "mo"], "choice": "bezañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "komprenet", "candidates": ["kompren", "gompren"], "choice": "kompren", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dispartiet", "candidates": ["disparti", "dispartiañ"], "choice": "dispartiañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "trec'het", "candidates": ["trec'h", "drec'h", "trec'hiñ"], "choice": "trec'hiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kontet", "candidates": ["kont", "kontañ", "gont", "gontañ"], "choice": "kontañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "goulennet", "candidates": ["goulenn"], "choice": "goulenn", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "treuzkas", "candidates": ["dreuzkas"], "choice": "treuzkas", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "votet", "candidates": ["votiñ", "vot", "mot"], "choice": "votiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "sevenet", "candidates": ["seveniñ", "seven"], "choice": "seveniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "stummet", "candidates": ["stumm", "stummañ"], "choice": "stummañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "vezent", "candidates": ["vez", "bezañ", "vezañ", "bez"], "choice": "bezañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "moullet", "candidates": ["moullañ", "moull"], "choice": "moullañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dan", "candidates": ["tan", "danat"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "dinan", "candidates": ["din", "tin"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "enoret", "candidates": ["enor", "enoriñ"], "choice": "enoriñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "serret", "candidates": ["serriñ", "serr"], "choice": "serriñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "fet", "candidates": ["pet"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "enklozet", "candidates": ["enklozañ"], "choice": "enklozañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "goloet", "candidates": ["golo"], "choice": "goliñ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hlas", "candidates": ["glas", "klas"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "blas", "candidates": ["bl", "plas", "plasañ"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "drouklazhet", "candidates": ["drouklazhañ"], "choice": "drouklazhañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "taget", "candidates": ["tagañ", "dagañ", "dag", "tag"], "choice": "tagañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "deskrivet", "candidates": ["deskrivañ", "teskrivañ"], "choice": "deskrivañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "prenet", "candidates": ["prenañ", "brenañ", "bren"], "choice": "prenañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "harpet", "candidates": ["harp", "harpañ"], "choice": "harpañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "barnet", "candidates": ["barn", "barnañ"], "choice": "barnañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "brian", "candidates": ["pri", "bri"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "gronnet", "candidates": ["gronnañ"], "choice": "gronnañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "daet", "candidates": ["da", "ta"], "choice": "dont", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "adkavet", "candidates": ["adkavout", "adkav"], "choice": "adkavout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "zegas", "candidates": ["degas", "tegas"], "choice": "degas", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "petit", "candidates": ["bet", "pet"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "treuzkaset", "candidates": ["treuzkas", "dreuzkas"], "choice": "treuzkas", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kalet", "candidates": ["galet", "gal"], "choice": "kalet", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "awenet", "candidates": ["awen"], "choice": "awen", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "diskan", "candidates": ["disk"], "choice": "diskan", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "liban", "candidates": ["libanat"], "choice": "liban", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "kendalc'het", "candidates": ["kendalc'h", "gendalc'h"], "choice": "kendalc'h", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "diskaret", "candidates": ["diskar"], "choice": "diskar", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "taolennet", "candidates": ["daolenn", "taolenn", "taolennañ", "taolenniñ"], "choice": "taolenniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "sikouret", "candidates": ["sikour"], "choice": "sikour", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "tamallet", "candidates": ["tamall", "damall"], "choice": "tamall", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "aroueziet", "candidates": ["aroueziañ"], "choice": "aroueziañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "astennet", "candidates": ["astenn"], "choice": "astenn", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "amprestet", "candidates": ["amprestiñ"], "choice": "amprestiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kreñvaet", "candidates": ["kreñvaat", "greñvaat"], "choice": "kreñvaat", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "pas", "candidates": ["bas"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "deveret", "candidates": ["dever"], "choice": "dever", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "notet", "candidates": ["not", "notiñ"], "choice": "notiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "sent", "candidates": ["sentiñ"], "choice": "sentiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "enebet", "candidates": ["enebiñ", "eneb"], "choice": "enebiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "diaezet", "candidates": ["diaez"], "choice": "diaez", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "embannas", "candidates": ["embann"], "choice": "embann", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "muntret", "candidates": ["muntr"], "choice": "muntr", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "pouezet", "candidates": ["bouez", "pouez", "pouezañ"], "choice": "pouezañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "urzhiet", "candidates": ["urzhiañ"], "choice": "urzhiañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "badezet", "candidates": ["badez"], "choice": "badez", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "juan", "candidates": ["ju"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "diskwelet", "candidates": ["diskwel", "tiskwel"], "choice": "diskwel", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "techet", "candidates": ["dech"], "choice": "techañ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "gemeras", "candidates": ["kemer", "gemer", "kemeras"], "choice": "kemer", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gavas", "candidates": ["kavout", "gav", "gavout", "kav"], "choice": "kavout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "torret", "candidates": ["torr"], "choice": "torr", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "notennet", "candidates": ["notenn", "notenniñ"], "choice": "notenniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dibennet", "candidates": ["dibenn"], "choice": "dibennañ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "pedet", "candidates": ["bed", "pediñ", "bediñ"], "choice": "pediñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "republikan", "candidates": ["republik"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "divent", "candidates": ["div"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "soñjet", "candidates": ["soñj", "soñjal"], "choice": "soñjal", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "debret", "candidates": ["debriñ", "tebriñ"], "choice": "debriñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gwarezet", "candidates": ["gwareziñ", "gwarez"], "choice": "gwareziñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "skrivas", "candidates": ["skrivañ", "skriv", "skriviñ"], "choice": "skrivañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "lezet", "candidates": ["lez"], "choice": "lezel", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gan", "candidates": ["kan", "kanañ", "ganañ", "kaniñ"], "choice": "ganañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "sellit", "candidates": ["sell", "sellout"], "choice": "sellout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "lennet", "candidates": ["lenn"], "choice": "lenn", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "priziet", "candidates": ["priziañ"], "choice": "priziañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "viet", "candidates": ["vi", "mi", "bi"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "lituanian", "candidates": ["lituaniat"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "echuet", "candidates": ["echu", "echuiñ"], "choice": "echuiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gont", "candidates": ["kont", "kontañ", "gontañ"], "choice": "kontañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "armet", "candidates": ["arm", "armezh"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "flas", "candidates": ["plas", "plasañ"], "choice": "plas", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "sonet", "candidates": ["son", "soniñ"], "choice": "soniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "loc'het", "candidates": ["loc'hañ", "loc'h"], "choice": "loc'hañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "pleustret", "candidates": ["pleustr", "pleustriñ", "bleustriñ"], "choice": "pleustriñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "muzulman", "candidates": ["muzulmat"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "broudet", "candidates": ["broudañ"], "choice": "broudañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kadarnaet", "candidates": ["gadarna", "kadarnaat"], "choice": "kadarnaat", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "galvet", "candidates": ["galv"], "choice": "galv", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hallfe", "candidates": ["c'hall", "gall", "gallout"], "choice": "gallout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "dimezet", "candidates": ["dimeziñ"], "choice": "dimeziñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "fardet", "candidates": ["fardañ"], "choice": "fardañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "paeet", "candidates": ["bae", "baeañ", "paeañ"], "choice": "paeañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "konan", "candidates": ["kon"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "tegas", "candidates": ["degas"], "choice": "degas", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "skoet", "candidates": ["sko"], "choice": "skoañ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "pet", "candidates": ["bet"], "choice": "bezañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kenaozet", "candidates": ["kenaozañ"], "choice": "kenaozañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "gerent", "candidates": ["ger", "ker", "kerent"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hresian", "candidates": ["gresian"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "boan", "candidates": ["poan", "boat", "bo", "po"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "unvanet", "candidates": ["unvan", "unvaniñ"], "choice": "unvaniñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kaozeet", "candidates": ["kaozeal", "gaozeal"], "choice": "kaozeal", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kemeras", "candidates": ["kemer", "gemer", "gemeras"], "choice": "kemer", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "adembannet", "candidates": ["adembann"], "choice": "adembanniñ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "jedet", "candidates": ["jediñ"], "choice": "jediñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "labouret", "candidates": ["labour", "labourat"], "choice": "labouriñ", "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "ranket", "candidates": ["rank", "rankout"], "choice": "rankout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "soñje", "candidates": ["soñj", "soñjal"], "choice": "soñjal", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "vent", "candidates": ["ment", "bent"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "troc'het", "candidates": ["troc'h", "troc'hañ", "droc'h"], "choice": "troc'hañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "preizhet", "candidates": ["breizh", "breizhat", "preizhañ", "breizhañ"], "choice": "preizhañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "treuzet", "candidates": ["dreuz", "treuziñ", "dreuziñ", "treuz"], "choice": "treuziñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "c'hallont", "candidates": ["c'hall", "gall", "gallout"], "choice": "gallout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "divodet", "candidates": ["divodañ"], "choice": "divodañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "norman", "candidates": ["normal", "norm"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "khan", "candidates": ["ghat"], "choice": null, "accepted": false, "model": "qwen/qwen3.8-27b"}
+{"form": "deomp", "candidates": ["de", "te"], "choice": "dont", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "bevet", "candidates": ["bev", "bevañ"], "choice": "bevañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kresket", "candidates": ["gresk", "kreskiñ", "kresk", "greskiñ"], "choice": "kreskiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "prouet", "candidates": ["prouiñ", "brouiñ"], "choice": "prouiñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "paket", "candidates": ["pakañ", "bak", "pak", "bakañ"], "choice": "pakañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "livet", "candidates": ["liv", "livañ"], "choice": "livañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "glevet", "candidates": ["klevet", "glevout", "glev", "klev"], "choice": "klevout", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "sachet", "candidates": ["sach", "sachañ"], "choice": "sachañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "kredet", "candidates": ["krediñ", "gred", "grediñ", "kred"], "choice": "krediñ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "erlec'hiet", "candidates": ["erlec'hiañ"], "choice": "erlec'hiañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "vrudet", "candidates": ["brudet", "brud", "brudetañ", "vrudetañ"], "choice": "brudetañ", "accepted": true, "model": "qwen/qwen3.8-27b"}
+{"form": "skrapet", "candidates": ["skrapañ"], "choice": "skrapañ", "accepted": true, "model": "qwen/qwen3.8-27b"}

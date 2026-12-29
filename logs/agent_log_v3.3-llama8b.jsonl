@@ -1,0 +1,1212 @@
+{"form": "yezhoù", "candidates": ["yezh"], "choice": "yezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stadoù", "candidates": ["stad"], "choice": "stad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "naoned", "candidates": ["naon"], "choice": "naon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "deroù", "candidates": ["der", "ter"], "choice": "der", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lizherennoù", "candidates": ["lizherenn"], "choice": "lizherenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vogalennoù", "candidates": ["vogalenn"], "choice": "vogalenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "wechoù", "candidates": ["wech", "gwech"], "choice": "wech", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skolioù", "candidates": ["skol"], "choice": "skol", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "strolladoù", "candidates": ["strollad"], "choice": "strollad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rannyezhoù", "candidates": ["rannyezh"], "choice": "rannyezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aodoù", "candidates": ["aod"], "choice": "aod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lec'hioù", "candidates": ["lec'h"], "choice": "lec'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "anvioù", "candidates": ["anv"], "choice": "anv", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "soudarded", "candidates": ["soudard"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "levrioù", "candidates": ["levr"], "choice": "levr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hoarioù", "candidates": ["c'hoar", "koar", "c'hoari"], "choice": "c'hoar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "reolennoù", "candidates": ["reolenn"], "choice": "reolenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "harzoù", "candidates": ["harz"], "choice": "harz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skridoù", "candidates": ["skrid"], "choice": "skrid", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skiantoù", "candidates": ["skiant"], "choice": "skiant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "darempredoù", "candidates": ["darempred"], "choice": "darempred", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "elfennoù", "candidates": ["elfenn"], "choice": "elfenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hentoù", "candidates": ["hent"], "choice": "hent", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "niveroù", "candidates": ["niver"], "choice": "niver", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stummoù", "candidates": ["stumm"], "choice": "stumm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "liammoù", "candidates": ["liamm"], "choice": "liamm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sonioù", "candidates": ["son"], "choice": "son", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skeudennoù", "candidates": ["skeudenn"], "choice": "skeudenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "maloù", "candidates": ["mal"], "choice": "mal", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "loened", "candidates": ["loen"], "choice": "loen", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lezennoù", "candidates": ["lezenn"], "choice": "lezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sonennoù", "candidates": ["sonenn"], "choice": "sonenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "franked", "candidates": ["frank"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "romaned", "candidates": ["roman"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lennoù", "candidates": ["lenn"], "choice": "lenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "broadoù", "candidates": ["broad"], "choice": "broad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sifroù", "candidates": ["sifr"], "choice": "sifr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skrivagnerien", "candidates": ["skrivagner"], "choice": "skrivagner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "embregerezhioù", "candidates": ["embregerezh"], "choice": "embregerezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "boued", "candidates": ["pou"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oberennoù", "candidates": ["oberenn"], "choice": "oberenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "verboù", "candidates": ["verb"], "choice": "verb", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arzourien", "candidates": ["arzour"], "choice": "arzour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "testennoù", "candidates": ["testenn", "destenn"], "choice": "testenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hensonennoù", "candidates": ["c'hensonenn", "gensonenn", "kensonenn"], "choice": "kensonenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ilizoù", "candidates": ["iliz"], "choice": "iliz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "brezelioù", "candidates": ["brezel"], "choice": "brezel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aferioù", "candidates": ["afer"], "choice": "afer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arabed", "candidates": ["arab"], "choice": "arab", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lidoù", "candidates": ["lid"], "choice": "lid", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arouezennoù", "candidates": ["arouezenn"], "choice": "arouezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "takadoù", "candidates": ["takad", "dakad"], "choice": "takad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "amzerioù", "candidates": ["amzer"], "choice": "amzer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stêrioù", "candidates": ["stêr"], "choice": "stêr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tonennoù", "candidates": ["tonenn", "donenn"], "choice": "tonenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "servijoù", "candidates": ["servij"], "choice": "servij", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arzoù", "candidates": ["arz"], "choice": "arz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "merc'hed", "candidates": ["merc'h"], "choice": "merc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "alamaned", "candidates": ["alaman"], "choice": "alaman", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "roudoù", "candidates": ["roud"], "choice": "roud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "atomoù", "candidates": ["atom"], "choice": "atom", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "yuzevien", "candidates": ["yuzev"], "choice": "yuzev", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vretoned", "candidates": ["breton"], "choice": "breton", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "wezhioù", "candidates": ["wezh", "gwezh"], "choice": "wezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gristenien", "candidates": ["gristen", "kristen"], "choice": "gristen", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hompezennoù", "candidates": ["gompezenn", "kompezenn"], "choice": "gompezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "frazennoù", "candidates": ["frazenn"], "choice": "frazenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nerzhioù", "candidates": ["nerzh"], "choice": "nerzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "studioù", "candidates": ["studi"], "choice": "studi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "elektronoù", "candidates": ["elektron"], "choice": "elektron", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "familhoù", "candidates": ["familh"], "choice": "familh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tudennoù", "candidates": ["tudenn", "dudenn"], "choice": "tudenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sinoù", "candidates": ["sin"], "choice": "sin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "taboulinoù", "candidates": ["taboulin", "daboulin"], "choice": "taboulin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "labourioù", "candidates": ["labour"], "choice": "labour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "reoù", "candidates": ["re"], "choice": "re", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "filmoù", "candidates": ["film"], "choice": "film", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "darvoudoù", "candidates": ["darvoud"], "choice": "darvoud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "armeoù", "candidates": ["arme"], "choice": "arme", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skouerioù", "candidates": ["skouer"], "choice": "skouer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "embannadurioù", "candidates": ["embannadur"], "choice": "embannadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "spesadoù", "candidates": ["spesad"], "choice": "spesad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "saksoned", "candidates": ["sakson"], "choice": "sakson", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "abadennoù", "candidates": ["abadenn"], "choice": "abadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "laboused", "candidates": ["labous"], "choice": "labous", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dilennadegoù", "candidates": ["dilennadeg"], "choice": "dilennadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rannvroioù", "candidates": ["rannvro"], "choice": "rannvro", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sened", "candidates": ["sen"], "choice": "sen", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arouezioù", "candidates": ["arouez"], "choice": "arouez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bronneged", "candidates": ["bronneg"], "choice": "bronneg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "barzhonegoù", "candidates": ["barzhoneg"], "choice": "barzhoneg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oberoù", "candidates": ["ober"], "choice": "ober", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sonadegoù", "candidates": ["sonadeg"], "choice": "sonadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "savadurioù", "candidates": ["savadur"], "choice": "savadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "troioù", "candidates": ["tro", "dro"], "choice": "tro", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tezennoù", "candidates": ["tezenn", "dezenn"], "choice": "tezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "meuriadoù", "candidates": ["meuriad"], "choice": "meuriad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "frammoù", "candidates": ["framm"], "choice": "framm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sonerien", "candidates": ["soner"], "choice": "soner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "relijionoù", "candidates": ["relijion"], "choice": "relijion", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "roadennoù", "candidates": ["roadenn"], "choice": "roadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "geriadurioù", "candidates": ["geriadur"], "choice": "geriadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "impalaerien", "candidates": ["impalaer"], "choice": "impalaer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "labourerien", "candidates": ["labourer"], "choice": "labourer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bevennoù", "candidates": ["bevenn"], "choice": "bevenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "armoù", "candidates": ["arm"], "choice": "arm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bannoù", "candidates": ["bann"], "choice": "bann", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "reizhiadoù", "candidates": ["reizhiad"], "choice": "reizhiad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "notennoù", "candidates": ["notenn"], "choice": "notenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hoarierien", "candidates": ["c'hoarier"], "choice": "c'hoarier", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "neutronoù", "candidates": ["neutron"], "choice": "neutron", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "silabennoù", "candidates": ["silabenn"], "choice": "silabenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "luskadoù", "candidates": ["luskad"], "choice": "luskad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "abegoù", "candidates": ["abeg"], "choice": "abeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enklaskoù", "candidates": ["enklask"], "choice": "enklask", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "drammoù", "candidates": ["dramm"], "choice": "dramm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "izotopoù", "candidates": ["izotop"], "choice": "izotop", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rouaned", "candidates": ["rouan"], "choice": "rouan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "proviñsoù", "candidates": ["proviñs", "broviñs"], "choice": "proviñs", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "departamantoù", "candidates": ["departamant"], "choice": "departamant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bled", "candidates": ["bl"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mizioù", "candidates": ["miz"], "choice": "miz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "profed", "candidates": ["prof"], "choice": "prof", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dourioù", "candidates": ["dour", "tour"], "choice": "dour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "politikerezhioù", "candidates": ["politikerezh", "bolitikerezh"], "choice": "politikerezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "amprevaned", "candidates": ["amprevan"], "choice": "amprevan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skinoù", "candidates": ["skin"], "choice": "skin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "duged", "candidates": ["dug", "tug"], "choice": "dug", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "titouroù", "candidates": ["titour", "ditour"], "choice": "titour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ditouroù", "candidates": ["ditour", "titour"], "choice": "ditour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pozioù", "candidates": ["poz", "boz"], "choice": "poz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "obererezhioù", "candidates": ["obererezh"], "choice": "obererezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "roueed", "candidates": ["roue"], "choice": "roue", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "luc'hskeudennoù", "candidates": ["luc'hskeudenn"], "choice": "luc'hskeudenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pennadurezhioù", "candidates": ["pennadurezh"], "choice": "pennadurezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hieroglifoù", "candidates": ["hieroglif"], "choice": "hieroglif", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emglevioù", "candidates": ["emglev"], "choice": "emglev", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eured", "candidates": ["eur"], "choice": "eur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bezioù", "candidates": ["bez"], "choice": "bez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "produioù", "candidates": ["produ", "brodu"], "choice": "produ", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bagadoù", "candidates": ["bagad"], "choice": "bagad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "renerien", "candidates": ["rener"], "choice": "rener", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "albomoù", "candidates": ["albom"], "choice": "albom", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "festoù", "candidates": ["fest"], "choice": "fest", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "alpoù", "candidates": ["alp"], "choice": "alp", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "strivoù", "candidates": ["striv"], "choice": "striv", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "maouezed", "candidates": ["maouez"], "choice": "maouez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sistemoù", "candidates": ["sistem"], "choice": "sistem", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "reed", "candidates": ["re"], "choice": "re", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nazied", "candidates": ["nazi"], "choice": "nazi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "roumaned", "candidates": ["rouman"], "choice": "rouman", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dibennoù", "candidates": ["dibenn"], "choice": "dibenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "madoù", "candidates": ["mad"], "choice": "mad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sklaved", "candidates": ["sklav"], "choice": "sklav", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lodennoù", "candidates": ["lodenn"], "choice": "lodenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "urzhiataerioù", "candidates": ["urzhiataer"], "choice": "urzhiataer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gouelioù", "candidates": ["gouel"], "choice": "gouel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ardivinkoù", "candidates": ["ardivink"], "choice": "ardivink", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diazezoù", "candidates": ["diazez"], "choice": "diazez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mouezhioù", "candidates": ["mouezh"], "choice": "mouezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "raganvioù", "candidates": ["raganv"], "choice": "raganv", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "divizoù", "candidates": ["diviz", "tiviz"], "choice": "diviz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "janed", "candidates": ["jan"], "choice": "jan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aozadurioù", "candidates": ["aozadur"], "choice": "aozadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "romantoù", "candidates": ["romant"], "choice": "romant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gouerien", "candidates": ["kouer"], "choice": "kouer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "prizioù", "candidates": ["priz", "briz"], "choice": "priz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "partikulennoù", "candidates": ["bartikulenn"], "choice": "partikulenn", "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "programmoù", "candidates": ["programm", "brogramm"], "choice": "programm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "republikoù", "candidates": ["republik"], "choice": "republik", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "araogennoù", "candidates": ["araogenn"], "choice": "araogenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ezhommoù", "candidates": ["ezhomm"], "choice": "ezhomm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "palioù", "candidates": ["pal", "bal", "pali", "bali"], "choice": "pal", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "meziantoù", "candidates": ["meziant"], "choice": "meziant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pesked", "candidates": ["pesk", "besk"], "choice": "pesk", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "talvoudoù", "candidates": ["talvoud", "dalvoud"], "choice": "talvoud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "delioù", "candidates": ["del", "tel"], "choice": "del", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "urzhioù", "candidates": ["urzh"], "choice": "urzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "prantadoù", "candidates": ["prantad", "brantad"], "choice": "prantad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enklozadurioù", "candidates": ["enklozadur"], "choice": "enklozadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gushaned", "candidates": ["kushan"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "disoc'hoù", "candidates": ["disoc'h"], "choice": "disoc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gatoliked", "candidates": ["gatolik", "katolik"], "choice": "gatolik", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rummadoù", "candidates": ["rummad"], "choice": "rummad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kevredigezhioù", "candidates": ["kevredigezh", "gevredigezh"], "choice": "kevredigezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "studiadennoù", "candidates": ["studiadenn"], "choice": "studiadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mareoù", "candidates": ["mare"], "choice": "mare", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sevenadurioù", "candidates": ["sevenadur"], "choice": "sevenadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "levezonoù", "candidates": ["levezon"], "choice": "levezon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vikinged", "candidates": ["viking"], "choice": "viking", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwerzioù", "candidates": ["gwerz"], "choice": "gwerz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "boazioù", "candidates": ["boaz"], "choice": "boaz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vrezhonegerien", "candidates": ["brezhoneger"], "choice": "brezhoneger", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "maezioù", "candidates": ["maez"], "choice": "maez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mogerioù", "candidates": ["moger"], "choice": "moger", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "evned", "candidates": ["evn"], "choice": "evn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rannoù", "candidates": ["rann"], "choice": "rann", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "indianed", "candidates": ["indian"], "choice": "indian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "brotonoù", "candidates": ["proton"], "choice": "proton", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vulgared", "candidates": ["bulgar"], "choice": "bulgar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aktourien", "candidates": ["aktour"], "choice": "aktour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "parrezioù", "candidates": ["parrez", "barrez"], "choice": "parrez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "unanennoù", "candidates": ["unanenn"], "choice": "unanenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "normaned", "candidates": ["norman"], "choice": "norman", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stalioù", "candidates": ["stal"], "choice": "stal", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bleunioù", "candidates": ["bleun"], "choice": "bleun", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "munudoù", "candidates": ["munud"], "choice": "munud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "levraouegoù", "candidates": ["levraoueg"], "choice": "levraoueg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "planedennoù", "candidates": ["planedenn", "blanedenn"], "choice": "planedenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "teoriennoù", "candidates": ["teorienn", "deorienn"], "choice": "teorienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "termenoù", "candidates": ["termen", "dermen"], "choice": "termen", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "linennoù", "candidates": ["linenn"], "choice": "linenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "cheñchamantoù", "candidates": ["cheñchamant"], "choice": "cheñchamant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "spagnoled", "candidates": ["spagnol"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lucien", "candidates": ["luc"], "choice": "luc", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "slaved", "candidates": ["slav"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hendadoù", "candidates": ["hendad"], "choice": "hendad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vrezhoned", "candidates": ["vrezhon", "brezhon"], "choice": "vrezhon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enebourien", "candidates": ["enebour"], "choice": "enebour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skriturioù", "candidates": ["skritur"], "choice": "skritur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "barregezhioù", "candidates": ["barregezh"], "choice": "barregezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dornskridoù", "candidates": ["dornskrid"], "choice": "dornskrid", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'homzoù", "candidates": ["c'homz", "gomz", "komz"], "choice": "c'homz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enrolladennoù", "candidates": ["enrolladenn"], "choice": "enrolladenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hengounioù", "candidates": ["hengoun"], "choice": "hengoun", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "efedoù", "candidates": ["efed"], "choice": "efed", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tired", "candidates": ["tir", "dir"], "choice": "tir", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kartennoù", "candidates": ["kartenn", "gartenn"], "choice": "kartenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pried", "candidates": ["pri", "bri"], "choice": "pri", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwagennoù", "candidates": ["gwagenn"], "choice": "gwagenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "straedoù", "candidates": ["straed"], "choice": "straed", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bered", "candidates": ["ber", "per"], "choice": "ber", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "porzhioù", "candidates": ["porzh", "borzh"], "choice": "porzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rakgerioù", "candidates": ["rakger"], "choice": "rakger", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rannigoù", "candidates": ["rannig"], "choice": "rannig", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "araokadennoù", "candidates": ["araokadenn"], "choice": "araokadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "livioù", "candidates": ["liv"], "choice": "liv", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "protonoù", "candidates": ["proton"], "choice": "proton", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "traoñiennoù", "candidates": ["traoñienn", "draoñienn"], "choice": "traoñienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bersed", "candidates": ["pers"], "choice": "pers", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "durked", "candidates": ["durk", "turk"], "choice": "durk", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "disklêriadurioù", "candidates": ["disklêriadur"], "choice": "disklêriadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "goueled", "candidates": ["gouel"], "choice": "gouel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "raed", "candidates": ["ra"], "choice": "ra", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hevredigezhioù", "candidates": ["c'hevredigezh", "gevredigezh", "kevredigezh"], "choice": "c'hevredigezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mammennoù", "candidates": ["mammenn"], "choice": "mammenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "boudoù", "candidates": ["boud"], "choice": "boud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "riezoù", "candidates": ["riez"], "choice": "riez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gelted", "candidates": ["kelt"], "choice": "kelt", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mojennoù", "candidates": ["mojenn"], "choice": "mojenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "metoù", "candidates": ["met"], "choice": "met", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "raktresoù", "candidates": ["raktres"], "choice": "raktres", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fedoù", "candidates": ["fed"], "choice": "fed", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "implijoù", "candidates": ["implij"], "choice": "implij", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "anaoudegezhioù", "candidates": ["anaoudegezh"], "choice": "anaoudegezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eurioù", "candidates": ["eur"], "choice": "eur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bandennoù", "candidates": ["bandenn"], "choice": "bandenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hudennoù", "candidates": ["gudenn", "kudenn"], "choice": "gudenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lostgerioù", "candidates": ["lostger"], "choice": "lostger", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skiantourien", "candidates": ["skiantour"], "choice": "skiantour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "plakennoù", "candidates": ["plakenn", "blakenn"], "choice": "plakenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "micherioù", "candidates": ["micher"], "choice": "micher", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dañsoù", "candidates": ["dañs"], "choice": "dañs", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "amerikaned", "candidates": ["amerikan"], "choice": "amerikan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hleñvedoù", "candidates": ["c'hleñved", "gleñved", "kleñved"], "choice": "c'hleñved", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "muzulioù", "candidates": ["muzul"], "choice": "muzul", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "euroioù", "candidates": ["euro"], "choice": "euro", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vuzulmaned", "candidates": ["vuzulman", "muzulman"], "choice": "vuzulman", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pobladoù", "candidates": ["poblad", "boblad"], "choice": "poblad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mengleuzioù", "candidates": ["mengleuz"], "choice": "mengleuz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bladennoù", "candidates": ["bladenn", "pladenn"], "choice": "bladenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arbennigourien", "candidates": ["arbennigour"], "choice": "arbennigour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tailhoù", "candidates": ["tailh"], "choice": "tailh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "strukturioù", "candidates": ["struktur"], "choice": "struktur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rolloù", "candidates": ["roll"], "choice": "roll", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "feurioù", "candidates": ["feur"], "choice": "feur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tourioù", "candidates": ["tour", "dour"], "choice": "tour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nijerezioù", "candidates": ["nijerez"], "choice": "nijerez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bloazioù", "candidates": ["bloaz"], "choice": "bloaz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eskemmoù", "candidates": ["eskemm"], "choice": "eskemm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "beajoù", "candidates": ["beaj"], "choice": "beaj", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "chomlec'hioù", "candidates": ["chomlec'h"], "choice": "chomlec'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "torfedoù", "candidates": ["torfed"], "choice": "torfed", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sonerezhioù", "candidates": ["sonerezh"], "choice": "sonerezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pouezioù", "candidates": ["pouez", "bouez"], "choice": "pouez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gourenerien", "candidates": ["gourener"], "choice": "gourener", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tabutoù", "candidates": ["tabut"], "choice": "tabut", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ezklozadurioù", "candidates": ["ezklozadur"], "choice": "ezklozadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gurded", "candidates": ["kurd"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tagadennoù", "candidates": ["tagadenn", "dagadenn"], "choice": "tagadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aloubadegoù", "candidates": ["aloubadeg"], "choice": "aloubadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "meizadoù", "candidates": ["meizad"], "choice": "meizad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pinvidigezhioù", "candidates": ["pinvidigezh", "binvidigezh"], "choice": "pinvidigezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arguzennoù", "candidates": ["arguzenn"], "choice": "arguzenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "avieloù", "candidates": ["aviel"], "choice": "aviel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "studioioù", "candidates": ["studio"], "choice": "studio", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "wezhoù", "candidates": ["wezh", "gwezh"], "choice": "wezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kanoù", "candidates": ["kan", "gan"], "choice": "kan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "reoladoù", "candidates": ["reolad"], "choice": "reolad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "anevaled", "candidates": ["aneval"], "choice": "aneval", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pennaennoù", "candidates": ["pennaenn", "bennaenn"], "choice": "pennaenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "taolennoù", "candidates": ["taolenn", "daolenn"], "choice": "taolenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "liveoù", "candidates": ["live"], "choice": "live", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "delwennoù", "candidates": ["delwenn"], "choice": "delwenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "renkadoù", "candidates": ["renkad"], "choice": "renkad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "patromoù", "candidates": ["patrom", "batrom"], "choice": "patrom", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "anien", "candidates": ["an"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "touchennaouegoù", "candidates": ["touchennaoueg", "douchennaoueg"], "choice": "touchennaoueg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "trovanoù", "candidates": ["trovan"], "choice": "trovan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "trajediennoù", "candidates": ["trajedienn", "drajedienn"], "choice": "trajedienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hontoù", "candidates": ["c'hont", "gont", "kont"], "choice": "kont", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwalldaolioù", "candidates": ["gwalldaol"], "choice": "gwalldaol", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "liorzhoù", "candidates": ["liorzh"], "choice": "liorzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aostrianed", "candidates": ["aostrian"], "choice": "aostrian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kreñvlec'hioù", "candidates": ["kreñvlec'h"], "choice": "kreñvlec'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "poentoù", "candidates": ["poent", "boent"], "choice": "poent", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kinnigoù", "candidates": ["kinnig", "ginnig"], "choice": "kinnig", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ensavadurioù", "candidates": ["ensavadur"], "choice": "ensavadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sindikadoù", "candidates": ["sindikad"], "choice": "sindikad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tolpadoù", "candidates": ["tolpad"], "choice": "tolpad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "soñjoù", "candidates": ["soñj"], "choice": "soñj", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kontelezhioù", "candidates": ["kontelezh", "gontelezh"], "choice": "kontelezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mekanikoù", "candidates": ["mekanik"], "choice": "mekanik", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gouarnamantoù", "candidates": ["gouarnamant"], "choice": "gouarnamant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "meuzioù", "candidates": ["meuz"], "choice": "meuz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bretoned", "candidates": ["breton"], "choice": "breton", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "strollegezhioù", "candidates": ["strollegezh"], "choice": "strollegezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "niverennoù", "candidates": ["niverenn"], "choice": "niverenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lennerien", "candidates": ["lenner"], "choice": "lenner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lizherennegoù", "candidates": ["lizherenneg"], "choice": "lizherenneg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "teulioù", "candidates": ["teul"], "choice": "teul", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "furmoù", "candidates": ["furm"], "choice": "furm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tadoù", "candidates": ["tad", "dad"], "choice": "tad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "varzhed", "candidates": ["barzh"], "choice": "barzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hiniennoù", "candidates": ["hinienn"], "choice": "hinienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emvodoù", "candidates": ["emvod"], "choice": "emvod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "trenioù", "candidates": ["tren"], "choice": "tren", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "studierien", "candidates": ["studier"], "choice": "studier", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "burevioù", "candidates": ["burev"], "choice": "burev", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sterioù", "candidates": ["ster"], "choice": "ster", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fonemoù", "candidates": ["fonem"], "choice": "fonem", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "degouezhioù", "candidates": ["degouezh"], "choice": "degouezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "merkoù", "candidates": ["merk"], "choice": "merk", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kleñvedoù", "candidates": ["kleñved", "gleñved"], "choice": "kleñved", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "italianed", "candidates": ["italian"], "choice": "italian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "deizioù", "candidates": ["deiz"], "choice": "deiz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skourroù", "candidates": ["skourr"], "choice": "skourr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "avelioù", "candidates": ["avel"], "choice": "avel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rouedadoù", "candidates": ["rouedad"], "choice": "rouedad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sportoù", "candidates": ["sport"], "choice": "sport", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "interestoù", "candidates": ["interest"], "choice": "interest", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rouantelezhioù", "candidates": ["rouantelezh"], "choice": "rouantelezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "toleadoù", "candidates": ["tolead"], "choice": "tolead", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skipailhoù", "candidates": ["skipailh"], "choice": "skipailh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "heuliadoù", "candidates": ["heuliad"], "choice": "heuliad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lec'hiennoù", "candidates": ["lec'hienn"], "choice": "lec'hienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emgannoù", "candidates": ["emgann"], "choice": "emgann", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "troiennoù", "candidates": ["droienn"], "choice": "droienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dielloù", "candidates": ["diell"], "choice": "diell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "krennlavaroù", "candidates": ["krennlavar"], "choice": "krennlavar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gomzerien", "candidates": ["gomzer", "komzer"], "choice": "gomzer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "goulennoù", "candidates": ["goulenn"], "choice": "goulenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pretioù", "candidates": ["preti"], "choice": "preti", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "avaloù", "candidates": ["aval"], "choice": "aval", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pec'hed", "candidates": ["bec'h"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "adstummoù", "candidates": ["adstumm"], "choice": "adstumm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "krouerien", "candidates": ["krouer", "grouer"], "choice": "krouer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hentennoù", "candidates": ["hentenn"], "choice": "hentenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aozerien", "candidates": ["aozer"], "choice": "aozer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aberioù", "candidates": ["aber"], "choice": "aber", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "toulloù", "candidates": ["toull", "doull"], "choice": "toull", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lizheroù", "candidates": ["lizher"], "choice": "lizher", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "seurtadoù", "candidates": ["seurtad"], "choice": "seurtad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "damkanoù", "candidates": ["damkan"], "choice": "damkan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwriziennoù", "candidates": ["gwrizienn"], "choice": "gwrizienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fred", "candidates": ["fr", "pr"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "roudennoù", "candidates": ["roudenn"], "choice": "roudenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "poblañsoù", "candidates": ["poblañs", "boblañs"], "choice": "poblañs", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oberiadennoù", "candidates": ["oberiadenn"], "choice": "oberiadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stourmoù", "candidates": ["stourm"], "choice": "stourm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emsaverien", "candidates": ["emsaver"], "choice": "emsaver", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "alioù", "candidates": ["al", "ali"], "choice": "al", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwerzennoù", "candidates": ["gwerzenn"], "choice": "gwerzenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ilizioù", "candidates": ["iliz"], "choice": "iliz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pikoù", "candidates": ["pik"], "choice": "pik", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arondisamantoù", "candidates": ["arondisamant"], "choice": "arondisamant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kouerien", "candidates": ["kouer"], "choice": "kouer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rannerioù", "candidates": ["ranner"], "choice": "ranner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "yezhourien", "candidates": ["yezhour"], "choice": "yezhour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tresoù", "candidates": ["tres", "dres"], "choice": "tres", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hoantoù", "candidates": ["c'hoant"], "choice": "c'hoant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "manatioù", "candidates": ["manati"], "choice": "manati", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stourmerien", "candidates": ["stourmer"], "choice": "stourmer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "moaien", "candidates": ["moa"], "choice": "moa", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "doueoù", "candidates": ["doue"], "choice": "doue", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sujed", "candidates": ["suj"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dizemglevioù", "candidates": ["dizemglev"], "choice": "dizemglev", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "organoù", "candidates": ["organ"], "choice": "organ", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ankoù", "candidates": ["ank"], "choice": "ank", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "holloueziadurioù", "candidates": ["holloueziadur"], "choice": "holloueziadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "troidigezhioù", "candidates": ["troidigezh", "droidigezh"], "choice": "troidigezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oberezhioù", "candidates": ["oberezh"], "choice": "oberezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mignoned", "candidates": ["mignon"], "choice": "mignon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arvestoù", "candidates": ["arvest"], "choice": "arvest", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arnodoù", "candidates": ["arnod"], "choice": "arnod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enezennoù", "candidates": ["enezenn"], "choice": "enezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "siviled", "candidates": ["sivil"], "choice": "sivil", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'horfoù", "candidates": ["c'horf", "gorf", "korf"], "choice": "korf", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "alouberien", "candidates": ["alouber"], "choice": "alouber", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "renadennoù", "candidates": ["renadenn"], "choice": "renadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fizikourien", "candidates": ["fizikour"], "choice": "fizikour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "inuited", "candidates": ["inuit"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ostilhoù", "candidates": ["ostilh"], "choice": "ostilh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "redadegoù", "candidates": ["redadeg"], "choice": "redadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hresianed", "candidates": ["c'hresian", "gresian"], "choice": "gresian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gounidoù", "candidates": ["gounid"], "choice": "gounid", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vicherourien", "candidates": ["micherour"], "choice": "micherour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skrived", "candidates": ["skriv"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vongoled", "candidates": ["vongol", "mongol"], "choice": "mongol", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "barradoù", "candidates": ["barrad"], "choice": "barrad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'homediennoù", "candidates": ["gomedienn", "komedienn"], "choice": "komedienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skoed", "candidates": ["sko"], "choice": "sko", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hoadoù", "candidates": ["c'hoad", "goad", "koad"], "choice": "koad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mentoù", "candidates": ["ment"], "choice": "ment", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aeled", "candidates": ["ael"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sujedoù", "candidates": ["sujed"], "choice": "sujed", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rusianed", "candidates": ["rusian"], "choice": "rusian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "klavieroù", "candidates": ["klavier"], "choice": "klavier", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ergerzherien", "candidates": ["ergerzher"], "choice": "ergerzher", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ergerzhadegoù", "candidates": ["ergerzhadeg"], "choice": "ergerzhadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "plaenennoù", "candidates": ["plaenenn"], "choice": "plaenenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "geotdebrerien", "candidates": ["geotdebrer"], "choice": "geotdebrer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "spletoù", "candidates": ["splet"], "choice": "splet", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "angled", "candidates": ["angl"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "maskloù", "candidates": ["maskl"], "choice": "maskl", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lombarded", "candidates": ["lombard"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "livadurioù", "candidates": ["livadur"], "choice": "livadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gelennerien", "candidates": ["gelenner", "kelenner"], "choice": "kelenner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emsavadegoù", "candidates": ["emsavadeg"], "choice": "emsavadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diforc'hoù", "candidates": ["diforc'h"], "choice": "diforc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bagoù", "candidates": ["bag"], "choice": "bag", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "santimantoù", "candidates": ["santimant"], "choice": "santimant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hemmadurioù", "candidates": ["c'hemmadur", "kemmadur"], "choice": "kemmadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "modoù", "candidates": ["mod"], "choice": "mod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "seurtoù", "candidates": ["seurt"], "choice": "seurt", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kevredadoù", "candidates": ["kevredad"], "choice": "kevredad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kelted", "candidates": ["kelt"], "choice": "kelt", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "menegoù", "candidates": ["meneg"], "choice": "meneg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stiloù", "candidates": ["stil"], "choice": "stil", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "manifestadegoù", "candidates": ["manifestadeg"], "choice": "manifestadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tiegezhioù", "candidates": ["tiegezh", "diegezh"], "choice": "tiegezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gouennoù", "candidates": ["gouenn"], "choice": "gouenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kaved", "candidates": ["kav", "gav"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lezioù", "candidates": ["lez"], "choice": "lez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eskoptioù", "candidates": ["eskopti"], "choice": "eskopti", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "temoù", "candidates": ["tem", "dem"], "choice": "tem", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gennadoù", "candidates": ["gennad"], "choice": "gennad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emirelezhioù", "candidates": ["emirelezh"], "choice": "emirelezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aled", "candidates": ["al"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "relegoù", "candidates": ["releg"], "choice": "releg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skolaerien", "candidates": ["skolaer"], "choice": "skolaer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skingasadennoù", "candidates": ["skingasadenn"], "choice": "skingasadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dourredennoù", "candidates": ["dourredenn"], "choice": "dourredenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hargoù", "candidates": ["c'harg", "garg", "karg"], "choice": "c'harg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "teknologiezhioù", "candidates": ["teknologiezh", "deknologiezh"], "choice": "teknologiezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "troadoù", "candidates": ["troad", "droad"], "choice": "troad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "faoued", "candidates": ["faou"], "choice": "faou", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kefridioù", "candidates": ["kefridi", "gefridi"], "choice": "kefridi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vioù", "candidates": ["vi", "bi", "mi"], "choice": "vi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "atantoù", "candidates": ["atant"], "choice": "atant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "anadennoù", "candidates": ["anadenn"], "choice": "anadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "harozed", "candidates": ["haroz"], "choice": "haroz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hinoù", "candidates": ["hin"], "choice": "hin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "implijerien", "candidates": ["implijer"], "choice": "implijer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "europeaned", "candidates": ["european"], "choice": "european", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bloavezioù", "candidates": ["bloavez"], "choice": "bloavez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "esaeoù", "candidates": ["esae"], "choice": "esae", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "renkoù", "candidates": ["renk"], "choice": "renk", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kristenien", "candidates": ["kristen", "gristen"], "choice": "kristen", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gazetennerien", "candidates": ["kazetenner"], "choice": "kazetenner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "chadennoù", "candidates": ["chadenn"], "choice": "chadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bomperien", "candidates": ["pomper"], "choice": "pomper", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "titloù", "candidates": ["titl", "ditl"], "choice": "titl", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "barzhed", "candidates": ["barzh"], "choice": "barzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skolajoù", "candidates": ["skolaj"], "choice": "skolaj", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "yaouankizoù", "candidates": ["yaouankiz"], "choice": "yaouankiz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fiñvoù", "candidates": ["fiñv"], "choice": "fiñv", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hombodoù", "candidates": ["c'hombod", "gombod", "kombod"], "choice": "c'hombod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diktatourien", "candidates": ["diktatour"], "choice": "diktatour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "doueed", "candidates": ["doue"], "choice": "doue", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fazioù", "candidates": ["paz", "fazi"], "choice": "fazi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bombezennoù", "candidates": ["bombezenn"], "choice": "bombezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "misionerien", "candidates": ["misioner"], "choice": "misioner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "visionerien", "candidates": ["misioner"], "choice": "misioner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nukleüsoù", "candidates": ["nukleüs"], "choice": "nukleüs", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "orbitennoù", "candidates": ["orbitenn"], "choice": "orbitenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gitaroù", "candidates": ["gitar"], "choice": "gitar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "salioù", "candidates": ["sal"], "choice": "sal", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "speredoù", "candidates": ["spered"], "choice": "spered", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "leurennoù", "candidates": ["leurenn"], "choice": "leurenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "glannoù", "candidates": ["glann"], "choice": "glann", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "apacheed", "candidates": ["apache"], "choice": "apache", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bleioù", "candidates": ["ble"], "choice": "ble", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "koñsuled", "candidates": ["koñsul"], "choice": "koñsul", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "otomaned", "candidates": ["otoman"], "choice": "otoman", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "faraoned", "candidates": ["faraon"], "choice": "faraon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sevenerien", "candidates": ["sevener"], "choice": "sevener", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vourc'hizien", "candidates": ["bourc'hiz"], "choice": "bourc'hiz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "korfoù", "candidates": ["korf", "gorf"], "choice": "korf", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'halianed", "candidates": ["galian"], "choice": "galian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "chouaned", "candidates": ["chouan"], "choice": "chouan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "livourien", "candidates": ["livour"], "choice": "livour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pastelloù", "candidates": ["pastell", "bastell"], "choice": "pastell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kleuboù", "candidates": ["kleub"], "choice": "kleub", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwazed", "candidates": ["gwaz"], "choice": "gwaz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "marc'hadoù", "candidates": ["marc'had"], "choice": "marc'had", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ijinourien", "candidates": ["ijinour"], "choice": "ijinour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "postoù", "candidates": ["post", "bost"], "choice": "post", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'helc'hioù", "candidates": ["c'helc'h", "kelc'h"], "choice": "kelc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gizioù", "candidates": ["giz"], "choice": "giz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "frankizoù", "candidates": ["frankiz"], "choice": "frankiz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "geriaouegoù", "candidates": ["geriaoueg"], "choice": "geriaoueg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dastumadegoù", "candidates": ["dastumadeg"], "choice": "dastumadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kelennerien", "candidates": ["kelenner", "gelenner"], "choice": "kelenner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sezioù", "candidates": ["sez"], "choice": "sez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pardonioù", "candidates": ["pardon"], "choice": "pardon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ezed", "candidates": ["ez"], "choice": "ez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "faktorioù", "candidates": ["faktor"], "choice": "faktor", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tennoù", "candidates": ["tenn", "denn"], "choice": "tenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "alofonennoù", "candidates": ["alofonenn"], "choice": "alofonenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwechoù", "candidates": ["gwech"], "choice": "gwech", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "savboentoù", "candidates": ["savboent"], "choice": "savboent", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lavaroù", "candidates": ["lavar"], "choice": "lavar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "louzoù", "candidates": ["louz"], "choice": "louz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bronnoù", "candidates": ["bronn"], "choice": "bronn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "saverien", "candidates": ["saver"], "choice": "saver", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "jestroù", "candidates": ["jestr"], "choice": "jestr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "meurvorioù", "candidates": ["meurvor"], "choice": "meurvor", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emzalc'hioù", "candidates": ["emzalc'h"], "choice": "emzalc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dorfedourien", "candidates": ["torfedour"], "choice": "torfedour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dafaroù", "candidates": ["dafar"], "choice": "dafar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "jederezioù", "candidates": ["jederez"], "choice": "jederez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "marc'hadourezhioù", "candidates": ["marc'hadourezh"], "choice": "marc'hadourezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "krogadoù", "candidates": ["krogad"], "choice": "krogad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gourliammoù", "candidates": ["gourliamm"], "choice": "gourliamm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "prezegennoù", "candidates": ["prezegenn", "brezegenn"], "choice": "prezegenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "liseoù", "candidates": ["lise"], "choice": "lise", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gomunourien", "candidates": ["gomunour", "komunour"], "choice": "gomunour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "berrien", "candidates": ["berr"], "choice": "berr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "prezidanted", "candidates": ["prezidant", "brezidant"], "choice": "prezidant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "razhed", "candidates": ["razh"], "choice": "razh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "luioù", "candidates": ["lu", "lui"], "choice": "lui", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "santadoù", "candidates": ["santad"], "choice": "santad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vezed", "candidates": ["vez", "bez"], "choice": "vez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "peulvanoù", "candidates": ["peulvan"], "choice": "peulvan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dizoloadennoù", "candidates": ["dizoloadenn"], "choice": "dizoloadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sandhioù", "candidates": ["sandhi"], "choice": "sandhi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gazoù", "candidates": ["gaz"], "choice": "gaz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "afrikaned", "candidates": ["afrikan"], "choice": "afrikan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nouezoù", "candidates": ["nouez"], "choice": "nouez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "adstêrioù", "candidates": ["adstêr"], "choice": "adstêr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "geunioù", "candidates": ["geun"], "choice": "geun", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arvalien", "candidates": ["arval"], "choice": "arval", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "brusianed", "candidates": ["prusian"], "choice": "prusian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "koadoù", "candidates": ["koad", "goad"], "choice": "koad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ijinadennoù", "candidates": ["ijinadenn"], "choice": "ijinadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ortodoksed", "candidates": ["ortodoks"], "choice": "ortodoks", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "romed", "candidates": ["rom"], "choice": "rom", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "brezhoned", "candidates": ["brezhon"], "choice": "brezhon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arnodennoù", "candidates": ["arnodenn"], "choice": "arnodenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "degadoù", "candidates": ["degad"], "choice": "degad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lâred", "candidates": ["lâr"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sevenadurezhioù", "candidates": ["sevenadurezh"], "choice": "sevenadurezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "armerzhourien", "candidates": ["armerzhour"], "choice": "armerzhour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bankoù", "candidates": ["bank"], "choice": "bank", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "votadegoù", "candidates": ["votadeg"], "choice": "votadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enkadennoù", "candidates": ["enkadenn"], "choice": "enkadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "plantennoù", "candidates": ["blantenn"], "choice": "blantenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwerzhioù", "candidates": ["gwerzh"], "choice": "gwerzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "selaouerien", "candidates": ["selaouer"], "choice": "selaouer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "choazoù", "candidates": ["choaz"], "choice": "choaz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eged", "candidates": ["eg"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "yezhoniourien", "candidates": ["yezhoniour"], "choice": "yezhoniour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gouiziegezhioù", "candidates": ["gouiziegezh"], "choice": "gouiziegezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "follennoù", "candidates": ["follenn"], "choice": "follenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hazetennoù", "candidates": ["gazetenn"], "choice": "gazetenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kornioù", "candidates": ["korn", "gorn"], "choice": "korn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hanterourien", "candidates": ["hanterour"], "choice": "hanterour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lennegezhioù", "candidates": ["lennegezh"], "choice": "lennegezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "loarelloù", "candidates": ["loarell"], "choice": "loarell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skrammoù", "candidates": ["skramm"], "choice": "skramm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hleuzioù", "candidates": ["kleuz"], "choice": "kleuz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "martoloded", "candidates": ["martolod"], "choice": "martolod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rezistanted", "candidates": ["rezistant"], "choice": "rezistant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'helled", "candidates": ["c'hell", "gell"], "choice": "gell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ribloù", "candidates": ["ribl"], "choice": "ribl", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "redoù", "candidates": ["red"], "choice": "red", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "labouradegoù", "candidates": ["labouradeg"], "choice": "labouradeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bombezadegoù", "candidates": ["bombezadeg"], "choice": "bombezadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "unded", "candidates": ["und"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "darnoù", "candidates": ["darn"], "choice": "darn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kostezennoù", "candidates": ["kostezenn", "gostezenn"], "choice": "kostezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hleved", "candidates": ["glev", "klev"], "choice": "glev", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mennadoù", "candidates": ["mennad"], "choice": "mennad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kumuniezhoù", "candidates": ["kumuniezh", "gumuniezh"], "choice": "kumuniezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwered", "candidates": ["gwer"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diftongennoù", "candidates": ["diftongenn"], "choice": "diftongenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rannfrazennoù", "candidates": ["rannfrazenn"], "choice": "rannfrazenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "argerzhoù", "candidates": ["argerzh"], "choice": "argerzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "prosesorioù", "candidates": ["prosesor"], "choice": "prosesor", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "marvailhoù", "candidates": ["marvailh"], "choice": "marvailh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stered", "candidates": ["ster"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gourskridoù", "candidates": ["gourskrid"], "choice": "gourskrid", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enklaskerien", "candidates": ["enklasker"], "choice": "enklasker", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arloadoù", "candidates": ["arload"], "choice": "arload", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "moned", "candidates": ["mon"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hevandirioù", "candidates": ["c'hevandir", "gevandir", "kevandir"], "choice": "c'hevandir", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "riblennoù", "candidates": ["riblenn"], "choice": "riblenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kreizennoù", "candidates": ["kreizenn", "greizenn"], "choice": "kreizenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hêred", "candidates": ["hêr"], "choice": "hêr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "balizennoù", "candidates": ["balizenn"], "choice": "balizenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eurvezhioù", "candidates": ["eurvezh"], "choice": "eurvezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kenwerzhourien", "candidates": ["kenwerzhour"], "choice": "kenwerzhour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "poanioù", "candidates": ["poan", "boan"], "choice": "poan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dourennoù", "candidates": ["dourenn"], "choice": "dourenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "prederourien", "candidates": ["prederour"], "choice": "prederour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "parkoù", "candidates": ["park", "bark"], "choice": "park", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diaezamantoù", "candidates": ["diaezamant"], "choice": "diaezamant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "duked", "candidates": ["duk"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "meulganoù", "candidates": ["meulgan"], "choice": "meulgan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "milvedoù", "candidates": ["milved"], "choice": "milved", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "abugidaoù", "candidates": ["abugida"], "choice": "abugida", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "silabennegoù", "candidates": ["silabenneg"], "choice": "silabenneg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gweledvaoù", "candidates": ["gweledva"], "choice": "gweledva", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lavarioù", "candidates": ["lavar"], "choice": "lavar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "abjadoù", "candidates": ["abjad"], "choice": "abjad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "salmoù", "candidates": ["salm"], "choice": "salm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "testoù", "candidates": ["test"], "choice": "test", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "brotestanted", "candidates": ["protestant"], "choice": "protestant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gourenoù", "candidates": ["gouren"], "choice": "gouren", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emzivaded", "candidates": ["emzivad"], "choice": "emzivad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skriverien", "candidates": ["skriver"], "choice": "skriver", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "moraerien", "candidates": ["moraer"], "choice": "moraer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gleved", "candidates": ["glev", "klev"], "choice": "glev", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enskrivadurioù", "candidates": ["enskrivadur"], "choice": "enskrivadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ergerzhourien", "candidates": ["ergerzhour"], "choice": "ergerzhour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "steudadoù", "candidates": ["steudad"], "choice": "steudad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "radioioù", "candidates": ["radio"], "choice": "radio", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lurioù", "candidates": ["lur"], "choice": "lur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diarbennoù", "candidates": ["diarbenn"], "choice": "diarbenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "piged", "candidates": ["pig", "big"], "choice": "pig", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "goproù", "candidates": ["gopr"], "choice": "gopr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "micherourien", "candidates": ["micherour"], "choice": "micherour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwiadoù", "candidates": ["gwiad"], "choice": "gwiad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hermaned", "candidates": ["c'herman", "german", "kerman"], "choice": "c'herman", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "impalaerezhioù", "candidates": ["impalaerezh"], "choice": "impalaerezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arsellerien", "candidates": ["arseller"], "choice": "arseller", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nijerezed", "candidates": ["nijerez"], "choice": "nijerez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vinistred", "candidates": ["vinistr", "ministr"], "choice": "vinistr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "alamandezenned", "candidates": ["alamandezenn"], "choice": "alamandezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "distrigoù", "candidates": ["distrig"], "choice": "distrig", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "varoned", "candidates": ["baron"], "choice": "baron", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "andoù", "candidates": ["and"], "choice": "and", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pedennoù", "candidates": ["pedenn", "bedenn"], "choice": "pedenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "embannadennoù", "candidates": ["embannadenn"], "choice": "embannadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hoted", "candidates": ["got"], "choice": "got", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hroaziadegoù", "candidates": ["groaziadeg", "kroaziadeg"], "choice": "groaziadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "peurvanoù", "candidates": ["peurvan"], "choice": "peurvan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "domanioù", "candidates": ["domani"], "choice": "domani", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "luc'hajoù", "candidates": ["luc'haj"], "choice": "luc'haj", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "politikerien", "candidates": ["politiker"], "choice": "politiker", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "brezhonegerien", "candidates": ["brezhoneger"], "choice": "brezhoneger", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "verdeerien", "candidates": ["merdeer"], "choice": "merdeer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "geodedoù", "candidates": ["geoded", "keoded"], "choice": "geoded", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "barbared", "candidates": ["barbar"], "choice": "barbar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "republikaned", "candidates": ["republikan"], "choice": "republikan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "anterinoù", "candidates": ["anterin"], "choice": "anterin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oberiadurioù", "candidates": ["oberiadur"], "choice": "oberiadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sioù", "candidates": ["si"], "choice": "si", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hirderioù", "candidates": ["hirder"], "choice": "hirder", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skoazellerien", "candidates": ["skoazeller"], "choice": "skoazeller", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwiskamantoù", "candidates": ["gwiskamant"], "choice": "gwiskamant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kevarzheoù", "candidates": ["gevarzhe"], "choice": "gevarzhe", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "impalaeriezhioù", "candidates": ["impalaeriezh"], "choice": "impalaeriezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oberioù", "candidates": ["ober"], "choice": "ober", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "testenioù", "candidates": ["testeni"], "choice": "testeni", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kazetennerien", "candidates": ["kazetenner"], "choice": "kazetenner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "koustoù", "candidates": ["koust", "goust"], "choice": "koust", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hedoù", "candidates": ["hed"], "choice": "hed", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "reveulzierien", "candidates": ["reveulzier"], "choice": "reveulzier", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dibetaned", "candidates": ["tibetan"], "choice": "tibetan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'halled", "candidates": ["c'hall", "gall"], "choice": "c'hall", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sokialourien", "candidates": ["sokialour"], "choice": "sokialour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "unvezioù", "candidates": ["unvez"], "choice": "unvez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwinioù", "candidates": ["gwin"], "choice": "gwin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tabouioù", "candidates": ["tabou"], "choice": "tabou", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bouedoù", "candidates": ["boued"], "choice": "boued", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "boasioù", "candidates": ["boas"], "choice": "boas", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "abatioù", "candidates": ["abati"], "choice": "abati", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "deiziadurioù", "candidates": ["deiziadur"], "choice": "deiziadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "misionoù", "candidates": ["mision"], "choice": "mision", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kefredourien", "candidates": ["kefredour"], "choice": "kefredour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "melladoù", "candidates": ["mellad"], "choice": "mellad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hreizennoù", "candidates": ["greizenn", "kreizenn"], "choice": "greizenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bodadegoù", "candidates": ["bodadeg"], "choice": "bodadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "melestradurezhioù", "candidates": ["melestradurezh"], "choice": "melestradurezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hefridioù", "candidates": ["c'hefridi", "gefridi", "kefridi"], "choice": "gefridi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gontadennoù", "candidates": ["gontadenn", "kontadenn"], "choice": "gontadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "levrennoù", "candidates": ["levrenn"], "choice": "levrenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "voued", "candidates": ["mou"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "wagennoù", "candidates": ["wagenn", "gwagenn"], "choice": "wagenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "berradurioù", "candidates": ["berradur"], "choice": "berradur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "drouized", "candidates": ["drouiz"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "edoù", "candidates": ["ed"], "choice": "ed", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "letioù", "candidates": ["let", "leti"], "choice": "let", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gevredigezhioù", "candidates": ["gevredigezh", "kevredigezh"], "choice": "gevredigezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "liesterioù", "candidates": ["liester"], "choice": "liester", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fonennoù", "candidates": ["fonenn"], "choice": "fonenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "parioù", "candidates": ["par", "bar", "bari"], "choice": "par", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hoarvoudoù", "candidates": ["c'hoarvoud"], "choice": "c'hoarvoud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "glaskerien", "candidates": ["glasker", "klasker"], "choice": "glasker", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "statudoù", "candidates": ["statud"], "choice": "statud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gimiourien", "candidates": ["kimiour"], "choice": "kimiour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "daelioù", "candidates": ["dael"], "choice": "dael", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kavadennoù", "candidates": ["kavadenn", "gavadenn"], "choice": "kavadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "orinoù", "candidates": ["orin"], "choice": "orin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'henverboù", "candidates": ["c'henverb", "kenverb"], "choice": "c'henverb", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "adverboù", "candidates": ["adverb"], "choice": "adverb", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "spizerioù", "candidates": ["spizer"], "choice": "spizer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "begoù", "candidates": ["beg", "peg"], "choice": "beg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "roudadoù", "candidates": ["roudad"], "choice": "roudad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "priedoù", "candidates": ["pried"], "choice": "pried", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ekologourien", "candidates": ["ekologour"], "choice": "ekologour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bedoù", "candidates": ["bed"], "choice": "bed", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arvezioù", "candidates": ["arvez"], "choice": "arvez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "steredennoù", "candidates": ["steredenn"], "choice": "steredenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fiñvadennoù", "candidates": ["fiñvadenn"], "choice": "fiñvadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "medisined", "candidates": ["medisin"], "choice": "medisin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stokelloù", "candidates": ["stokell"], "choice": "stokell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "varregezhioù", "candidates": ["varregezh", "barregezh"], "choice": "varregezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "wazed", "candidates": ["waz", "gwaz"], "choice": "waz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "foromoù", "candidates": ["forom"], "choice": "forom", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "adeiladezhioù", "candidates": ["adeiladezh"], "choice": "adeiladezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'houstoù", "candidates": ["goust", "koust"], "choice": "goust", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kenstrivadegoù", "candidates": ["kenstrivadeg", "genstrivadeg"], "choice": "kenstrivadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "batromoù", "candidates": ["batrom", "patrom"], "choice": "batrom", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "marc'hoù", "candidates": ["marc'h"], "choice": "marc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "treoù", "candidates": ["tre", "dre"], "choice": "tre", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "barnerien", "candidates": ["barner"], "choice": "barner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ziskibled", "candidates": ["ziskibl", "diskibl"], "choice": "ziskibl", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "daveoù", "candidates": ["dave"], "choice": "dave", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stlennoù", "candidates": ["stlenn"], "choice": "stlenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hevredigezhoù", "candidates": ["c'hevredigezh", "gevredigezh", "kevredigezh"], "choice": "c'hevredigezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kazetennoù", "candidates": ["gazetenn"], "choice": "gazetenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "trouzioù", "candidates": ["trouz"], "choice": "trouz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "remziadoù", "candidates": ["remziad"], "choice": "remziad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skoazelloù", "candidates": ["skoazell"], "choice": "skoazell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "riskloù", "candidates": ["riskl"], "choice": "riskl", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tablezoù", "candidates": ["tablez"], "choice": "tablez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "linennadoù", "candidates": ["linennad"], "choice": "linennad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diskoulmoù", "candidates": ["diskoulm"], "choice": "diskoulm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nijerien", "candidates": ["nijer"], "choice": "nijer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "monumantoù", "candidates": ["monumant"], "choice": "monumant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kelien", "candidates": ["kel"], "choice": "kel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "danvezennoù", "candidates": ["danvezenn"], "choice": "danvezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "displegadurioù", "candidates": ["displegadur"], "choice": "displegadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "berc'henned", "candidates": ["perc'henn"], "choice": "perc'henn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "marevezhioù", "candidates": ["marevezh"], "choice": "marevezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwarded", "candidates": ["gward"], "choice": "gward", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hendivizoù", "candidates": ["c'hendiviz", "kendiviz"], "choice": "c'hendiviz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "koulzadoù", "candidates": ["koulzad"], "choice": "koulzad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "priñsed", "candidates": ["priñs"], "choice": "priñs", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skoilhoù", "candidates": ["skoilh"], "choice": "skoilh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lesanvioù", "candidates": ["lesanv"], "choice": "lesanv", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "renadoù", "candidates": ["renad"], "choice": "renad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tamalloù", "candidates": ["tamall", "damall"], "choice": "tamall", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "virourien", "candidates": ["mirour"], "choice": "mirour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kinkladurioù", "candidates": ["kinkladur"], "choice": "kinkladur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "liesseurted", "candidates": ["liesseurt"], "choice": "liesseurt", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dastumadoù", "candidates": ["dastumad"], "choice": "dastumad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mirdioù", "candidates": ["mirdi"], "choice": "mirdi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vedaoù", "candidates": ["veda"], "choice": "veda", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aberzhioù", "candidates": ["aberzh"], "choice": "aberzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "soniadoù", "candidates": ["soniad"], "choice": "soniad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "uhelennoù", "candidates": ["uhelenn"], "choice": "uhelenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fotoioù", "candidates": ["foto"], "choice": "foto", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diazadoù", "candidates": ["diazad"], "choice": "diazad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dogmoù", "candidates": ["dogm"], "choice": "dogm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "katoliked", "candidates": ["katolik", "gatolik"], "choice": "katolik", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enezegoù", "candidates": ["enezeg"], "choice": "enezeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "senedourien", "candidates": ["senedour"], "choice": "senedour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "senedoù", "candidates": ["sened"], "choice": "sened", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diskibled", "candidates": ["diskibl"], "choice": "diskibl", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bolzioù", "candidates": ["bolz"], "choice": "bolz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "talvoudegezhioù", "candidates": ["talvoudegezh", "dalvoudegezh"], "choice": "talvoudegezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bolitikourien", "candidates": ["politikour"], "choice": "politikour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pavioù", "candidates": ["bav"], "choice": "bav", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "prouennoù", "candidates": ["prouenn"], "choice": "prouenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bengőioù", "candidates": ["pengő"], "choice": "pengő", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "krouadurioù", "candidates": ["krouadur"], "choice": "krouadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aktoù", "candidates": ["akt"], "choice": "akt", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwirionezioù", "candidates": ["gwirionez"], "choice": "gwirionez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aked", "candidates": ["ak"], "choice": "ak", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'houlzioù", "candidates": ["c'houlz", "goulz", "koulz"], "choice": "c'houlz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "beajourien", "candidates": ["beajour"], "choice": "beajour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "torgennoù", "candidates": ["torgenn", "dorgenn"], "choice": "torgenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "volcheviked", "candidates": ["bolchevik"], "choice": "bolchevik", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ouzbeked", "candidates": ["ouzbek"], "choice": "ouzbek", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "troc'hadoù", "candidates": ["troc'had"], "choice": "troc'had", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "parezed", "candidates": ["barez"], "choice": "barez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mennoù", "candidates": ["menn"], "choice": "menn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "moneizoù", "candidates": ["moneiz"], "choice": "moneiz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "profoù", "candidates": ["prof"], "choice": "prof", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diagoned", "candidates": ["diagon"], "choice": "diagon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mareadoù", "candidates": ["maread"], "choice": "maread", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "estrañjourien", "candidates": ["estrañjour"], "choice": "estrañjour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eneberien", "candidates": ["eneber"], "choice": "eneber", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gorreadoù", "candidates": ["gorread"], "choice": "gorread", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dispac'herien", "candidates": ["dispac'her"], "choice": "dispac'her", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dreuzoù", "candidates": ["dreuz", "treuz"], "choice": "dreuz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mesaerien", "candidates": ["mesaer"], "choice": "mesaer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "reizhadennoù", "candidates": ["reizhadenn"], "choice": "reizhadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "prunenned", "candidates": ["prunenn"], "choice": "prunenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "abrikezenned", "candidates": ["abrikezenn"], "choice": "abrikezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kolloù", "candidates": ["koll", "goll"], "choice": "koll", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kevratoù", "candidates": ["kevrat", "gevrat"], "choice": "kevrat", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gampioned", "candidates": ["gampion", "kampion"], "choice": "gampion", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nasoed", "candidates": ["naso"], "choice": "naso", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "steredoniourien", "candidates": ["steredoniour"], "choice": "steredoniour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kelc'hioù", "candidates": ["kelc'h"], "choice": "kelc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skouerennoù", "candidates": ["skouerenn"], "choice": "skouerenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "benvegioù", "candidates": ["benveg"], "choice": "benveg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gresianed", "candidates": ["gresian"], "choice": "gresian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tierniezhioù", "candidates": ["tierniezh", "dierniezh"], "choice": "tierniezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "chanterioù", "candidates": ["chanter"], "choice": "chanter", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "doueoniourien", "candidates": ["doueoniour"], "choice": "doueoniour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'heloù", "candidates": ["kel"], "choice": "kel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "protestanted", "candidates": ["protestant"], "choice": "protestant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "need", "candidates": ["ne"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "noblañsoù", "candidates": ["noblañs"], "choice": "noblañs", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "adjaed", "candidates": ["adja"], "choice": "adja", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hlanoù", "candidates": ["c'hlan", "glan", "klan"], "choice": "c'hlan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "themoù", "candidates": ["them"], "choice": "them", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "douaroniourien", "candidates": ["douaroniour"], "choice": "douaroniour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hlasadoù", "candidates": ["c'hlasad"], "choice": "c'hlasad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fozioù", "candidates": ["foz", "poz"], "choice": "foz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "galianed", "candidates": ["galian"], "choice": "galian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "germaned", "candidates": ["german", "kerman"], "choice": "german", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "borzhioù", "candidates": ["borzh", "porzh"], "choice": "borzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vagadoù", "candidates": ["bagad"], "choice": "bagad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "embannerien", "candidates": ["embanner"], "choice": "embanner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skrivadurioù", "candidates": ["skrivadur"], "choice": "skrivadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "troc'hoù", "candidates": ["troc'h", "droc'h"], "choice": "troc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tokoù", "candidates": ["tok", "dok"], "choice": "tok", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "komzerien", "candidates": ["komzer", "gomzer"], "choice": "komzer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bizoù", "candidates": ["biz", "piz"], "choice": "biz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "martezeadennoù", "candidates": ["martezeadenn"], "choice": "martezeadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bennaked", "candidates": ["bennak"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dougoù", "candidates": ["doug"], "choice": "doug", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vrezelioù", "candidates": ["vrezel", "brezel"], "choice": "vrezel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "milourien", "candidates": ["milour"], "choice": "milour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kefluskerioù", "candidates": ["keflusker", "geflusker"], "choice": "keflusker", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oberiantizoù", "candidates": ["oberiantiz"], "choice": "oberiantiz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "displegadennoù", "candidates": ["displegadenn"], "choice": "displegadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vodadegoù", "candidates": ["vodadeg", "bodadeg"], "choice": "vodadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "selloù", "candidates": ["sell"], "choice": "sell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arc'hwelioù", "candidates": ["arc'hwel"], "choice": "arc'hwel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "veajourien", "candidates": ["beajour"], "choice": "beajour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gomzed", "candidates": ["gomz", "komz"], "choice": "gomz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lavarennoù", "candidates": ["lavarenn"], "choice": "lavarenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'henseurted", "candidates": ["genseurt"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "derezioù", "candidates": ["derez"], "choice": "derez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "anarkourien", "candidates": ["anarkour"], "choice": "anarkour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "enorioù", "candidates": ["enor"], "choice": "enor", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "argemmoù", "candidates": ["argemm"], "choice": "argemm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "labelioù", "candidates": ["label"], "choice": "label", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bommoù", "candidates": ["bomm"], "choice": "bomm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "moien", "candidates": ["mo"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'harakterioù", "candidates": ["karakter"], "choice": "karakter", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sonaozerien", "candidates": ["sonaozer"], "choice": "sonaozer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hostezennoù", "candidates": ["gostezenn", "kostezenn"], "choice": "gostezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "evezhiadennoù", "candidates": ["evezhiadenn"], "choice": "evezhiadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "konted", "candidates": ["kont", "gont"], "choice": "kont", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kengorioù", "candidates": ["kengor"], "choice": "kengor", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ened", "candidates": ["en"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "keuzioù", "candidates": ["keuz"], "choice": "keuz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ritoù", "candidates": ["rit"], "choice": "rit", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fenomenoù", "candidates": ["fenomen"], "choice": "fenomen", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "toned", "candidates": ["ton", "don"], "choice": "ton", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "letrennoù", "candidates": ["letrenn"], "choice": "letrenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gladoù", "candidates": ["glad"], "choice": "glad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vetoù", "candidates": ["vet", "bet", "met"], "choice": "vet", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pidjinoù", "candidates": ["pidjin"], "choice": "pidjin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hreoloù", "candidates": ["greol", "kreol"], "choice": "greol", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mevelien", "candidates": ["mevel"], "choice": "mevel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "leaned", "candidates": ["lean"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pled", "candidates": ["bl"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "videoioù", "candidates": ["video"], "choice": "video", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gloareged", "candidates": ["gloareg", "kloareg"], "choice": "gloareg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "penngerioù", "candidates": ["pennger"], "choice": "pennger", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "goueloù", "candidates": ["gouel"], "choice": "gouel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mareadegoù", "candidates": ["mareadeg"], "choice": "mareadeg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ereadurioù", "candidates": ["ereadur"], "choice": "ereadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ebed", "candidates": ["eb"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "levraouegerien", "candidates": ["levraoueger"], "choice": "levraoueger", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "yezhadurioù", "candidates": ["yezhadur"], "choice": "yezhadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "foarioù", "candidates": ["foar"], "choice": "foar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skinwelerioù", "candidates": ["skinweler"], "choice": "skinweler", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "plegoù", "candidates": ["pleg"], "choice": "pleg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gilometradoù", "candidates": ["kilometrad"], "choice": "kilometrad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gumunioù", "candidates": ["gumun", "kumun"], "choice": "gumun", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kevrennoù", "candidates": ["kevrenn"], "choice": "kevrenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bourc'hizien", "candidates": ["bourc'hiz"], "choice": "bourc'hiz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "endalc'herien", "candidates": ["endalc'her"], "choice": "endalc'her", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kanolioù", "candidates": ["kanol", "ganol"], "choice": "kanol", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "karterioù", "candidates": ["karter"], "choice": "karter", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kendistagadurioù", "candidates": ["kendistagadur"], "choice": "kendistagadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kenarroudoù", "candidates": ["kenarroud"], "choice": "kenarroud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "treuzskrivadurioù", "candidates": ["treuzskrivadur"], "choice": "treuzskrivadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "istachennoù", "candidates": ["istachenn"], "choice": "istachenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hartennoù", "candidates": ["gartenn", "kartenn"], "choice": "gartenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwezennoù", "candidates": ["gwezenn"], "choice": "gwezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "chien", "candidates": ["ch"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "etreoberioù", "candidates": ["etreober"], "choice": "etreober", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stagadennoù", "candidates": ["stagadenn"], "choice": "stagadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fonksionoù", "candidates": ["fonksion"], "choice": "fonksion", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "zeskrivadurioù", "candidates": ["deskrivadur"], "choice": "deskrivadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hinnigoù", "candidates": ["c'hinnig", "ginnig", "kinnig"], "choice": "kinnig", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pleustroù", "candidates": ["pleustr"], "choice": "pleustr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hasoù", "candidates": ["c'has", "gas", "kas"], "choice": "kas", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kemmadurioù", "candidates": ["kemmadur"], "choice": "kemmadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hornadoù", "candidates": ["c'hornad", "kornad"], "choice": "kornad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "based", "candidates": ["bas", "pas"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hostezioù", "candidates": ["gostez", "kostez"], "choice": "kostez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diennoù", "candidates": ["dienn"], "choice": "dienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "henoniourien", "candidates": ["henoniour"], "choice": "henoniour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "isrummadoù", "candidates": ["isrummad"], "choice": "isrummad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "techoù", "candidates": ["dech"], "choice": "dech", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "annezerien", "candidates": ["annezer"], "choice": "annezer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "strolloù", "candidates": ["stroll"], "choice": "stroll", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "metroù", "candidates": ["metr"], "choice": "metr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "substratoù", "candidates": ["substrat"], "choice": "substrat", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gorreoù", "candidates": ["gorre"], "choice": "gorre", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bartikulennoù", "candidates": ["bartikulenn"], "choice": "bartikulenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arvezoù", "candidates": ["arvez"], "choice": "arvez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sizhunioù", "candidates": ["sizhun"], "choice": "sizhun", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vezeien", "candidates": ["veze"], "choice": "veze", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "frekañsoù", "candidates": ["frekañs"], "choice": "frekañs", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mikroprosesorioù", "candidates": ["mikroprosesor"], "choice": "mikroprosesor", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "matematikoù", "candidates": ["matematik"], "choice": "matematik", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pakadoù", "candidates": ["pakad"], "choice": "pakad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "marilhoù", "candidates": ["marilh"], "choice": "marilh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "monedoù", "candidates": ["moned"], "choice": "moned", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwiskadoù", "candidates": ["gwiskad"], "choice": "gwiskad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gouarnourien", "candidates": ["gouarnour"], "choice": "gouarnour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwikefreoù", "candidates": ["gwikefre"], "choice": "gwikefre", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lamadurioù", "candidates": ["lamadur"], "choice": "lamadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "redioù", "candidates": ["red"], "choice": "red", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "urzhiadoù", "candidates": ["urzhiad"], "choice": "urzhiad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "amredoù", "candidates": ["amred"], "choice": "amred", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kodoù", "candidates": ["kod", "god"], "choice": "kod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ledoù", "candidates": ["led"], "choice": "led", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dezerzhioù", "candidates": ["dezerzh"], "choice": "dezerzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ribouloù", "candidates": ["riboul"], "choice": "riboul", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hulturioù", "candidates": ["c'hultur"], "choice": "c'hultur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwazhioù", "candidates": ["gwazh"], "choice": "gwazh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stajoù", "candidates": ["staj"], "choice": "staj", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ofiserien", "candidates": ["ofiser"], "choice": "ofiser", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hrogadoù", "candidates": ["c'hrogad", "krogad"], "choice": "krogad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gementadoù", "candidates": ["kementad"], "choice": "kementad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kilometradoù", "candidates": ["kilometrad"], "choice": "kilometrad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "leanezed", "candidates": ["leanez"], "choice": "leanez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kenlabourerien", "candidates": ["kenlabourer"], "choice": "kenlabourer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kadored", "candidates": ["kador", "gador"], "choice": "kador", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dornlevrioù", "candidates": ["dornlevr"], "choice": "dornlevr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skingomzoù", "candidates": ["skingomz"], "choice": "skingomz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vilinoù", "candidates": ["vilin", "milin"], "choice": "milin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tanioù", "candidates": ["tan", "dan", "dani"], "choice": "dan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sikourioù", "candidates": ["sikour"], "choice": "sikour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ofisialed", "candidates": ["ofisial"], "choice": "ofisial", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "alvokaded", "candidates": ["alvokad"], "choice": "alvokad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "damkaniezhioù", "candidates": ["damkaniezh"], "choice": "damkaniezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ajañsoù", "candidates": ["ajañs"], "choice": "ajañs", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oadoù", "candidates": ["oad"], "choice": "oad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "varzhonegoù", "candidates": ["varzhoneg", "barzhoneg"], "choice": "barzhoneg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fuc'helloù", "candidates": ["fuc'hell"], "choice": "fuc'hell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hefluskerioù", "candidates": ["geflusker", "keflusker"], "choice": "keflusker", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aerborzhioù", "candidates": ["aerborzh"], "choice": "aerborzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gêraozourien", "candidates": ["gêraozour"], "choice": "gêraozour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dañvezioù", "candidates": ["dañvez"], "choice": "dañvez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mammoù", "candidates": ["mamm"], "choice": "mamm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "olifanted", "candidates": ["olifant"], "choice": "olifant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vaoourien", "candidates": ["maoour"], "choice": "maoour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "troadikelloù", "candidates": ["droadikell"], "choice": "droadikell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rodoù", "candidates": ["rod"], "choice": "rod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tavarnioù", "candidates": ["tavarn", "davarn"], "choice": "davarn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "levezonioù", "candidates": ["levezon", "levezoni"], "choice": "levezon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "farouelled", "candidates": ["farouell"], "choice": "farouell", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kombodoù", "candidates": ["kombod", "gombod"], "choice": "gombod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tresennoù", "candidates": ["dresenn"], "choice": "dresenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vannoù", "candidates": ["vann", "bann", "mann"], "choice": "vann", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "grogadoù", "candidates": ["krogad"], "choice": "krogad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "uhelderioù", "candidates": ["uhelder"], "choice": "uhelder", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "filmaozerien", "candidates": ["filmaozer"], "choice": "filmaozer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arkeologourien", "candidates": ["arkeologour"], "choice": "arkeologour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "demploù", "candidates": ["templ"], "choice": "templ", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "hadoù", "candidates": ["had"], "choice": "had", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bernioù", "candidates": ["bern"], "choice": "bern", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dezennoù", "candidates": ["dezenn", "tezenn"], "choice": "dezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gleñvedoù", "candidates": ["gleñved", "kleñved"], "choice": "gleñved", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "leninourien", "candidates": ["leninour"], "choice": "leninour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "jeneraled", "candidates": ["jeneral"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vedisined", "candidates": ["medisin"], "choice": "medisin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eostoù", "candidates": ["eost"], "choice": "eost", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "milinoù", "candidates": ["milin"], "choice": "milin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "trenkennoù", "candidates": ["drenkenn"], "choice": "drenkenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emsavioù", "candidates": ["emsav"], "choice": "emsav", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "termenadurioù", "candidates": ["termenadur", "dermenadur"], "choice": "termenadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "plac'hed", "candidates": ["plac'h", "blac'h"], "choice": "plac'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kendivizadoù", "candidates": ["kendivizad"], "choice": "kendivizad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "senennoù", "candidates": ["senenn"], "choice": "senenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "werzennoù", "candidates": ["werzenn", "gwerzenn"], "choice": "werzenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "komediennoù", "candidates": ["komedienn", "gomedienn"], "choice": "komedienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "festivalioù", "candidates": ["festival"], "choice": "festival", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "amourouzien", "candidates": ["amourouz"], "choice": "amourouz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "plegennoù", "candidates": ["blegenn"], "choice": "blegenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "droioù", "candidates": ["dro", "tro"], "choice": "dro", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dudennoù", "candidates": ["dudenn", "tudenn"], "choice": "dudenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'horventennoù", "candidates": ["gorventenn", "korventenn"], "choice": "gorventenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "zoueed", "candidates": ["zoue", "doue"], "choice": "zoue", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "muntroù", "candidates": ["muntr"], "choice": "muntr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arnodskridoù", "candidates": ["arnodskrid"], "choice": "arnodskrid", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "zollaroù", "candidates": ["dollar"], "choice": "dollar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "skrapadennoù", "candidates": ["skrapadenn"], "choice": "skrapadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dorioù", "candidates": ["dor", "tor"], "choice": "dor", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "beredoù", "candidates": ["bered"], "choice": "bered", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "goañvioù", "candidates": ["goañv"], "choice": "goañv", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "otoioù", "candidates": ["oto"], "choice": "oto", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'huzulioù", "candidates": ["c'huzul", "guzul", "kuzul"], "choice": "c'huzul", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bolitikerien", "candidates": ["politiker"], "choice": "politiker", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bioù", "candidates": ["bi", "pi"], "choice": "bi", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "balioù", "candidates": ["bal", "pal", "bali", "pali"], "choice": "bal", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "manerioù", "candidates": ["maner"], "choice": "maner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "savourien", "candidates": ["savour"], "choice": "savour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "toennoù", "candidates": ["toenn", "doenn"], "choice": "toenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gweleoù", "candidates": ["gwele"], "choice": "gwele", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "koubladoù", "candidates": ["koublad"], "choice": "koublad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "binioù", "candidates": ["bin"], "choice": "bin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diskoù", "candidates": ["disk"], "choice": "disk", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "zadoù", "candidates": ["zad", "dad", "tad"], "choice": "zad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "uzinoù", "candidates": ["uzin"], "choice": "uzin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "blakennoù", "candidates": ["blakenn", "plakenn"], "choice": "blakenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "munutennoù", "candidates": ["munutenn"], "choice": "munutenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lagadoù", "candidates": ["lagad"], "choice": "lagad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "luc'hskeudennerien", "candidates": ["luc'hskeudenner"], "choice": "luc'hskeudenner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "blogoù", "candidates": ["blog"], "choice": "blog", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emgavioù", "candidates": ["emgav"], "choice": "emgav", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "formulennoù", "candidates": ["formulenn"], "choice": "formulenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "abostoled", "candidates": ["abostol"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "penngefioù", "candidates": ["penngef"], "choice": "penngef", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "reuzioù", "candidates": ["reuz"], "choice": "reuz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "atomennoù", "candidates": ["atomenn"], "choice": "atomenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ionoù", "candidates": ["ion"], "choice": "ion", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lammoù", "candidates": ["lamm"], "choice": "lamm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aezhennoù", "candidates": ["aezhenn"], "choice": "aezhenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hornioù", "candidates": ["c'horn", "gorn", "korn"], "choice": "korn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "talioù", "candidates": ["tal", "dal"], "choice": "tal", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "nukleidoù", "candidates": ["nukleid"], "choice": "nukleid", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "masoù", "candidates": ["mas"], "choice": "mas", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "degemererien", "candidates": ["degemerer", "tegemerer"], "choice": "degemerer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aradennadoù", "candidates": ["aradennad"], "choice": "aradennad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "demokratelezhioù", "candidates": ["demokratelezh"], "choice": "demokratelezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "karakterioù", "candidates": ["karakter"], "choice": "karakter", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "temploù", "candidates": ["templ"], "choice": "templ", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "brederourien", "candidates": ["prederour"], "choice": "prederour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kelennadurezhioù", "candidates": ["kelennadurezh", "gelennadurezh"], "choice": "kelennadurezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bunked", "candidates": ["punk"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "barroù", "candidates": ["barr"], "choice": "barr", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'humuniezhoù", "candidates": ["gumuniezh", "kumuniezh"], "choice": "kumuniezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "henc'hresianed", "candidates": ["henc'hresian"], "choice": "henc'hresian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'haozeadennoù", "candidates": ["kaozeadenn"], "choice": "kaozeadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kendalc'hioù", "candidates": ["kendalc'h", "gendalc'h"], "choice": "kendalc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kuzulioù", "candidates": ["kuzul", "guzul"], "choice": "kuzul", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ledredoù", "candidates": ["ledred"], "choice": "ledred", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lignezoù", "candidates": ["lignez"], "choice": "lignez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "perc'henned", "candidates": ["perc'henn"], "choice": "perc'henn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "klannoù", "candidates": ["glann"], "choice": "glann", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gitarourien", "candidates": ["gitarour"], "choice": "gitarour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kaniennoù", "candidates": ["kanienn", "ganienn"], "choice": "kanienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "emgannerien", "candidates": ["emganner"], "choice": "emganner", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "amatourien", "candidates": ["amatour"], "choice": "amatour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tournezoù", "candidates": ["tournez"], "choice": "tournez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stummadurioù", "candidates": ["stummadur"], "choice": "stummadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "uhelgompezennoù", "candidates": ["uhelgompezenn"], "choice": "uhelgompezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "imbourc'hioù", "candidates": ["imbourc'h"], "choice": "imbourc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pastored", "candidates": ["pastor"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "priñselezhioù", "candidates": ["priñselezh", "briñselezh"], "choice": "priñselezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "traoniennoù", "candidates": ["traonienn", "draonienn"], "choice": "traonienn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fosiloù", "candidates": ["fosil"], "choice": "fosil", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hustumoù", "candidates": ["gustum", "kustum"], "choice": "kustum", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vareadoù", "candidates": ["maread"], "choice": "maread", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vrogarourien", "candidates": ["brogarour"], "choice": "brogarour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "barnadennoù", "candidates": ["barnadenn"], "choice": "barnadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gelaouennoù", "candidates": ["gelaouenn", "kelaouenn"], "choice": "gelaouenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diazezerien", "candidates": ["diazezer"], "choice": "diazezer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "intañvezed", "candidates": ["intañvez"], "choice": "intañvez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oueloù", "candidates": ["ouel"], "choice": "ouel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lavared", "candidates": ["lavar"], "choice": "lavar", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'houlennoù", "candidates": ["c'houlenn", "goulenn"], "choice": "c'houlenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "oberourien", "candidates": ["oberour"], "choice": "oberour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mizoù", "candidates": ["miz"], "choice": "miz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "stokoù", "candidates": ["stok"], "choice": "stok", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sizhunvezhioù", "candidates": ["sizhunvezh"], "choice": "sizhunvezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "frered", "candidates": ["frer"], "choice": "frer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "goloioù", "candidates": ["golo"], "choice": "golo", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vrezelourien", "candidates": ["brezelour"], "choice": "brezelour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bannlevioù", "candidates": ["bannlev"], "choice": "bannlev", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kleved", "candidates": ["klev", "glev"], "choice": "klev", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sankennoù", "candidates": ["sankenn"], "choice": "sankenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lavaoù", "candidates": ["lava"], "choice": "lava", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dadjiked", "candidates": ["tadjik"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vroadoù", "candidates": ["vroad", "broad"], "choice": "vroad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bourc'hioù", "candidates": ["bourc'h"], "choice": "bourc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "perc'henniezhioù", "candidates": ["perc'henniezh", "berc'henniezh"], "choice": "perc'henniezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mirvaoù", "candidates": ["mirva"], "choice": "mirva", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aotrouniezhioù", "candidates": ["aotrouniezh"], "choice": "aotrouniezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dremmoù", "candidates": ["dremm"], "choice": "dremm", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fenikianed", "candidates": ["fenikian"], "choice": "fenikian", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "arzhed", "candidates": ["arzh"], "choice": "arzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "genadoù", "candidates": ["genad"], "choice": "genad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "temperadurioù", "candidates": ["temperadur"], "choice": "temperadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "aspadennoù", "candidates": ["aspadenn"], "choice": "aspadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eztaoladurioù", "candidates": ["eztaoladur"], "choice": "eztaoladur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "keloù", "candidates": ["kel"], "choice": "kel", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "donennoù", "candidates": ["donenn", "tonenn"], "choice": "donenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'handaed", "candidates": ["ganda"], "choice": "ganda", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'henvreuriezhoù", "candidates": ["kenvreuriezh"], "choice": "kenvreuriezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "marc'heged", "candidates": ["marc'heg"], "choice": "marc'heg", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "raned", "candidates": ["ran"], "choice": "ran", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "dailhoù", "candidates": ["tailh"], "choice": "tailh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kaozeadennoù", "candidates": ["kaozeadenn"], "choice": "kaozeadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "krafoù", "candidates": ["graf"], "choice": "graf", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "asizoù", "candidates": ["asiz"], "choice": "asiz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "daoù", "candidates": ["da", "ta"], "choice": "da", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'houbladoù", "candidates": ["c'houblad", "koublad"], "choice": "c'houblad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "simbalennoù", "candidates": ["simbalenn"], "choice": "simbalenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ivoned", "candidates": ["ivon"], "choice": "ivon", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "jezuisted", "candidates": ["jezuist"], "choice": "jezuist", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "jedoniourien", "candidates": ["jedoniour"], "choice": "jedoniour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "inkaed", "candidates": ["inka"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pennlizherennoù", "candidates": ["pennlizherenn"], "choice": "pennlizherenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ereoù", "candidates": ["ere"], "choice": "ere", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "merourien", "candidates": ["merour"], "choice": "merour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kredoù", "candidates": ["kred", "gred"], "choice": "kred", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "produadurioù", "candidates": ["produadur"], "choice": "produadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eneoù", "candidates": ["ene"], "choice": "ene", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vesaerien", "candidates": ["mesaer"], "choice": "mesaer", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "treuzoù", "candidates": ["treuz", "dreuz"], "choice": "treuz", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kleuzeurioù", "candidates": ["kleuzeur"], "choice": "kleuzeur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "jarloù", "candidates": ["jarl"], "choice": "jarl", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bravigoù", "candidates": ["bravig"], "choice": "bravig", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vaouezed", "candidates": ["vaouez", "baouez", "maouez"], "choice": "vaouez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vabigoù", "candidates": ["mabig"], "choice": "mabig", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "verc'hed", "candidates": ["verc'h", "merc'h"], "choice": "verc'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "armerzhioù", "candidates": ["armerzh"], "choice": "armerzh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gefredourien", "candidates": ["kefredour"], "choice": "kefredour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "runoù", "candidates": ["run"], "choice": "run", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vartoloded", "candidates": ["martolod"], "choice": "martolod", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'herezenned", "candidates": ["kerezenn"], "choice": "kerezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kerezenned", "candidates": ["kerezenn"], "choice": "kerezenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "euredoù", "candidates": ["eured"], "choice": "eured", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "faskourien", "candidates": ["faskour"], "choice": "faskour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vouezhioù", "candidates": ["vouezh", "bouezh", "mouezh"], "choice": "vouezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "poulloù", "candidates": ["poull"], "choice": "poull", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "latined", "candidates": ["latin"], "choice": "latin", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "serbed", "candidates": ["serb"], "choice": "serb", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "energiezhioù", "candidates": ["energiezh"], "choice": "energiezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "medalennoù", "candidates": ["medalenn"], "choice": "medalenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gantonioù", "candidates": ["ganton", "kanton"], "choice": "ganton", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "c'hanioù", "candidates": ["c'han", "gan", "kan", "kani"], "choice": "c'han", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kanioù", "candidates": ["kan", "gan", "kani"], "choice": "kan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "zaouioù", "candidates": ["zaou", "daou", "taou"], "choice": "zaou", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "metalioù", "candidates": ["metal"], "choice": "metal", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "voltadurioù", "candidates": ["voltadur"], "choice": "voltadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vered", "candidates": ["ber", "mer"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "fabien", "candidates": ["pab"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "chaseourien", "candidates": ["chaseour"], "choice": "chaseour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "lec'hiadoù", "candidates": ["lec'hiad"], "choice": "lec'hiad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "plasennoù", "candidates": ["plasenn", "blasenn"], "choice": "plasenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "deiziadoù", "candidates": ["deiziad"], "choice": "deiziad", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "rouanezed", "candidates": ["rouanez"], "choice": "rouanez", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "akademiezhioù", "candidates": ["akademiezh"], "choice": "akademiezh", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gored", "candidates": ["kor"], "choice": null, "accepted": false, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "erbedadennoù", "candidates": ["erbedadenn"], "choice": "erbedadenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "gwarantoù", "candidates": ["gwarant"], "choice": "gwarant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "tudoù", "candidates": ["tud", "dud"], "choice": "tud", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "alaned", "candidates": ["alan"], "choice": "alan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "bec'hed", "candidates": ["bec'h"], "choice": "bec'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vareoù", "candidates": ["vare", "mare"], "choice": "vare", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "azvented", "candidates": ["azvent"], "choice": "azvent", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "sakramantoù", "candidates": ["sakramant"], "choice": "sakramant", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "anglikaned", "candidates": ["anglikan"], "choice": "anglikan", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "eilennoù", "candidates": ["eilenn"], "choice": "eilenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "mikroioù", "candidates": ["mikro"], "choice": "mikro", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "pistennoù", "candidates": ["pistenn"], "choice": "pistenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "astennoù", "candidates": ["astenn"], "choice": "astenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "vaoured", "candidates": ["baour"], "choice": "baour", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "kartaoù", "candidates": ["karta", "garta"], "choice": "karta", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "deverioù", "candidates": ["dever"], "choice": "dever", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "diazezadurioù", "candidates": ["diazezadur"], "choice": "diazezadur", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "drec'hioù", "candidates": ["drec'h", "trec'h"], "choice": "drec'h", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}
+{"form": "ikonennoù", "candidates": ["ikonenn"], "choice": "ikonenn", "accepted": true, "pass": "plural", "model": "meta-llama/llama-3.1-8b-instruct"}

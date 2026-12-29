@@ -123,7 +123,7 @@ async def _solve_all(jobs, llm, kg_version):
     async with stdio_client(server) as (r, w), ClientSession(r, w) as session:
         await session.initialize()
         tools = "\n".join(f"- {t.name}({', '.join(t.inputSchema.get('properties', {}))}) : {t.description}"
-                          for t in (await session.list_tools()).tools if t.name != "kg_stats")
+                          for t in (await session.list_tools()).tools if t.name not in ("kg_stats", "lemmatise"))      # its job is what "lemmatise" does
         gate, done = asyncio.Semaphore(PARALLEL), []
 
         async def one(word, sentence):

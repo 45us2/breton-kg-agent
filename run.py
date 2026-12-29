@@ -4,11 +4,13 @@
 
     v4     agent graph v3.2 (verb forms, then mutations), then graph alone and v4 on dev, graph alone on check
     v5     agent graph v3.3 (v3.2 + plurals), compared with v3.2 on dev, dev2 and check
-    test   test set: copy, seed graph, tools without LLM, agent graph v3.3, LLM zero-shot, v1, v4
+    test   test set, first agent: copy, seed graph, tools without LLM, agent graph v3.3, LLM zero-shot, v1, v4
     gpt5   GPT-5 zero-shot on dev and test (OpenRouter)
     extra  fairer zero-shot references on test: Llama with 1 sentence per request, with and without the treebank's
            lemma conventions, and GPT-5 with the conventions
     react  ReAct agent (the LLM chooses its own tools through MCP) on the words the graph does not settle, on dev and dev2
+    team   second agent (proposer, verifier, judge) on the whole Breton Wikipedia: builds graph "team-llama8b" and its
+           ablation without the LLM, then scores them on every split. Replayed from logs/team.jsonl: needs no API key
     dev, v3   earlier agent versions (v2, v2.1, v3.1), kept for the iteration log
 
 Agent decisions already in logs/ are replayed, so rebuilding a graph whose log is present costs no request.
@@ -17,7 +19,7 @@ Files carry the model: graphs and agent logs a suffix ("-llama8b"; none for 27b)
 import os, subprocess, sys
 import bkg                                                      # loads .env
 
-STAGES = ("dev", "v3", "v4", "v5", "test", "gpt5", "extra", "react")
+STAGES = ("dev", "v3", "v4", "v5", "test", "gpt5", "extra", "react", "team")
 stage = sys.argv[1] if len(sys.argv) > 1 else ""
 size = sys.argv[2].lower() if len(sys.argv) > 2 else "8b"
 OPENROUTER = dict(LLM_BASE_URL="https://openrouter.ai/api/v1", LLM_API_KEY=os.environ.get("OPENROUTER_API_KEY", ""))
@@ -28,7 +30,7 @@ GPT5 = dict(OPENROUTER, LLM_MODEL="openai/gpt-5")               # default reason
 if stage not in STAGES or size not in MODELS:
     sys.exit(__doc__)
 env, S = MODELS[size]
-if not env["LLM_API_KEY"] or stage in ("gpt5", "extra") and not GPT5["LLM_API_KEY"]:
+if stage != "team" and not env["LLM_API_KEY"] or stage in ("gpt5", "extra") and not GPT5["LLM_API_KEY"]:
     sys.exit("Missing API key in .env: OPENROUTER_API_KEY (8b, gpt5) or LLM_API_KEY (27b, Groq).")
 
 
@@ -41,8 +43,8 @@ def agent(version, n=3000, base=None):
     step(["bkg.agent", "--n", str(n), "--version", version, "--tag", version + S] + (["--base", base + S] if base else []))
 
 
-def ev(system, split, kg=None, env=env, bs=15):
-    step(["bkg.evaluate", "--system", system, "--split", split, "--bs", str(bs)] + (["--kg", kg] if kg else []), env)
+def ev(system, split, kg=None, env=env, bs=15, extra=()):
+    step(["bkg.evaluate", "--system", system, "--split", split, "--bs", str(bs), *extra] + (["--kg", kg] if kg else []), env)
 
 
 if stage == "dev":
@@ -74,6 +76,12 @@ elif stage == "extra":
     ev("copy", "test")
     ev("baseline", "test", bs=1); ev("baseline-conv", "test", bs=1)
     ev("baseline-conv", "test", env=GPT5)
+elif stage == "team":
+    step(["bkg.team"])
+    for sp in ["dev", "dev2", "check", "test", "held"]:
+        for k in ["seed2", "team-tools", "team-llama8b"]:
+            ev("rules", sp, k)
+        ev("rules", sp, "seed2", extra=["--graph-only"]); ev("rules", sp, "team-llama8b", extra=["--graph-only"])
 elif stage == "react":
     ev("react", "dev", "v3.3" + S); ev("react", "dev2", "v3.3" + S)
 print(open("results/summary.csv", encoding="utf-8").read())

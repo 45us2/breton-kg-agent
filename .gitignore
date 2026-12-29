@@ -4,4 +4,7 @@
 __pycache__/
 .vscode/
 
+# too large; downloaded again if needed (its word counts are in data/freq_full.json.gz)
+data/corpus_full.txt
+
 # kept on purpose: data/ (corpus, gold data, agent graphs), logs/ (traces), results/ (scores)

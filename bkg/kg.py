@@ -1,11 +1,11 @@
 """Morphological knowledge graph: form and lemma nodes, form -> lemma edges labelled with a rule and an origin
 (who added the link: grammar, KEB conventions or the agent)."""
-import collections, json, os
+import collections, functools, json, os
 import networkx as nx
 from .corpus import DATA, norm
-from .rules import CONV, PARADIGMS, PERS_SUF, PREP
+from .rules import CONV, MORE_CONV, MUT, NOT_VERBS, PARADIGMS, PERS_SUF, PLURALS, PREP, TABLES
 
-DEFAULT = os.environ.get("KG_VERSION", "v3.3-llama8b")          # final graph of the report
+DEFAULT = os.environ.get("KG_VERSION", "team-llama8b")          # final graph of the report
 # Graphs saved before 29 Dec, 22:30 lost the origin of their links: it is recovered from the rule
 ORIGIN = {"paradigme irrégulier": "grammaire", "convention UD": "conventions KEB"}
 
@@ -15,20 +15,34 @@ class KG:
         self.G = G if G is not None else nx.MultiDiGraph()
 
     @classmethod
-    def seed(cls):
+    def seed(cls, full=False):
+        """Hand-written knowledge. full=True adds the full verb tables, irregular plurals and conventions of the second agent."""
         kg = cls()
         for lemma, forms in PARADIGMS.items():
             for f in forms.split(","):
                 kg.add(norm(f.strip()), lemma, "paradigme irrégulier", "grammaire")
         for f, l in CONV.items():
             kg.add(f, l, "convention UD", "conventions KEB")
+        if full:
+            for lemma, (radical, mutated, forms) in TABLES.items():
+                for f in forms.split():
+                    for m in [radical] + mutated.replace("-", " ").split(" ") * bool(radical):
+                        if (g := m + f[len(radical):]) not in kg.G and g not in NOT_VERBS:
+                            kg.add(g, lemma, "paradigme irrégulier", "grammaire")
+            for f, l in PLURALS.items():
+                for m in [f] + [m + f[len(r):] for m, r, _ in MUT if f.startswith(r) and m + f[len(r):] not in kg.G]:
+                    kg.add(m, l, "pluriel irrégulier", "grammaire")
+            for f, l in MORE_CONV.items():
+                if f not in kg.G:
+                    kg.add(f, l, "convention UD", "conventions KEB")
         return kg
 
     @classmethod
     def load(cls, version=DEFAULT):
-        """version: "seed" (hand-written rules only) or the tag of a saved agent graph. A wrong tag is an error."""
-        if version == "seed":
-            return cls.seed()
+        """version: "seed" or "seed2" (hand-written part of the first and second agent) or the tag of a saved agent graph.
+        A wrong tag is an error."""
+        if version in ("seed", "seed2"):
+            return cls.seed(full=version == "seed2")
         with open(f"{DATA}/kg_{version}.json", encoding="utf-8") as f:
             G = nx.node_link_graph(json.load(f), edges="edges")
         for *_, d in G.edges(data=True):
@@ -44,6 +58,11 @@ class KG:
         self.G.add_node(lemma, type="lemma")
         self.G.add_node(form, type="form")
         self.G.add_edge(form, lemma, rule=rule, origin=origin)   # not "source": node-link JSON overwrites that key
+
+    @functools.cached_property
+    def examined(self):
+        """Forms that the second agent has already judged, linked or not."""
+        return set(self.G.graph.get("examined", ()))
 
     def lookup(self, form, prev="", nxt=""):
         """Candidate lemmas for a form, using the previous and next word as context."""

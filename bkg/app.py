@@ -8,7 +8,9 @@ from .kg import DEFAULT, KG
 from .llm import LOG, LLM
 from .react import solve_all
 
-corpus, kg = Corpus(), KG.load()
+kg = KG.load()
+freq = Corpus(full=bool(kg.examined)).freq       # the counts that the graph was built with
+REACT = f"{LOG}/react_v3.3-llama8b.jsonl"        # recorded runs of the ReAct agent
 
 
 def tokenise(sentence):
@@ -26,27 +28,41 @@ def tokenise(sentence):
 def run(sentence, use_llm):
     forms = tokenise(sentence)
     chunk = [[(f, "") for f in forms]]
-    try:                                         # without the LLM: graph alone; with it: v4
-        pred, h = (lemmatise_targeted(chunk, LLM(), kg, corpus.freq) if use_llm else lemmatise(chunk, None, kg))[0]
+    try:                                         # without the LLM: graph + analysis of unknown words; with it: v4
+        pred, h = (lemmatise_targeted(chunk, LLM(), kg, freq) if use_llm else lemmatise(chunk, None, kg, freq if kg.examined else None))[0]
     except SystemExit as e:
         raise gr.Error(str(e))
-    return [[f, p, ", ".join(f"{l} ({r})" for l, r in x["kg"] + x["tools"]) or "?"] for f, p, x in zip(forms, pred, h)]
+    why = lambda f, p, x: ", ".join(f"{l} ({r})" for l, r in x["kg"]) or ("analysed by the tools or the LLM" if p != norm(f) else "?")
+    return [[f, p, why(f, p, x)] for f, p, x in zip(forms, pred, h)]
 
 
 def explore(lemma):
     return [list(x) for x in kg.forms_of(lemma.strip().lower())]
 
 
-def traces(n):
-    path = f"{LOG}/agent_log_{DEFAULT}.jsonl"
-    lines = open(path, encoding="utf-8").read().splitlines()[-int(n):] if os.path.exists(path) else []
-    return [[d["form"], ", ".join(d["candidates"] or []), d["choice"], d["accepted"]] for d in map(json.loads, lines)]
+def decisions():
+    """What each role answered for each form: {form: {"options": [...], "proposer": lemma, "verifier": lemma, "judge": lemma}}."""
+    out = {}
+    for tag in ("v3.2-llama8b", "v3.3-llama8b"):                  # decisions of the first agent, reused as the proposer's
+        for d in map(json.loads, open(f"{LOG}/agent_log_{tag}.jsonl", encoding="utf-8")):
+            out[d["form"]] = {"options": d["candidates"] or [], "proposer": d["choice"] if d["accepted"] else d["form"]}
+    for d in map(json.loads, open(f"{LOG}/team.jsonl", encoding="utf-8")):
+        out.setdefault(d["form"], {}).update({"options": d["options"], d["role"]: d["lemma"]})
+    return out
+
+
+DECISIONS = decisions()
+
+
+def traces(words):
+    wanted = [norm(w) for w in re.split(r"[\s,;]+", words) if w] or sorted(DECISIONS, key=lambda w: -freq[w])[:50]
+    return [[w, freq[w], ", ".join(d.get("options", [])), d.get("proposer", ""), d.get("verifier", ""), d.get("judge", ""),
+             ", ".join(l for l, _ in kg.lookup(w)) or "(no link)"] for w in wanted if (d := DECISIONS.get(w))]
 
 
 def recorded(word):
     """Last run of the ReAct agent on this word in the logs, if any."""
-    path = f"{LOG}/react_{DEFAULT}.jsonl"
-    runs = map(json.loads, open(path, encoding="utf-8")) if os.path.exists(path) else []
+    runs = map(json.loads, open(REACT, encoding="utf-8")) if os.path.exists(REACT) else []
     return next(((r["lemma"], r["steps"], r["sentence"]) for r in reversed(list(runs)) if norm(r["word"]) == norm(word)), None)
 
 
@@ -67,7 +83,7 @@ with gr.Blocks(title="Breton morphological KG") as demo:
     gr.Markdown(f"# Breton morphological knowledge graph\nGraph `{DEFAULT}`: {kg.stats()}")
     with gr.Tab("Lemmatise"):
         s, u = gr.Textbox(label="Breton sentence", value="Lennet he devoa ur gontadenn d'he bugel"), gr.Checkbox(label="Use the LLM")
-        out = gr.Dataframe(headers=["form", "lemma", "hints"])
+        out = gr.Dataframe(headers=["form", "lemma", "why"])
         gr.Button("Run").click(run, [s, u], out)
     with gr.Tab("Watch the agent"):
         w = gr.Textbox(label="Word", value="gontadenn")
@@ -81,8 +97,8 @@ with gr.Blocks(title="Breton morphological KG") as demo:
         o2 = gr.Dataframe(headers=["form", "rule", "origin"])
         gr.Button("Show forms").click(explore, l, o2)
     with gr.Tab("Graph-building decisions"):
-        n = gr.Number(label="Last decisions", value=50)
-        o3 = gr.Dataframe(headers=["form", "candidates", "choice", "accepted"])
+        n = gr.Textbox(label="Forms (empty: the 50 most frequent)", value="gein, viz, chomo, zad, poent, prenet")
+        o3 = gr.Dataframe(headers=["form", "count", "options", "proposer", "verifier", "judge", "lemma in the graph"])
         gr.Button("Load").click(traces, n, o3)
 
 if __name__ == "__main__":

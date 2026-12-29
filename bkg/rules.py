@@ -32,3 +32,35 @@ CONV = {"ar": "an", "al": "an", "r": "an", "'r": "an", "ur": "un", "ul": "un", "
         "d": "da", "de": "da", "dezh": "da", "me": "prpers", "te": "prpers", "eñ": "prpers", "ni": "prpers", "c'hwi": "prpers"}
 PREP = {"d", "de", "dezh", "gan", "ganeo", "ouzh", "diouzh", "war", "dirak", "evit"}   # stems of conjugated prepositions
 PERS_SUF = {"in", "it", "añ", "i", "o", "omp", "oc'h", "on", "out", "eoc'h"}          # their personal endings -> "indirect"
+
+# ---- Added for the second agent (bkg/team.py); graph v3.3 and the first seed do not use what follows ----
+
+# Full tables of the irregular verbs (Wikipedia "Breton grammar" and displeger.bzh), radical forms only: KG.seed(full=True) adds the
+# mutated ones. Forms of three letters or fewer are left out, as most are also function words (an, it, in, is...).
+TABLES = {
+    "bezañ": ("b", "v p", "bezan bezez bezomp bezit bezont bezer bezin bezi bezo bezimp bezot bezoc'h bezint bezor bezen bezes beze "
+              "bezemp bezec'h bezent bezed bimp biot bioc'h bint boen boes boemp boec'h boent boed befen befes befe befemp befec'h "
+              "befent befed befet befomp befont befer bijen bijes bije bijemp bijec'h bijent bijed bezet edod edos emeur"),
+    "ober": ("g", "- c'h", "gran grez graez gra greomp grit greont greer graen graes grae graemp graec'h graent graed gris grejon grejout "
+             "greas grejomp grejoc'h grejont grejod grin gri gray graio graimp greot greoc'h graint greor grafen grafes grafe "
+             "grafemp grafec'h grafent grafed grajen grajes graje grajemp grajec'h grajent grajed graet"),
+    "dont": ("d", "z t", "deuan deuez deuomp deuit deuont deuer deuen deues deue deuemp deuec'h deuent deued deuis deujout deuas deujomp "
+             "deujoc'h deujont deujod deuin deui deuio deuy deuimp deuot deuoc'h deuint deuor deufen deufes deufe deufemp "
+             "deufec'h deufent deufed deufer deujen deujes deuje deujemp deujec'h deujent deujed deuet"),
+    "mont": ("", "", "yelo yafe yaje aemp aec'h aent aeed eomp eont ejon ejout ejomp ejoc'h ejont ejod aimp eoc'h aint afen afes "
+             "afemp afec'h afent afed afer ajen ajes ajemp ajec'h ajent ajed ya vont"),
+    "gouzout": ("g", "- c'h k", "gouzon goar gouzomp gouzoc'h gouzont gouzer gouien gouies gouie gouiemp gouiec'h gouient gouied "
+                "gouezis gouejout gouezas gouejomp gouejoc'h gouejont gouejod gouezin gouezi gouezo gouezimp gouezot gouezoc'h "
+                "gouezint gouezor goufen goufes goufe goufemp goufec'h goufent goufed gouijen gouijes gouije gouijemp gouijec'h "
+                "gouijent gouijed gouezet gouezomp gouezit gouezent"),
+}
+NOT_VERBS = {"poent", "c'hoar"}                           # mutated table forms that are common nouns (point, sister)
+
+# Irregular plurals (Wikipedia, Wikibooks, basic vocabulary lists; kezeg, yer, parkeier and Breizhiz were noted on the development splits)
+PLURALS = {"tud": "den", "bugale": "bugel", "breudeur": "breur", "mibien": "mab", "gwragez": "gwreg", "kon": "ki", "chas": "ki",
+           "listri": "lestr", "kestell": "kastell", "mein": "maen", "brini": "bran", "tiez": "ti", "saozon": "saoz",
+           "kezeg": "marc'h", "yer": "yar", "parkeier": "park", "breizhiz": "breizhad"}
+
+# More conventions of the treebank, noted on the development splits (dev, dev2, check) only
+MORE_CONV = {"hag": "ha", "hor": "hon", "ez": "e", "va": "ma", "am": "ma", "n": "an", "'n": "un", "'ni": "hini", "hi": "prpers",
+             "anezhañ": "direct", "anezho": "direct", "anezhi": "direct", "diout": "diouzh", "ve": "bezañ"}

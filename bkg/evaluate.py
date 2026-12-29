@@ -46,6 +46,12 @@ def hints(forms, kg, freq=None):
     return out
 
 
+def with_unknown(forms, pred, kg, freq):
+    """Second agent: a form that the graph leaves as it is and that the agent never examined is analysed on the spot."""
+    from .team import analyse
+    return [analyse(norm(f), kg, freq) if p == norm(f) else p for f, p in zip(forms, pred)]
+
+
 def rules_pred(forms, h):
     return [x["kg"][0][0] if len({l for l, _ in x["kg"]}) == 1 else norm(f) for f, x in zip(forms, h)]
 
@@ -54,7 +60,8 @@ def lemmatise(chunk, llm, kg=None, freq=None, conv=False):
     """Lemmatises a batch of sentences in one LLM call. Returns [(pred, hints)]."""
     H = [hints([f for f, _ in s], kg, freq) if kg else None for s in chunk]
     if llm is None:
-        return [(rules_pred([f for f, _ in s], h) if h else [norm(f) for f, _ in s], h) for s, h in zip(chunk, H)]
+        P = [rules_pred([f for f, _ in s], h) if h else [norm(f) for f, _ in s] for s, h in zip(chunk, H)]
+        return [(with_unknown([f for f, _ in s], p, kg, freq) if freq else p, h) for s, p, h in zip(chunk, P, H)]
     blocks = []
     for j, (s, h) in enumerate(zip(chunk, H), 1):
         forms = [f for f, _ in s]
@@ -122,14 +129,15 @@ def lemmatise_react(part, llm, kg, kg_version):
     return list(zip(preds, H))
 
 
-def evaluate(system, split_name, bs=15, kg_version=DEFAULT):
+def evaluate(system, split_name, bs=15, kg_version=DEFAULT, unknown=True):
     part = split(split_name)
     llm = None if system in ("copy", "rules", "tools") else LLM()
     no_kg = system in ("copy", "baseline", "baseline-conv")
     kg = (None if no_kg else KG.seed() if system == "v1" else without_llm(kg_version, Corpus().freq) if system == "tools"
           else KG.load(kg_version))
-    freq = Corpus().freq if system in ("v2", "v4") else None
-    name = (system if no_kg or system == "v1" else f"{system}-{kg_version}") + (f"@{llm.model.split('/')[-1]}" if llm else "")
+    spot = system == "rules" and unknown and (kg_version == "seed2" or "examined" in kg.G.graph)       # second agent only
+    freq = Corpus(full=spot).freq if spot or system in ("v2", "v4") else None
+    name = (system if no_kg or system == "v1" else f"{system}-{kg_version}" + ("" if spot or not kg_version.startswith(("team", "seed2")) else "-graphonly")) + (f"@{llm.model.split('/')[-1]}" if llm else "")
     name += f"-bs{bs}" if llm and bs != 15 else ""       # 15 sentences per request unless the name says otherwise
     ok = total = 0
     logs = []
@@ -160,7 +168,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--system", choices=["copy", "baseline", "baseline-conv", "rules", "tools", "v1", "v2", "v3", "v4", "react"], required=True)
     ap.add_argument("--split", choices=["dev", "dev2", "test", "check", "held"], default="dev")
-    ap.add_argument("--kg", default=DEFAULT, help="graph tag (seed, v3.2-llama8b, v3.3-llama8b...)")
+    ap.add_argument("--kg", default=DEFAULT, help="graph tag (seed, seed2, v3.3-llama8b, team-llama8b, team-tools...)")
     ap.add_argument("--bs", type=int, default=15, help="sentences per request")
+    ap.add_argument("--graph-only", action="store_true", help="second agent: do not analyse unknown words on the spot")
     a = ap.parse_args()
-    evaluate(a.system, a.split, a.bs, a.kg)
+    evaluate(a.system, a.split, a.bs, a.kg, not a.graph_only)

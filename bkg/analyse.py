@@ -11,7 +11,7 @@ from .llm import LOG
 CONV = {"an", "un", "ne", "da", "prpers", "indirect", "direct"}     # gold lemmas that are treebank conventions
 SYSTEMS = {"copy": None, "Llama zero-shot": "baseline@llama-3.1-8b-instruct", "Llama 1 sent./request": "baseline@llama-3.1-8b-instruct-bs1",
            "Llama + conventions": "baseline-conv@llama-3.1-8b-instruct-bs1", "seed graph": "rules-seed",
-           "v1": "v1@llama-3.1-8b-instruct", "agent graph": f"rules-{DEFAULT}", "v4": f"v4-{DEFAULT}@llama-3.1-8b-instruct",
+           "tools without LLM": f"tools-{DEFAULT}", "v1": "v1@llama-3.1-8b-instruct", "agent graph": f"rules-{DEFAULT}", "v4": f"v4-{DEFAULT}@llama-3.1-8b-instruct",
            "GPT-5": "baseline@gpt-5", "GPT-5 + conventions": "baseline-conv@gpt-5"}
 
 
@@ -36,7 +36,8 @@ for k, O in ok.items():
 print("\n2. Differences in points, 95% interval (paired bootstrap over sentences)")
 random.seed(0)
 for a, b in [("seed graph", "copy"), ("agent graph", "seed graph"), ("v4", "agent graph"), ("GPT-5", "agent graph"),
-             ("GPT-5 + conventions", "agent graph"), ("Llama zero-shot", "copy"), ("Llama 1 sent./request", "copy")]:
+             ("GPT-5 + conventions", "agent graph"), ("Llama zero-shot", "copy"), ("Llama 1 sent./request", "copy"),
+             ("tools without LLM", "seed graph"), ("agent graph", "tools without LLM")]:
     if a in ok and b in ok:
         d = [(sum(x) - sum(y), len(x)) for x, y in zip(ok[a], ok[b])]
         pts = lambda s: 100 * sum(x for x, _ in s) / sum(n for _, n in s)

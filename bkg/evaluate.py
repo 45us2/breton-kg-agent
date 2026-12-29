@@ -9,6 +9,7 @@ Systems:
   baseline       zero-shot LLM
   baseline-conv  zero-shot LLM told the treebank's lemma conventions, as the seed graph is
   rules          graph alone, no LLM
+  tools          ablation: the agent graph rebuilt without the LLM (most frequent candidate of the tools)
   v1             LLM + seed graph; v2: LLM + agent graph + tool candidates; v3: LLM + agent graph
                  (all three keep a unique graph lemma as is)
   v4             agent graph; the LLM is asked only about the words the graph does not settle, by number, and its
@@ -17,6 +18,7 @@ Systems:
 A sentence whose answer has the wrong length falls back to the forms themselves; their number is printed.
 """
 import argparse, csv, json, os, time
+from .agent import without_llm
 from .corpus import Corpus, norm, split
 from .kg import DEFAULT, KG
 from .llm import LLM, parse_json
@@ -122,9 +124,10 @@ def lemmatise_react(part, llm, kg, kg_version):
 
 def evaluate(system, split_name, bs=15, kg_version=DEFAULT):
     part = split(split_name)
-    llm = None if system in ("copy", "rules") else LLM()
+    llm = None if system in ("copy", "rules", "tools") else LLM()
     no_kg = system in ("copy", "baseline", "baseline-conv")
-    kg = None if no_kg else KG.seed() if system == "v1" else KG.load(kg_version)
+    kg = (None if no_kg else KG.seed() if system == "v1" else without_llm(kg_version, Corpus().freq) if system == "tools"
+          else KG.load(kg_version))
     freq = Corpus().freq if system in ("v2", "v4") else None
     name = (system if no_kg or system == "v1" else f"{system}-{kg_version}") + (f"@{llm.model.split('/')[-1]}" if llm else "")
     name += f"-bs{bs}" if llm and bs != 15 else ""       # 15 sentences per request unless the name says otherwise
@@ -155,7 +158,7 @@ def evaluate(system, split_name, bs=15, kg_version=DEFAULT):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--system", choices=["copy", "baseline", "baseline-conv", "rules", "v1", "v2", "v3", "v4", "react"], required=True)
+    ap.add_argument("--system", choices=["copy", "baseline", "baseline-conv", "rules", "tools", "v1", "v2", "v3", "v4", "react"], required=True)
     ap.add_argument("--split", choices=["dev", "dev2", "test", "check", "held"], default="dev")
     ap.add_argument("--kg", default=DEFAULT, help="graph tag (seed, v3.2-llama8b, v3.3-llama8b...)")
     ap.add_argument("--bs", type=int, default=15, help="sentences per request")

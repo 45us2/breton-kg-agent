@@ -129,6 +129,18 @@ def mine(kg, corpus, llm, n=400, batch=50, min_freq=5, version="v2", tag=None,
     return kg
 
 
+def without_llm(version, freq):
+    """Ablation: the forms and candidates that the agent saw, but the most frequent candidate is taken instead of the
+    LLM's answer. The difference with the agent graph is what the LLM adds to the tools."""
+    kg = KG.seed()
+    for tag in dict.fromkeys((version.replace("v3.3", "v3.2"), version)):       # v3.3 only logs its plural pass
+        for d in map(json.loads, filter(str.strip, open(f"{LOG}/agent_log_{tag}.jsonl", encoding="utf-8"))):
+            cands = [c for c in d["candidates"] or [] if c != d["form"]]
+            if cands and not kg.lookup(d["form"]):
+                kg.add(d["form"], max(cands, key=lambda c: freq[c]), d["pass"], "tools")
+    return kg
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=400)

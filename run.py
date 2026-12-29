@@ -4,7 +4,7 @@
 
     v4     agent graph v3.2 (verb forms, then mutations), then graph alone and v4 on dev, graph alone on check
     v5     agent graph v3.3 (v3.2 + plurals), compared with v3.2 on dev, dev2 and check
-    test   test set: copy, seed graph, agent graph v3.3, LLM zero-shot, v1, v4
+    test   test set: copy, seed graph, tools without LLM, agent graph v3.3, LLM zero-shot, v1, v4
     gpt5   GPT-5 zero-shot on dev and test (OpenRouter)
     extra  fairer zero-shot references on test: Llama with 1 sentence per request, with and without the treebank's
            lemma conventions, and GPT-5 with the conventions
@@ -66,7 +66,7 @@ elif stage == "v5":
     ev("v4", "dev", "v3.3" + S)
 elif stage == "test":
     kg = "v3.3" + S
-    ev("copy", "test"); ev("rules", "test", "seed"); ev("rules", "test", kg)
+    ev("copy", "test"); ev("rules", "test", "seed"); ev("tools", "test", kg); ev("rules", "test", kg)
     ev("baseline", "test"); ev("v1", "test"); ev("v4", "test", kg)
 elif stage == "gpt5":
     ev("baseline", "dev", env=GPT5); ev("baseline", "test", env=GPT5)

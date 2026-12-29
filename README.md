@@ -38,7 +38,7 @@ One model does every LLM step, agent and lemmatiser: Llama 3.1 8B on OpenRouter 
 | --- | --- | --- |
 | `python run.py v4` | Agent graph v3.2 (verb forms, then mutations), evaluated on dev and check | 4 |
 | `python run.py v5` | Agent graph v3.3 (v3.2 + plurals), compared with v3.2 on dev, dev2 and check | 18 |
-| `python run.py test` | Test set: copy, seed graph, agent graph, zero-shot, v1, v4 | 42 |
+| `python run.py test` | Test set: copy, seed graph, tools without LLM, agent graph, zero-shot, v1, v4 | 42 |
 | `python run.py gpt5` | GPT-5 zero-shot on dev and test | 18 |
 | `python run.py extra` | Fairer zero-shot references on test: Llama with one sentence per request, with and without the treebank's lemma conventions; GPT-5 with the conventions | 414 |
 | `python run.py react` | ReAct agent on the words the graph does not settle (546 words, dev and dev2) | up to 6 per word |
@@ -46,7 +46,7 @@ One model does every LLM step, agent and lemmatiser: Llama 3.1 8B on OpenRouter 
 
 The agent's decisions are in `logs/` and are replayed, so rebuilding the graphs costs no request. To rebuild them from scratch, move `logs/agent_log_*` away first (about 100 more requests; the result can differ slightly, as the LLM is not deterministic).
 
-**Systems.** `copy`: the form itself. `baseline`: zero-shot LLM. `rules`: graph alone, no LLM (`--kg seed` for the hand-written part only). `v1`: LLM + seed graph. `v4`: the LLM is asked only about the words the agent graph does not settle. `react`: a ReAct agent takes each of these words and chooses its own tools through the MCP server, with a corpus check that can send its answer back. `v2` and `v3` are earlier versions, described in `bkg/evaluate.py`.
+**Systems.** `copy`: the form itself. `baseline`: zero-shot LLM. `rules`: graph alone, no LLM (`--kg seed` for the hand-written part only). `tools`: ablation, the agent graph rebuilt with the tools' most frequent candidate instead of the LLM's answer. `v1`: LLM + seed graph. `v4`: the LLM is asked only about the words the agent graph does not settle. `react`: a ReAct agent takes each of these words and chooses its own tools through the MCP server, with a corpus check that can send its answer back. `v2` and `v3` are earlier versions, described in `bkg/evaluate.py`.
 
 **Agent graphs.** `v2`: the LLM chooses among tool candidates. `v2.1`: it may give another infinitive, accepted if the corpus attests it. `v3`, `v3.1`: every verb form seen at least twice, plus a mutation pass (without hard mutation from v3.1). `v3.2`: words left out of an answer are asked again. `v3.3`: plural pass. `logs/agent_log_v2-mixed.jsonl` is an early run made partly with gpt-oss-120b, kept for the record.
 
@@ -60,12 +60,13 @@ The agent's decisions are in `logs/` and are replayed, so rebuilding the graphs 
 | Llama 3.1 8B zero-shot, 15 sentences per request | 61.3% |
 | Llama 3.1 8B zero-shot, 1 sentence per request | 57.1% |
 | Seed graph (hand-written) | 76.4% |
+| Same graph built without the LLM (most frequent candidate of the tools) | 80.0% |
 | **Agent graph v3.3** | **82.3%** |
 | Agent graph + Llama (v4) | 81.9% |
 | GPT-5 zero-shot | 87.1% |
 | GPT-5 zero-shot, told the treebank's lemma conventions | 93.4% |
 
-On the held split (4,750 words), the seed graph scores 76.4% and the agent graph 82.0%.
+On the held split (4,750 words), the seed graph scores 76.4%, the tools without the LLM 80.0% and the agent graph 82.0%.
 
 The seed graph contains the treebank's lemma conventions (*ar* → *an*, *indirect*...), so the last line is the fair comparison with GPT-5.
 

@@ -49,3 +49,8 @@ time,system,split,model,accuracy,correct,words
 2026-12-29 23:26,copy,held,-,0.5905,2805,4750
 2026-12-29 23:26,rules-seed,held,-,0.764,3629,4750
 2026-12-29 23:26,rules-v3.3-llama8b,held,-,0.8198,3894,4750
+2026-12-29 23:48,tools-v3.3-llama8b,dev,-,0.8654,225,260
+2026-12-29 23:48,tools-v3.3-llama8b,dev2,-,0.7871,451,573
+2026-12-29 23:48,tools-v3.3-llama8b,check,-,0.7845,466,594
+2026-12-29 23:48,tools-v3.3-llama8b,test,-,0.7999,2159,2699
+2026-12-29 23:48,tools-v3.3-llama8b,held,-,0.8,3800,4750

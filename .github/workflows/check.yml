@@ -1,0 +1,22 @@
+name: check
+on: [push, workflow_dispatch]
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the image
+        run: docker build -t breton-kg .
+      - name: Tests
+        run: docker run --rm breton-kg python -m unittest discover tests
+      - name: Web interface
+        run: |
+          docker run -d --name app -p 7860:7860 breton-kg
+          for i in $(seq 30); do curl -sf -o /dev/null http://localhost:7860 && exit 0; sleep 2; done
+          docker logs app; exit 1
+      - name: Replay the experiments, without an API key
+        run: |
+          docker run --rm breton-kg python run.py all | tee out.txt
+          grep "rules-team-llama8b/held: 87.3%" out.txt

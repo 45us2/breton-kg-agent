@@ -1,0 +1,1404 @@
+[
+{
+"br": "N'int ket aet war-raok.",
+"refs": [
+"Ils n'ont pas progressé."
+],
+"hyp": "Je ne suis pas allé en avant."
+},
+{
+"br": "N'eur ket aet war-raok.",
+"refs": [
+"On n'a pas progressé."
+],
+"hyp": "Je ne suis pas allé en avant."
+},
+{
+"br": "Ne labour ket amañ.",
+"refs": [
+"Il ne travaille pas ici."
+],
+"hyp": "Il n'y a pas de travail ici."
+},
+{
+"br": "Glav a ra.",
+"refs": [
+"Il pleut."
+],
+"hyp": "La pluie tombe."
+},
+{
+"br": "Erc’h a ra.",
+"refs": [
+"Il neige."
+],
+"hyp": "La neige fait."
+},
+{
+"br": "Debriñ a ran.",
+"refs": [
+"Je mange."
+],
+"hyp": "Manger à faire."
+},
+{
+"br": "Graet he deus.",
+"refs": [
+"Elle l'a fait."
+],
+"hyp": "J'ai faim."
+},
+{
+"br": "Dav e vije.",
+"refs": [
+"Ce serait nécessaire."
+],
+"hyp": "C'est nécessaire qu'il soit."
+},
+{
+"br": "Evet en deus.",
+"refs": [
+"Il a bu."
+],
+"hyp": "Prends garde."
+},
+{
+"br": "Evet he deus.",
+"refs": [
+"Elle a bu."
+],
+"hyp": "Prends garde que tu aies."
+},
+{
+"br": "Kerzhet hon eus e-pad 2 eurvezh.",
+"refs": [
+"Nous avons marché pendant 2 heures."
+],
+"hyp": "J'ai travaillé pendant 2 heures."
+},
+{
+"br": "Lennet he devoa ur gontadenn d'he bugel.",
+"refs": [
+"Elle avait lu un conte à son enfant."
+],
+"hyp": "L'enfant a lu son histoire."
+},
+{
+"br": "Bet hon eus kalz a draoù.",
+"refs": [
+"Nous avons eu beaucoup de choses."
+],
+"hyp": "J'ai beaucoup de choses à faire."
+},
+{
+"br": "Bet em eus plijadur gant ar plac'h.",
+"refs": [
+"J'ai eu du plaisir avec la fille."
+],
+"hyp": "J'ai eu plaisir avec la fille."
+},
+{
+"br": "Mont a ran da c'hoari.",
+"refs": [
+"Je vais jouer."
+],
+"hyp": "Mont à faire à ton jeu."
+},
+{
+"br": "Bras eo ar paotr.",
+"refs": [
+"Le garçon est grand."
+],
+"hyp": "Le garçon est un bras."
+},
+{
+"br": "Bras eo ti Herve.",
+"refs": [
+"La maison d'Herve est grande."
+],
+"hyp": "Herve est à la maison."
+},
+{
+"br": "Londrez eo kêr-benn Bro-Saoz.",
+"refs": [
+"La capitale de l'Angleterre est Londres."
+],
+"hyp": "Londrez est la capitale de l'Angleterre."
+},
+{
+"br": "Ret eo dit dont.",
+"refs": [
+"Il faut que tu viennes."
+],
+"hyp": "Il est venu à moi."
+},
+{
+"br": "Ret eo deomp dont.",
+"refs": [
+"Il faut que nous venions."
+],
+"hyp": "Nous sommes venus ici."
+},
+{
+"br": "Ret eo deoc'h dont.",
+"refs": [
+"Il faut que vous veniez."
+],
+"hyp": "Je suis venu à toi."
+},
+{
+"br": "Ret eo dezhañ dont.",
+"refs": [
+"Il faut qu'il vienne."
+],
+"hyp": "Il est venu à lui."
+},
+{
+"br": "Ret eo dezhi dont.",
+"refs": [
+"Il faut qu'elle vienne."
+],
+"hyp": "Il est venu à elle."
+},
+{
+"br": "Ret eo dezho dont.",
+"refs": [
+"Il faut qu'ils viennent."
+],
+"hyp": "Il est à eux de venir."
+},
+{
+"br": "Ret eo d'an dud dont.",
+"refs": [
+"Il faut que les gens viennent."
+],
+"hyp": "Il est venu de la personne."
+},
+{
+"br": "Poent eo din mont.",
+"refs": [
+"Il est temps que j'y aille."
+],
+"hyp": "Je vais à la montagne."
+},
+{
+"br": "Poent eo mont d'ar gêr.",
+"refs": [
+"Il est temps d'aller à la maison."
+],
+"hyp": "Il va à la ville."
+},
+{
+"br": "Poent eo debriñ.",
+"refs": [
+"Il est temps de manger."
+],
+"hyp": "Il est bon d'être."
+},
+{
+"br": "C’hwitellat a ra en ur labourat.",
+"refs": [
+"Il siffle en travaillant."
+],
+"hyp": "Il siffle à faire dans un travail."
+},
+{
+"br": "Gwelet em eus ar c’hi en ur dreuziñ an hent.",
+"refs": [
+"J'ai vu le chien en traversant la route."
+],
+"hyp": "J'ai vu le chien traverser la route."
+},
+{
+"br": "Emaon o paouez echuiñ ma levr.",
+"refs": [
+"Je viens de finir mon livre."
+],
+"hyp": "Je suis bien fini mon livre."
+},
+{
+"br": "Krog on da gompren.",
+"refs": [
+"Je commence à comprendre."
+],
+"hyp": "On a commencé à comprendre."
+},
+{
+"br": "Ne oar ket.",
+"refs": [
+"Il ne sait pas."
+],
+"hyp": "Je ne sais pas."
+},
+{
+"br": "Ne ra ket glav.",
+"refs": [
+"Il ne pleut pas."
+],
+"hyp": "Il n'y a pas de pluie."
+},
+{
+"br": "N'eo ket bet lazhet.",
+"refs": [
+"Il n'a pas été tué."
+],
+"hyp": "Il n'a pas été tué."
+},
+{
+"br": "En em walc’hiñ a ran.",
+"refs": [
+"Je me lave."
+],
+"hyp": "Je vais dans la forêt faire."
+},
+{
+"br": "En em c'houlenn a ran.",
+"refs": [
+"Je me le demande."
+],
+"hyp": "Je demande à faire."
+},
+{
+"br": "En em gannet out c'hoazh ?",
+"refs": [
+"Tu t'es encore battu ?"
+],
+"hyp": "Es-tu encore là ?"
+},
+{
+"br": "Me en em walc'h.",
+"refs": [
+"Moi, je me lave."
+],
+"hyp": "Je suis mal dans mon corps."
+},
+{
+"br": "Er sal dour en em walc'han.",
+"refs": [
+"Je me lave dans la salle de bain."
+],
+"hyp": "Dans la salle de l'eau, il y a un walch."
+},
+{
+"br": "Er sal dour en em walc'hen.",
+"refs": [
+"Je me lavais dans la salle de bain."
+],
+"hyp": "Dans la salle de l'eau, il y a un grand chêne."
+},
+{
+"br": "Er sal dour on en em walc'het.",
+"refs": [
+"Je me suis lavé dans la salle de bain."
+],
+"hyp": "Dans la salle de l'eau, il est dans la danse."
+},
+{
+"br": "En em walc'het on er sal dour.",
+"refs": [
+"Je me suis lavé dans la salle de bain."
+],
+"hyp": "Je suis dans la salle de l'eau."
+},
+{
+"br": "Perak en em walc'hez ?",
+"refs": [
+"Pourquoi te laves-tu ?"
+],
+"hyp": "Pourquoi êtes-vous dans la forêt ?"
+},
+{
+"br": "Trizek sizhunvezh e oa padet kendivizoù ar prosez, etre C'hwevrer ha Mezheven 2007.",
+"refs": [
+"Les débats du procès avaient duré treize semaines, entre février et juin 2007."
+],
+"hyp": "Treize semaines durant, il y eut des débats du procès, entre février et juin 2007."
+},
+{
+"br": "Baleadennoù kontet hag heñchet er c’hoadoù a vo aozet ivez.",
+"refs": [
+"Des excursions contées et guidées dans les bois seront aussi organisées."
+],
+"hyp": "Les excursions comptées et orientées dans les bois seront organisées aussi."
+},
+{
+"br": "Kalz re hir eo ar film.",
+"refs": [
+"Le film est beaucoup trop long."
+],
+"hyp": "Beaucoup de longs films sont le film."
+},
+{
+"br": "Ret e vo dibab goude-se.",
+"refs": [
+"Il faudra choisir après ça."
+],
+"hyp": "Après le choix, il est."
+},
+{
+"br": "Gallout a rin ober kement-se.",
+"refs": [
+"Je serai capable de faire ça."
+],
+"hyp": "Pouvoir faire cela, à tout ça."
+},
+{
+"br": "Goulenn a reont ma vo digoret an nor.",
+"refs": [
+"Ils demandent que la porte soit ouverte."
+],
+"hyp": "Je demande à faire bien l'ouverture de la porte."
+},
+{
+"br": "Degasit d'ar berv ar banne laezh.",
+"refs": [
+"Portez le lait à ébullition."
+],
+"hyp": "Il a apporté du lait bouillant dans le coup."
+},
+{
+"br": "Lezit da yenañ a-raok servijout.",
+"refs": [
+"Laissez refroidir avant de servir."
+],
+"hyp": "La cour est devant la maison avant de servir."
+},
+{
+"br": "Bep miz e kinnig ar gelaouenn Bremañ, abaoe 1980, pennadoù brezhonek a bep seurt, diwar-benn Breizh hag ar bed, kinniget brav, e doare ur magazin.",
+"refs": [
+"Le journal \"Bremañ\" présente tous les mois, depuis 1980, toutes sortes d'articles bretons, sur la Bretagne et le monde, avec une présentation soignée, à la manière d'un magazine."
+],
+"hyp": "Chaque mois, elle propose le magazine Bremañ, depuis 1980, des articles bretons de chaque sorte, au sujet de la Bretagne et du monde, proposée de manière belle, en forme d'un magazine."
+},
+{
+"br": "Kavet ez eus bet 4 den marv ha d'an nebeutañ 3 den gloazet.",
+"refs": [
+"4 personnes décédées ont été retrouvées, et au moins 3 blessées."
+],
+"hyp": "Il y a eu au moins 4 morts et au moins 3 blessés."
+},
+{
+"br": "Lakait 40 gramm a amann da deuziñ en ur gastelodenn.",
+"refs": [
+"Mettez 40 grammes de beurre à fondre dans une casserole."
+],
+"hyp": "Mettez 40 grammes de beurre dans un gâteau."
+},
+{
+"br": "Soubit ar pesked er bleud.",
+"refs": [
+"Plongez les poissons dans la farine."
+],
+"hyp": "Le poisson trempe dans la farine."
+},
+{
+"br": "Lakait holen ha pebr.",
+"refs": [
+"Salez, poivrez."
+],
+"hyp": "Mettez du sel et du poivre."
+},
+{
+"br": "Al lugan zo \"lakaomp hor sevenadur da vleuniañ er vro\".",
+"refs": [
+"Le slogan est \"Faisons fleurir notre culture au pays\"."
+],
+"hyp": "Nous devons mettre notre culture en fleur dans le pays."
+},
+{
+"br": "Disadorn e krogo ivez trede Devezh ar brezhoneg e Karaez.",
+"refs": [
+"Samedi débutera aussi la troisième \"Journée du breton\" à Carhaix."
+],
+"hyp": "Samedi son troisième jour de la langue bretonne à Carhaix."
+},
+{
+"br": "Emgavioù departamant ar c'hoariva a vo aozet gant Ti ar c'hoariva e Brest, etre ar 1añ hag ar 4 a viz Even, war pevarzek kumun disheñvel e Penn-ar-bed.",
+"refs": [
+"The Maison du Théâtre in Brest will organize departmental theater meetings in fourteen different municipalities in Finistère from June 1 to 4.",
+"La Maison du théâtre à Brest organisera les rendez-vous départementaux du théâtre sur quatorze communes différentes en Finistère du 1er au 4 juin."
+],
+"hyp": "Les rendez-vous du théâtre du département auront lieu à Brest, entre le 1er et le 4 juin, sur quatorze communes différentes du Finistère."
+},
+{
+"br": "Kalz a drouz evit netra a lavarfen-me.",
+"refs": [
+"Je dirais que c'est beaucoup de bruit pour rien."
+],
+"hyp": "Beaucoup de bruit pour rien."
+},
+{
+"br": "D'ar Sadorn 2 ha Sul 3 a viz Even e vo aozet evit ar pevare gwech \"Devezh ar Brezhoneg\" e Karaez gant ar gevredigezh Dazont ar yezh.",
+"refs": [
+"L'association \"Futur de la langue\" organisera la \"Journée du Breton\" pour la quatrième fois les samedi 2 et dimanche 3 juin à Carhaix."
+],
+"hyp": "Le 2 juin et le 3 juin, il y aura pour la quatrième fois \"Journée du breton\" à Carhaix avec l'association Futur de la langue."
+},
+{
+"br": "War tachenn Kerampuilh e vo graet evel boaz.",
+"refs": [
+"It will be as usual on the pitch of Kerampuilh.",
+"Ce sera comme habitude sur le terrain de Kerampuilh."
+],
+"hyp": "Sur le terrain de Kerampuilh, il est fait comme une habitude."
+},
+{
+"br": "Ma ouifemp penaos e vev ar yer a brenomp er gourmarc'hadoù, moarvat e kollfemp hon c'hoant da zebriñ anezho, pe e teufe c'hoant deomp da brenañ re bio.",
+"refs": [
+"Si nous connaissions les conditions de vie des poules que nous achetons dans les supermarchés, nous perdrions certainement notre appétit, ou nous nous tournerions alors vers les bio."
+],
+"hyp": "Comment vivent les poules dans les supermarchés, certainement nous avons envie de manger celles-ci, ou nous viendrions avoir envie d'acheter de la biologie."
+},
+{
+"br": "Gellout a reer gwelet skeudennoù eus al labourioù-se en diskouezadeg.",
+"refs": [
+"On peut voir dans l'exposition des images de ces travaux."
+],
+"hyp": "Il a l'action de voir les images de ces travaux dans l'exposition."
+},
+{
+"br": "Met ne oa nemet penn-kentañ an nozvezh, an traoù a c'helle cheñch buan.",
+"refs": [
+"Mais la nuit était encore jeune, la situation pouvait vite évoluer."
+],
+"hyp": "Il n'était que le début de la soirée, les choses pouvaient changer vite."
+},
+{
+"br": "E-pad 20 munutenn e oa Roazhon ar skipailh nemetañ war ar renk evit kib Europa ar Gampioned.",
+"refs": [
+"Pendant 20 minutes, Rennes était la seule équipe sur les rangs pour la coupe du championnat d'Europe."
+],
+"hyp": "Pendant 20 minutes, Rennes était le seul équipe sur le rang pour la coupe d'Europe des champions."
+},
+{
+"br": "An daou skipailh gant ar muiañ a boentoù a c'helle neuze pignat er Rummad 1.",
+"refs": [
+"Les deux équipes avec le plus de points pouvait alors se qualifier pour la Catégorie 1."
+],
+"hyp": "Deux équipes avec le plus de buts peuvent alors monter en Catégorie 1."
+},
+{
+"br": "Ne oa bet skipailh Breizhadezed ebet o vont ken uhel er c'hampionad evit ar poent.",
+"refs": [
+"C'était la première fois qu'une équipe de bretonnes allait aussi loin en championnat."
+],
+"hyp": "Il n'y avait pas d'équipe bretonne qui allait plus haut dans le championnat pour l'instant."
+},
+{
+"br": "Gorrek eo al lusk.",
+"refs": [
+"Le rythme est lent."
+],
+"hyp": "Le rythme est lent."
+},
+{
+"br": "Ni, Breizhiz a galon, karomp hon gwir vro!",
+"refs": [
+"Nous, Bretons de cœur, aimons notre vrai pays !"
+],
+"hyp": "Nous, Bretons de cœur, apparentés à notre pays vrai !"
+},
+{
+"br": "Brudet eo an Arvor dre ar bed tro-dro.",
+"refs": [
+"L'Arvor est renommée à travers le monde."
+],
+"hyp": "La réputation est autour du monde le littoral."
+},
+{
+"br": "Dispont 'kreiz ar brezel, hon tadoù ken mat, a skuilhas eviti o gwad.",
+"refs": [
+"Sans peur au cœur de la guerre, nos ancêtres si bons versèrent leur sang pour lui."
+],
+"hyp": "Intrépide au cœur de la guerre, nos pères sont bien plus courageux, ils répandent leur sang pour eux."
+},
+{
+"br": "O Breizh, ma Bro, me 'gar ma Bro.",
+"refs": [
+"Ô Bretagne, mon pays, j'aime mon pays."
+],
+"hyp": "Oh Bretagne, ma patrie, je suis apparenté à ma patrie."
+},
+{
+"br": "Tra ma vo mor 'vel mur 'n he zro, ra vezo digabestr ma bro!",
+"refs": [
+"Tant que la mer formera un mur autour de lui, que mon pays soit libre !"
+],
+"hyp": "Je suis libre dans mon pays, même si la mer est à côté de son mur."
+},
+{
+"br": "Ar Vretoned 'zo tud kalet ha kreñv.",
+"refs": [
+"Les Bretons sont des gens durs et forts."
+],
+"hyp": "Les Bretons sont des gens courageux et forts."
+},
+{
+"br": "N'eus pobl ken kalonek a-zindan an neñv.",
+"refs": [
+"Aucun peuple sous les cieux n'est aussi courageux."
+],
+"hyp": "Il n'y avait jamais eu un peuple aussi courageux dans le ciel."
+},
+{
+"br": "Gwerz trist, son dudius a ziwan enno.",
+"refs": [
+"Ils font s'épanouir ton plaisant comme triste complainte."
+],
+"hyp": "La chanson triste, son intéressant, est à la fin de tout."
+},
+{
+"br": "O! pegen kaer ez out, ma Bro!",
+"refs": [
+"Ô ! Comme tu es beau, mon Pays !"
+],
+"hyp": "Oh ! comme est beau son pays !"
+},
+{
+"br": "Mard eo bet trec'het Breizh er brezelioù bras, he yezh a zo bepred ken bev ha biskoazh, he c'halon virvidik a lamm c'hoazh 'n he c'hreiz.",
+"refs": [
+"Si la Bretagne a été vaincue dans les grandes guerres, sa langue est toujours aussi vivante que jamais, son cœur ardent palpite encore en elle."
+],
+"hyp": "Si la Bretagne avait été victorieuse dans les grandes guerres, sa langue serait toujours plus vivante et jamais, son courage bouillant sauterait encore au centre d'elle."
+},
+{
+"br": "Dihunet out bremañ, ma Breizh !",
+"refs": [
+"Tu es réveillée maintenant, ma Bretagne!"
+],
+"hyp": "Je suis éveillé, je suis Breton, maintenant, bien !"
+},
+{
+"br": "Ar mab a welas ar plac'h yaouank.",
+"refs": [
+"Le fils vit la jeune femme."
+],
+"hyp": "Le fils a vu la jeune fille."
+},
+{
+"br": "Ar mab a welas ar plac'h yaouank anezhañ.",
+"refs": [
+"La jeune femme vit le fils."
+],
+"hyp": "Le fils a vu la jeune fille à elle."
+},
+{
+"br": "Ar mab a welas ar plac'h yaouank a oa deuet da labourat.",
+"refs": [
+"Le fils qui a vu la jeune femme était venu travailler."
+],
+"hyp": "Le fils a vu la jeune fille qui est venue travailler."
+},
+{
+"br": "Ar mab a welas ar plac'h yaouank anezhañ a oa deuet da labourat.",
+"refs": [
+"Le fils que la jeune fille a vu était venu travailler."
+],
+"hyp": "Le fils a vu la jeune fille qui était venue travailler."
+},
+{
+"br": "Lavaret em eus deoc'h e oa Janed.",
+"refs": [
+"Je t'ai dit que c'était Jeanette."
+],
+"hyp": "Je dirai que tu as ton Jan."
+},
+{
+"br": "Marteze e kredas e oa an holl dud-se oc'h ober goap anezhañ.",
+"refs": [
+"Peut-être qu'il a cru que tous ces gens se moquaient de lui."
+],
+"hyp": "Il y a peut-être incertitude sur le fait que tout le monde se moque de ça."
+},
+{
+"br": "Ar plac'h yaouank a weles dec'h a ya d'ar pardon.",
+"refs": [
+"La jeune femme que tu voyais hier va au pardon."
+],
+"hyp": "La fille jeune a vu hier aller à la pénitence."
+},
+{
+"br": "Me a yelo d'ar pardon.",
+"refs": [
+"J'irai au pardon."
+],
+"hyp": "Je vais au pardon de toi."
+},
+{
+"br": "Mont a rin d'ar pardon.",
+"refs": [
+"J'irai au pardon."
+],
+"hyp": "Je vais aller faire ton pardon."
+},
+{
+"br": "A-raok ma kroge ar foar e c'hwezhe Fañch daou dan.",
+"refs": [
+"Avant que la foire ne commence, Fañch allumait deux feux de bois."
+],
+"hyp": "Avant mon arrivée à la foire, nous avons rencontré Fañch deux Danois."
+},
+{
+"br": "Ar c'hezeg a harpas krenn war an taol hag a chomas hep fichal.",
+"refs": [
+"Les chevaux s'arrêtèrent d'un coup et restèrent immobiles."
+],
+"hyp": "Le cheval est à côté de la table et il reste sans nourriture."
+},
+{
+"br": "Stlepel a reas e liñsel pell dioutañ hag e frotas e elgez.",
+"refs": [
+"Il se débarassa de ses linges et se frotta le menton."
+],
+"hyp": "Jette à l'action son drap loin de là et frotte son menton."
+},
+{
+"br": "Emaout o vont da sachañ ar c'harr war da gein.",
+"refs": [
+"Tu vas tirer la charette sur ton dos."
+],
+"hyp": "Je suis sur leur ton, oh, je vais tirer le cheval sur leur genou."
+},
+{
+"br": "Ne douin ket ne oa netra da damall d'am distagadur.",
+"refs": [
+"Je ne jurerai pas que ma prononciation était irréprochable."
+],
+"hyp": "Il n'y a pas de reproche à faire à la bonne prononciation."
+},
+{
+"br": "Gwech ebet n'in da skeiñ war unan n'anavezan ket.",
+"refs": [
+"Jamais je n'irai frapper un inconnu."
+],
+"hyp": "Une fois, je ne suis pas ton frère sur un homme que je ne connais pas pas."
+},
+{
+"br": "Hennezh a oa un den mat a zifenne ar vro.",
+"refs": [
+"C'était un homme bien qui défendait le pays."
+],
+"hyp": "Celui-là est à la personne d'un homme très bon du pays."
+},
+{
+"br": "Dont a ra soñj din, a-hend-all, eus ar c'homzoù a gane ma mamm d'am breudeur ha din.",
+"refs": [
+"Je me rappelle, autrement, des paroles que ma mère chantait à mon frère et moi."
+],
+"hyp": "Mon frère et moi, nous venons d'une parole qui nous fait chanter bien, à la mère de mon frère et à moi."
+},
+{
+"br": "Glac'harus e oa planedenn ar baotred yaouank-se a veze ret dezho kuitaat o zud.",
+"refs": [
+"C'était un triste destin que celui de ces jeunes hommes qui devaient quitter les leurs."
+],
+"hyp": "Il fallait que les garçons jeunes quittent leurs parents."
+},
+{
+"br": "Ur spered kurius a zen e oa ivez ma zad.",
+"refs": [
+"Mon père était aussi un homme à l'esprit curieux."
+],
+"hyp": "Un esprit curieux était à la maison, en plus de mon père."
+},
+{
+"br": "Int a baeas tout ar bannac'hoù.",
+"refs": [
+"Ils ont payé la tournée."
+],
+"hyp": "Je suis à la goutte de toutes les baies."
+},
+{
+"br": "Hi a welan alies.",
+"refs": [
+"Je la vois souvent."
+],
+"hyp": "Je vois souvent à cela."
+},
+{
+"br": "Bremañ e lennan-me al lizher.",
+"refs": [
+"Je lis la lettre maintenant."
+],
+"hyp": "Je lis actuellement la lettre."
+},
+{
+"br": "Ne lennan-me ket al lizher.",
+"refs": [
+"Je ne lis pas la lettre."
+],
+"hyp": "Je n'ai pas lu la lettre."
+},
+{
+"br": "Bremañ o gwelan.",
+"refs": [
+"Maintenant je les vois."
+],
+"hyp": "Maintenant je les vois."
+},
+{
+"br": "O gwelout a ran bremañ.",
+"refs": [
+"Maintenant je les vois."
+],
+"hyp": "Oh, je vais faire maintenant."
+},
+{
+"br": "E kêr e welas Yannig anezho.",
+"refs": [
+"Yannig les a vus en ville."
+],
+"hyp": "Je vis dans la ville où je vois Yannig."
+},
+{
+"br": "N'eo ket gwezet an ti.",
+"refs": [
+"La maison n'est pas vendue."
+],
+"hyp": "Ce n'est pas un arbre la maison."
+},
+{
+"br": "Lenn a reas Lenaig al levr.",
+"refs": [
+"Lenaig a lu le livre."
+],
+"hyp": "Lenaig lit le livre."
+},
+{
+"br": "Lennet e oa al levr gant Lenaig.",
+"refs": [
+"Le livre était lu par Lenaig."
+],
+"hyp": "Lenaig lisait le livre avec Lenaig."
+},
+{
+"br": "An ti a zo bihan.",
+"refs": [
+"La maison est petite."
+],
+"hyp": "La maison est petite."
+},
+{
+"br": "Bihan eo an ti.",
+"refs": [
+"La maison est petite."
+],
+"hyp": "L'habitation est petite."
+},
+{
+"br": "Bremañ eo bravoc'h.",
+"refs": [
+"C'est plus beau maintenant."
+],
+"hyp": "Maintenant, c'est mieux."
+},
+{
+"br": "Bravoc'h eo bremañ.",
+"refs": [
+"C'est plus beau maintenant."
+],
+"hyp": "Il est plus courageux maintenant."
+},
+{
+"br": "Ur milion a oa koustet dezho.",
+"refs": [
+"Ça leur avait coûté un million."
+],
+"hyp": "Un million leur a plu."
+},
+{
+"br": "Galvet e oa pep den.",
+"refs": [
+"Chacun était appelé."
+],
+"hyp": "Chacun appelle."
+},
+{
+"br": "Galvet e oa kement den a oa war dro.",
+"refs": [
+"Toute personne alentour était appelée."
+],
+"hyp": "Tous les gens qui étaient là l'appelaient."
+},
+{
+"br": "Arruet eo.",
+"refs": [
+"Elle est arrivée."
+],
+"hyp": "Il est là."
+},
+{
+"br": "Chomet eo.",
+"refs": [
+"Elle est restée."
+],
+"hyp": "Il reste."
+},
+{
+"br": "Savet eo.",
+"refs": [
+"Elle est levée."
+],
+"hyp": "Il monte."
+},
+{
+"br": "Kousket on.",
+"refs": [
+"Je dors."
+],
+"hyp": "Je dors."
+},
+{
+"br": "Kousket am eus.",
+"refs": [
+"J'ai dormi."
+],
+"hyp": "J'ai dormi."
+},
+{
+"br": "Lenn a ra Lenaig al levr.",
+"refs": [
+"Lenaig lit le livre."
+],
+"hyp": "Lenaig lit le livre."
+},
+{
+"br": "Lennet he deus Lenaig al levr.",
+"refs": [
+"Lenaig a lu le livre."
+],
+"hyp": "Lenaig lit le livre."
+},
+{
+"br": "Lennet eo al levr gant Lenaig.",
+"refs": [
+"Le livre est lu par Lenaig."
+],
+"hyp": "Lenaig lit le livre avec lui."
+},
+{
+"br": "Bremañ e welan he deus lennet Lenaig al levr.",
+"refs": [
+"Je vois maintenant que Leniag a lu le livre."
+],
+"hyp": "Maintenant elle voit qu'il a lu le livre de Lenaig."
+},
+{
+"br": "Bremañ e welan eo lennet al levr gant Lenaig.",
+"refs": [
+"Je vois maintenant que le livre est lu par Lenaig."
+],
+"hyp": "Maintenant je vois qu'elle est lue avec Lenaig."
+},
+{
+"br": "Bremañ e lenn ar vugale.",
+"refs": [
+"Les enfants lisent maintenant."
+],
+"hyp": "Les enfants lisent maintenant."
+},
+{
+"br": "Bremañ ne lenn ket ar vugale.",
+"refs": [
+"Maintenant les enfants ne lisent pas."
+],
+"hyp": "Les enfants ne lisent pas maintenant."
+},
+{
+"br": "Bremañ e lennont.",
+"refs": [
+"Ils lisent maintenant."
+],
+"hyp": "Je lis maintenant."
+},
+{
+"br": "Bremañ ne lennont ket.",
+"refs": [
+"Maintenant ils ne lisent pas."
+],
+"hyp": "Je ne lis pas maintenant."
+},
+{
+"br": "Bremañ e lennont int.",
+"refs": [
+"Maintenant eux, ils lisent."
+],
+"hyp": "Je lis maintenant."
+},
+{
+"br": "Ar vugale a ziskenn betek an hent.",
+"refs": [
+"Les enfants descendent jusqu'à la route."
+],
+"hyp": "L'enfant descend jusqu'au chemin."
+},
+{
+"br": "Betek an hent e tiskenn ar vugale.",
+"refs": [
+"Les enfants descendent jusqu'à la route."
+],
+"hyp": "Jusqu'au bout de la route, il y a des enfants."
+},
+{
+"br": "Ne ziskenn ket ar vugale betek an hent.",
+"refs": [
+"Les enfants ne descendent pas jusqu'à la route."
+],
+"hyp": "Ne descendez pas l'enfant jusque le bord."
+},
+{
+"br": "Emañ ar vugale o tiskenn.",
+"refs": [
+"Les enfants descendent."
+],
+"hyp": "L'enfant est en train de pleurer."
+},
+{
+"br": "Emañ ar vugale 'tiskenn.",
+"refs": [
+"Les enfants descendent."
+],
+"hyp": "L'enfant dort."
+},
+{
+"br": "Setu al levr a blij din.",
+"refs": [
+"Voila le livre que j'aime."
+],
+"hyp": "Voilà le livre à tes côtés."
+},
+{
+"br": "Ar vugale a zo kreñv.",
+"refs": [
+"Les enfants sont solides."
+],
+"hyp": "L'enfant est fort."
+},
+{
+"br": "Setu an den a gontas an istor dimp.",
+"refs": [
+"Voici l'homme qui nous a raconté l'histoire."
+],
+"hyp": "Voilà le compte des gens à ton histoire demain."
+},
+{
+"br": "Setu an den na gontas ket an istor dimp.",
+"refs": [
+"Voici l'homme qui ne nous a pas raconté l'histoire."
+],
+"hyp": "Voici la traduction de la phrase bretonne en français :"
+},
+{
+"br": "Ne lavaras ket an den pelec'h e klevas an istor.",
+"refs": [
+"L'homme ne dit pas où il a entendu l'histoire."
+],
+"hyp": "Il n'a pas dit à la personne où il a entendu l'histoire."
+},
+{
+"br": "Kollet eo al levr er skol.",
+"refs": [
+"Le livre est perdu à l'école."
+],
+"hyp": "Le livre est perdu à l'école."
+},
+{
+"br": "Koll a reas Yann al levr.",
+"refs": [
+"Yann perdit le livre."
+],
+"hyp": "Yann a perdu le livre."
+},
+{
+"br": "N'en deus ket kollet Yann al levr.",
+"refs": [
+"Yann n'a pas perdu le livre."
+],
+"hyp": "Yann n'a pas perdu le livre."
+},
+{
+"br": "Piv en deus prenet an ti ruz?",
+"refs": [
+"Qui a acheté la maison rouge ?"
+],
+"hyp": "Qui a acheté la maison rouge ?"
+},
+{
+"br": "Yann en deus prenet anezhañ.",
+"refs": [
+"Yann l'a achetée."
+],
+"hyp": "Yann a acheté pour lui."
+},
+{
+"br": "Petra en deus prenet Yann?",
+"refs": [
+"Qu'est-ce que Yann a acheté ?"
+],
+"hyp": "Qu'est-ce que Yann a acheté ?"
+},
+{
+"br": "Gant piv eo bet prenet an ti ruz?",
+"refs": [
+"La maison rouge a été achetée par qui ?"
+],
+"hyp": "Qui a acheté la maison rouge ?"
+},
+{
+"br": "Gouzout a ran ... e preno Yann ur wetur nevez.",
+"refs": [
+"Je sais que... Yann achètera une voiture neuve."
+],
+"hyp": "J'ai compris le sens de la phrase."
+},
+{
+"br": "Petra he deus prenet ?",
+"refs": [
+"Qu'est-ce qu'elle a acheté ?"
+],
+"hyp": "Qu'est-ce que tu as acheté ?"
+},
+{
+"br": "Pelec'h emañ ar vugale?",
+"refs": [
+"Où sont les enfants ?"
+],
+"hyp": "Où est l'enfant ?"
+},
+{
+"br": "Pegoulz e teuio da gêr?",
+"refs": [
+"Quand reviendra-t-il ?"
+],
+"hyp": "Quand viens-tu à la ville ?"
+},
+{
+"br": "Gant piv emañ Yann?",
+"refs": [
+"Avec qui se trouve Yann ?"
+],
+"hyp": "Avec qui est Yann?"
+},
+{
+"br": "Hag o tont out?",
+"refs": [
+"Tu viens ?"
+],
+"hyp": "Et est-ce qu'ils viennent d'être ?"
+},
+{
+"br": "N'ouzon ket piv a zo aze.",
+"refs": [
+"Je ne sais pas qui est là."
+],
+"hyp": "Il ne sait pas qui est là."
+},
+{
+"br": "Gouzout a rez pelec'h emañ.",
+"refs": [
+"Tu sais où c'est."
+],
+"hyp": "Je connais où il est."
+},
+{
+"br": "Al levr-mañ eo an hini am eus kavet.",
+"refs": [
+"C'est ce livre que j'ai trouvé."
+],
+"hyp": "Ce livre-ci est celui que j'ai trouvé."
+},
+{
+"br": "Al levr-mañ 'ni am eus kavet.",
+"refs": [
+"C'est ce livre que j'ai trouvé."
+],
+"hyp": "Ce livre-ci, je n'en ai trouvé aucun."
+},
+{
+"br": "Fall eo an amzer ha glav a ra.",
+"refs": [
+"Il fait mauvais et il pleut."
+],
+"hyp": "L'air est mauvais et il pleut."
+},
+{
+"br": "Brav e vo an amzer pe glav a vo.",
+"refs": [
+"Le temps sera beau ou il pleuvra."
+],
+"hyp": "Le temps est beau ou il pleut."
+},
+{
+"br": "Tomm eo an amzer met glav a vo.",
+"refs": [
+"Le temps est chaud mais il va pleuvoir."
+],
+"hyp": "Le temps est chaud mais il pleut."
+},
+{
+"br": "Yann a chomo er ger rak fall eo an amzer.",
+"refs": [
+"Yann restera à la maison car le temps est mauvais."
+],
+"hyp": "Yann est mal dans le temps car c'est mauvais d'être le temps."
+},
+{
+"br": "Krediñ a ran e teuio Lenaig da gêr.",
+"refs": [
+"Je pense que Lenaig rentrera à la maison."
+],
+"hyp": "Je crois que je vais à faire son arrivée à la ville."
+},
+{
+"br": "Dont a raio Lenaig da gêr ma ve prest.",
+"refs": [
+"Lenaig rentrera à la maison si elle est prête."
+],
+"hyp": "Lenaig est prête à partir pour sa ville natale."
+},
+{
+"br": "Ma ve prest e teuio Lenaig da gêr.",
+"refs": [
+"Si elle est prête Lenaig rentrera à la maison."
+],
+"hyp": "Je suis prêt à venir à la ville de Lenaig."
+},
+{
+"br": "Dont a raio Lenaig da gêr pa vo prest.",
+"refs": [
+"Lenaig rentrera à la maison quand elle sera prête."
+],
+"hyp": "Lorsque Lenaig est prêt, il va à la ville."
+},
+{
+"br": "Pa vo prest e teuio Lenaig da gêr.",
+"refs": [
+"Quand elle sera prête Lenaig rentrera à la maison."
+],
+"hyp": "Lorsqu'elle est prête, elle viendra à la ville de Lenaig."
+},
+{
+"br": "Kavet am eus ul levr a blij din.",
+"refs": [
+"J'ai trouvé un livre qui me plaît."
+],
+"hyp": "J'ai trouvé un livre à côté de toi."
+},
+{
+"br": "Setu ul levr na blij ket din.",
+"refs": [
+"Voici un livre qui ne me plaît pas."
+],
+"hyp": "Voilà un livre qui n'est pas ton."
+},
+{
+"br": "An den ma gomzer dioutañ a zo amañ.",
+"refs": [
+"L'homme dont nous parlons est ici."
+],
+"hyp": "La personne qui parle de lui est ici."
+},
+{
+"br": "An hini ma lennan e levr a zo aze.",
+"refs": [
+"Celui dont je lis le livre est ici."
+],
+"hyp": "Le livre que je lis est là."
+},
+{
+"br": "Setu ar skouerenn : ar gantvet eo.",
+"refs": [
+"Voici l'exemplaire : c'est le centième."
+],
+"hyp": "Voilà l'exemple : le centième est."
+},
+{
+"br": "Un daou pe dri levr am eus lennet.",
+"refs": [
+"J'ai lu deux ou trois livres."
+],
+"hyp": "J'ai lu trois livres."
+},
+{
+"br": "Me a gan.",
+"refs": [
+"Je chante."
+],
+"hyp": "Je chante à toi."
+},
+{
+"br": "Me a gane.",
+"refs": [
+"Je chantais."
+],
+"hyp": "Il me chante."
+},
+{
+"br": "Me a gano.",
+"refs": [
+"Je chanterai."
+],
+"hyp": "Je suis à la gagne."
+},
+{
+"br": "Me a ganfe.",
+"refs": [
+"Je chanterais."
+],
+"hyp": "Il me chante."
+},
+{
+"br": "Me a ganas.",
+"refs": [
+"Je chantai."
+],
+"hyp": "Il me chante."
+},
+{
+"br": "Me a zo o kanañ.",
+"refs": [
+"Je suis en train de chanter."
+],
+"hyp": "Je suis en train de chanter."
+},
+{
+"br": "Me a oa o kanañ.",
+"refs": [
+"J'étais en train de chanter."
+],
+"hyp": "Je l'étais en train de chanter."
+},
+{
+"br": "Me a vo o kanañ.",
+"refs": [
+"Je serai en train de chanter."
+],
+"hyp": "Je suis à chanter."
+},
+{
+"br": "Me a zo bet o kanañ.",
+"refs": [
+"J'ai été en train de chanter."
+],
+"hyp": "Je suis là à chanter."
+},
+{
+"br": "Me a vefe o kanañ.",
+"refs": [
+"Je serais en train de chanter."
+],
+"hyp": "Je suis en train de chanter."
+},
+{
+"br": "Me am eus kanet.",
+"refs": [
+"J'ai chanté."
+],
+"hyp": "J'ai mangé."
+},
+{
+"br": "Da Roazhon ez in-me.",
+"refs": [
+"Moi j'irai à Rennes."
+],
+"hyp": "Je suis à Rennes."
+},
+{
+"br": "Me az kwel.",
+"refs": [
+"Je te vois."
+],
+"hyp": "Je suis heureux."
+},
+{
+"br": "Aet on d'o gwelout.",
+"refs": [
+"Je suis allée les voir."
+],
+"hyp": "Je monte à leur ton pour voir."
+},
+{
+"br": "E welet em eus.",
+"refs": [
+"Je l'ai vu."
+],
+"hyp": "J'ai vu son."
+},
+{
+"br": "Deuet eo d'am c'has gantañ.",
+"refs": [
+"Il est venu me prendre."
+],
+"hyp": "Il doit y avoir un courant avec lui."
+},
+{
+"br": "Buan 'ni e rede dre ar parkeier.",
+"refs": [
+"C'est rapidement qu'il courait à travers champs."
+],
+"hyp": "Il est difficile de trouver un sens à cette phrase, car elle semble être un mélange de mots bretons et de mots qui ne correspondent pas à leur sens habituel. Cependant, en essayant de trouver un sens cohérent, on pourrait traduire la phrase par :"
+},
+{
+"br": "N'he deus ket labouret a-walc'h se.",
+"refs": [
+"Elle ne l'a pas assez travaillée."
+],
+"hyp": "Je n'ai pas assez de travail ça."
+},
+{
+"br": "Yaouank eo da c'hoar?",
+"refs": [
+"Ta soeur est jeune?"
+],
+"hyp": "Es-tu la soeur de la jeune fille ?"
+},
+{
+"br": "Yaouank eo.",
+"refs": [
+"Elle est jeune."
+],
+"hyp": "Je suis jeune."
+},
+{
+"br": "Dont a rin.",
+"refs": [
+"Je viendrai."
+],
+"hyp": "Je viens faire."
+},
+{
+"br": "War-lerc'h eo chomet va yalc'h.",
+"refs": [
+"J'ai oublié mon sac."
+],
+"hyp": "Après, il a resté ma bourse."
+},
+{
+"br": "An den a lavaras an dra-se a oa eno.",
+"refs": [
+"L'homme qui a dit cela y était."
+],
+"hyp": "Un homme a dit cette chose là-bas."
+},
+{
+"br": "Yann a zeuy hag a ray ur brezegenn.",
+"refs": [
+"Yann viendra et donnera une conférence."
+],
+"hyp": "Yann est venu et a fait un discours."
+},
+{
+"br": "Debriñ a reomp hor boued.",
+"refs": [
+"Nous mangeons notre nourriture."
+],
+"hyp": "Manger à notre repas."
+},
+{
+"br": "Klask a raint o mignoned.",
+"refs": [
+"Ils chercheront leurs amis."
+],
+"hyp": "Rechercher à faire à leur ami."
+}
+]

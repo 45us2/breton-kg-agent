@@ -6,13 +6,13 @@
 import collections, json, os, random
 from .corpus import SPLITS, norm, split
 from .kg import KG
-from .llm import LOG
+from .agent import LOGS, log_of
 
 V1, V2 = "v3.3-llama8b", "team-llama8b"                              # graphs of the first and of the second agent
 CONV = {"an", "un", "ne", "da", "prpers", "indirect", "direct"}     # gold lemmas that are treebank conventions
 SYSTEMS = {"copy": None, "Llama zero-shot": "baseline@llama-3.1-8b-instruct", "Llama 1 sent./request": "baseline@llama-3.1-8b-instruct-bs1",
            "Llama + conventions": "baseline-conv@llama-3.1-8b-instruct-bs1", "seed graph": "rules-seed",
-           "tools of agent 1": f"tools-{V1}", "v1": "v1@llama-3.1-8b-instruct", "agent 1 (v3.3)": f"rules-{V1}", "v4": f"v4-{V1}@llama-3.1-8b-instruct",
+           "tools of agent 1": f"tools-{V1}", "agent 1 (v3.3)": f"rules-{V1}", "v4": f"v4-{V1}@llama-3.1-8b-instruct",
            "seed 2": "rules-seed2-graphonly", "seed 2 + unknown": "rules-seed2", "tools of agent 2": "rules-team-tools",
            "agent 2, graph only": f"rules-{V2}-graphonly", "agent 2": f"rules-{V2}",
            "GPT-5": "baseline@gpt-5", "GPT-5 + conventions": "baseline-conv@gpt-5"}
@@ -62,7 +62,7 @@ ok_held = {k: [[norm(p) == norm(g) for p, (_, g) in zip(ps, s)] for ps, s in zip
            for k, v in SYSTEMS.items() if v and (P := load(v, "held"))}
 for k, O in ok_held.items():
     print(f"   {k:24}{sum(map(sum, O)) / sum(map(len, O)):.1%}")
-for a, b in PAIRS:
+for a, b in PAIRS + [("Llama 1 sent./request", "copy"), ("GPT-5", "agent 2"), ("GPT-5 + conventions", "agent 2")]:
     compare(a, b, ok_held)
 
 print("\n3. Links of agent 1 on test")
@@ -78,8 +78,8 @@ for sp in SPLITS:
         for f, g in s:
             ud[norm(f)].add(norm(g))
 count = collections.defaultdict(lambda: [0, 0, 0])
-for tag in (V1.replace("v3.3", "v3.2"), V1):
-    for d in map(json.loads, filter(str.strip, open(f"{LOG}/agent_log_{tag}.jsonl", encoding="utf-8"))):
+for tag in LOGS:
+    for d in log_of(tag):
         if d["accepted"]:
             c = count[d["pass"]]
             c[0] += 1

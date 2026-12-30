@@ -29,7 +29,7 @@ def run(sentence, use_llm):
     forms = tokenise(sentence)
     chunk = [[(f, "") for f in forms]]
     try:                                         # without the LLM: graph + analysis of unknown words; with it: v4
-        pred, h = (lemmatise_targeted(chunk, LLM(), kg, freq) if use_llm else lemmatise(chunk, None, kg, freq if kg.examined else None))[0]
+        pred, h = lemmatise_targeted(chunk, LLM(), kg, freq)[0] if use_llm else lemmatise(forms, kg, freq if kg.examined else None)
     except SystemExit as e:
         raise gr.Error(str(e))
     why = lambda f, p, x: ", ".join(f"{l} ({r})" for l, r in x["kg"]) or ("analysed by the tools or the LLM" if p != norm(f) else "?")

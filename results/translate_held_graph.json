@@ -1,0 +1,3395 @@
+[
+{
+"br": "Gwelout a ran al loar.",
+"refs": [
+"Je vois la lune."
+],
+"hyp": "Voir à faire le lune."
+},
+{
+"br": "Selaou a rit an avel.",
+"refs": [
+"Vous écoutez le vent."
+],
+"hyp": "Écouter le vent."
+},
+{
+"br": "Kousket ne rin ket.",
+"refs": [
+"Je ne dormirai pas."
+],
+"hyp": "Je ne fais pas de sommeil."
+},
+{
+"br": "Al laboused a nijo.",
+"refs": [
+"Les oiseaux voleront."
+],
+"hyp": "L'oiseau vole à le."
+},
+{
+"br": "Al levr a brenan.",
+"refs": [
+"Le livre, je l'achète."
+],
+"hyp": "Le livre est à acheter."
+},
+{
+"br": "Ouzh ar skeudenn e sellan.",
+"refs": [
+"C'est l'image que je regarde."
+],
+"hyp": "Contre l'image en regard."
+},
+{
+"br": "Yannig a welit.",
+"refs": [
+"Vous voyez Yannig."
+],
+"hyp": "Yannig a vu."
+},
+{
+"br": "Warc'hoazh e kouskint.",
+"refs": [
+"Demain ils dormiront."
+],
+"hyp": "Demain je gagne."
+},
+{
+"br": "Ne zeuint ket.",
+"refs": [
+"Ils ne viendront pas."
+],
+"hyp": "Il ne vient pas."
+},
+{
+"br": "An dud-se ne lennont ket.",
+"refs": [
+"Ces gens ne lisent pas."
+],
+"hyp": "Les gens-ci ne forment pas d'étang."
+},
+{
+"br": "Ne lenn ket an dud-se.",
+"refs": [
+"Ces gens ne lisent pas."
+],
+"hyp": "Ce n'est pas ça que lisent les gens."
+},
+{
+"br": "Anavezout a ran tud na ouzont ket ar brezhoneg.",
+"refs": [
+"Je connais des gens qui ne savent pas le breton."
+],
+"hyp": "Je ne connais pas les gens qui ne savent pas le breton."
+},
+{
+"br": "Ar re na zebront ket o boued a yelo d'ar gwele.",
+"refs": [
+"Ceux qui ne mangent pas iront au lit."
+],
+"hyp": "Le dictionnaire donne le sens de certains mots, sous la forme : mot = lemme : sens possibles."
+},
+{
+"br": "Ur velo c'hlas am eus.",
+"refs": [
+"J'ai une bicyclette bleue."
+],
+"hyp": "J'ai une béquille bleue."
+},
+{
+"br": "An ti-mañ a zo din.",
+"refs": [
+"Cette maison est à moi."
+],
+"hyp": "La maison-ci est à moi."
+},
+{
+"br": "Ganti e oa teir yar.",
+"refs": [
+"Elle avait trois poules."
+],
+"hyp": "Il y avait trois poules avec toi."
+},
+{
+"br": "N'hon eus ket soñj.",
+"refs": [
+"Nous ne nous souvenons pas."
+],
+"hyp": "Je n'ai pas d'idée."
+},
+{
+"br": "Mall a zo ganin.",
+"refs": [
+"J'ai hâte."
+],
+"hyp": "Je suis en train de chanter."
+},
+{
+"br": "Daou zor a zo war an ti-se.",
+"refs": [
+"Cette maison a deux portes."
+],
+"hyp": "Deux portes sont sur la maison-ci."
+},
+{
+"br": "Setu an nor.",
+"refs": [
+"Voici la porte."
+],
+"hyp": "Voilà le jour."
+},
+{
+"br": "Er vag emaint.",
+"refs": [
+"Ils sont dans le bateau."
+],
+"hyp": "Il est sur le bateau."
+},
+{
+"br": "Redek a ra en ur c'hoarzhin.",
+"refs": [
+"Il court en riant."
+],
+"hyp": "Courir à faire dans un rire."
+},
+{
+"br": "Emaint o sellout ouzh an dud o labourat er parkeier.",
+"refs": [
+"Ils regardent les gens travailler dans les champs."
+],
+"hyp": "Je suis leur regard contre les gens qui travaillent dans le champ."
+},
+{
+"br": "Emaint o sellout ouzh an dud en ur labourat er parkeier.",
+"refs": [
+"Ils regardent les gens en travaillant dans les champs."
+],
+"hyp": "Je suis là, je regarde les gens travailler dans le champ."
+},
+{
+"br": "E Lesneven e veze bemdez.",
+"refs": [
+"Il était à Lesneven tous les jours."
+],
+"hyp": "Il est à Lesneven tous les jours."
+},
+{
+"br": "En ti e viot?",
+"refs": [
+"Seras-tu à la maison?"
+],
+"hyp": "Es-tu à la maison ?"
+},
+{
+"br": "Va breur a zo fur.",
+"refs": [
+"Mon frère est sage."
+],
+"hyp": "Mon frère est sage."
+},
+{
+"br": "Fur eo va breur.",
+"refs": [
+"Mon frère est sage."
+],
+"hyp": "Mon frère est sage."
+},
+{
+"br": "Ar merc'hed a zo fur.",
+"refs": [
+"Les filles sont sages."
+],
+"hyp": "Les filles sont sages."
+},
+{
+"br": "Fur eo ar merc'hed.",
+"refs": [
+"Les filles sont sages."
+],
+"hyp": "Les filles sont sages."
+},
+{
+"br": "Ma breur a zo kemener.",
+"refs": [
+"Mon frère est tailleur."
+],
+"hyp": "Mon frère est tailleur."
+},
+{
+"br": "Kemener eo va breur.",
+"refs": [
+"Mon frère est tailleur."
+],
+"hyp": "Mon frère est tailleur."
+},
+{
+"br": "Ma breur a zo en ti.",
+"refs": [
+"Mon frère est à la maison."
+],
+"hyp": "Mon frère est à la maison."
+},
+{
+"br": "Emañ ma breur en ti.",
+"refs": [
+"Mon frère est à la maison."
+],
+"hyp": "Mon frère est dans la maison."
+},
+{
+"br": "En ti emañ ma breur.",
+"refs": [
+"Mon frère est à la maison."
+],
+"hyp": "Mon frère est à la maison."
+},
+{
+"br": "Piv eo an den-se?",
+"refs": [
+"Qui est cette personne ?"
+],
+"hyp": "Qui est cette personne ?"
+},
+{
+"br": "Labourat a raen gant ma mamm er parkeier.",
+"refs": [
+"Je travaillais avec ma mère dans les champs."
+],
+"hyp": "Travailler avec ma mère dans le champ."
+},
+{
+"br": "Labourat ne rin biken ganeoc'h.",
+"refs": [
+"Je ne travaillerai jamais avec vous."
+],
+"hyp": "Je ne travaille jamais à chanter."
+},
+{
+"br": "Kouezhet en deus en ur zont.",
+"refs": [
+"Il est tombé en venant."
+],
+"hyp": "Tomber dans un qui vient."
+},
+{
+"br": "Marvet en deus al leue bihan.",
+"refs": [
+"Le petit veau est mort."
+],
+"hyp": "La mort a eu le petit loup."
+},
+{
+"br": "Kerzhout a ran.",
+"refs": [
+"Je marche."
+],
+"hyp": "Marcher à l'action."
+},
+{
+"br": "Kerzhout a rin.",
+"refs": [
+"Je marcherai."
+],
+"hyp": "Marcher à l'action."
+},
+{
+"br": "Kerzhout a raen.",
+"refs": [
+"Je marchais."
+],
+"hyp": "Marcher à l'action."
+},
+{
+"br": "Kerzhout a rafen.",
+"refs": [
+"Je marcherais."
+],
+"hyp": "Marcher à l'action."
+},
+{
+"br": "Kerzhout a rajen.",
+"refs": [
+"J'aurai marché."
+],
+"hyp": "Marcher à l'action."
+},
+{
+"br": "Kerzhout am eus graet.",
+"refs": [
+"J'ai marché."
+],
+"hyp": "J'ai marché."
+},
+{
+"br": "Da Gemper emaon o vont.",
+"refs": [
+"Je vais à Quimper."
+],
+"hyp": "Je vais à Quimper."
+},
+{
+"br": "Da Gemper e vin o vont.",
+"refs": [
+"J'irai à Quimper."
+],
+"hyp": "À Quimper, il va aller."
+},
+{
+"br": "Da Gemper e oan o vont.",
+"refs": [
+"J'allais à Quimper."
+],
+"hyp": "À Quimper, ils sont allés."
+},
+{
+"br": "Da Gemper e vefen o vont.",
+"refs": [
+"J'irais à Quimper."
+],
+"hyp": "À Quimper, il va."
+},
+{
+"br": "Lennet en deus Yann al levr.",
+"refs": [
+"Yann a lu le livre."
+],
+"hyp": "Yann lit le livre."
+},
+{
+"br": "Yann en deus lennet al levr.",
+"refs": [
+"Yann a lu le livre."
+],
+"hyp": "Yann a lu le livre."
+},
+{
+"br": "Dibabet he do Mari ar falc'h-se.",
+"refs": [
+"Marie aura choisi cette faux."
+],
+"hyp": "Il a choisi le mari de cette femme."
+},
+{
+"br": "Kavet o doa ar soudarded ar c'hazh dindan ar gador.",
+"refs": [
+"Les soldats avaient trouvé un chat sous la chaise."
+],
+"hyp": "Les soldats ont le poulet sous la table."
+},
+{
+"br": "Kavet em eus bet al levr.",
+"refs": [
+"J'ai trouvé le livre."
+],
+"hyp": "J'ai trouvé le livre."
+},
+{
+"br": "Savet eo bet dija.",
+"refs": [
+"Il est déjà levé."
+],
+"hyp": "Il a été fait déjà."
+},
+{
+"br": "Bet em eus tri lur diganti.",
+"refs": [
+"J'ai eu trois francs d'elle."
+],
+"hyp": "J'ai trois francs d'avec toi."
+},
+{
+"br": "Kollet eo bet ar voutailh gant Lan.",
+"refs": [
+"La bouteille a été perdue par Lan."
+],
+"hyp": "La bouteille a été perdue avec Lan."
+},
+{
+"br": "Gant Lan eo bet kollet ar voutailh.",
+"refs": [
+"La bouteille a été perdue par Lan."
+],
+"hyp": "Avec Lan, il a perdu la bouteille."
+},
+{
+"br": "Ar voutailh a zo bet kollet gant Lan.",
+"refs": [
+"La bouteille a été perdue par Lan."
+],
+"hyp": "La bouteille a été perdue avec Lan."
+},
+{
+"br": "Me a zo bet roet ul levr din gant Yannig.",
+"refs": [
+"J'ai reçu un livre de Yannig."
+],
+"hyp": "Je suis donné un livre par Yannig."
+},
+{
+"br": "Al levr a lenner.",
+"refs": [
+"On lit le livre."
+],
+"hyp": "Le livre est à un lecteur."
+},
+{
+"br": "Degouezhet eo ganin ho lizher.",
+"refs": [
+"J'ai reçu votre lettre."
+],
+"hyp": "J'ai reçu votre lettre."
+},
+{
+"br": "Kresket eo an dud en hon ti.",
+"refs": [
+"Notre maisonnée s'est agrandie."
+],
+"hyp": "Il y a des gens dans notre maison."
+},
+{
+"br": "Ar vugale en em vag.",
+"refs": [
+"Les enfants se nourrissent eux-mêmes."
+],
+"hyp": "Le petit enfant est dans la mer."
+},
+{
+"br": "En em vagañ a ra ar vugale.",
+"refs": [
+"Les enfants se nourrissent eux-mêmes."
+],
+"hyp": "Dans la maison il fait l'enfant."
+},
+{
+"br": "Ar vugale n'en em vagont ket.",
+"refs": [
+"Les enfants ne se nourrissent pas eux-mêmes."
+],
+"hyp": "L'enfant n'est pas dans le wagon."
+},
+{
+"br": "N'en em vag ket ar vugale.",
+"refs": [
+"Les enfants ne se nourrissent pas eux-mêmes."
+],
+"hyp": "Il n'y a pas d'enfant dans la maison."
+},
+{
+"br": "En em c'houlenn a ran hag-eñ e teuy pe ne zeuy ket.",
+"refs": [
+"Je me demande si il viendra ou pas."
+],
+"hyp": "Je ne sais pas si tu viens ou non."
+},
+{
+"br": "Ar armeoù en em gann.",
+"refs": [
+"Les armées se battent."
+],
+"hyp": "L'armée est dans la garenne."
+},
+{
+"br": "N'en em garont ket an eil egile.",
+"refs": [
+"Ils ne s'aiment pas."
+],
+"hyp": "Ils ne donneront pas la deuxième partie à l'autre."
+},
+{
+"br": "Fall eo ganti.",
+"refs": [
+"Elle ne se sent pas bien."
+],
+"hyp": "Il est mauvais avec lui."
+},
+{
+"br": "Int a fell dezho c'hoari ganin.",
+"refs": [
+"Elles, elles veulent jouer avec moi."
+],
+"hyp": "Je suis à une distance loin d'eux pour jouer de la musique."
+},
+{
+"br": "Fellout a reas din kavout ma breur.",
+"refs": [
+"J'ai voulu trouver mon frère."
+],
+"hyp": "Je veux aller chercher mon frère."
+},
+{
+"br": "Hi a blijfe dezhi debriñ ur grampouezhenn vras.",
+"refs": [
+"Elle voudrait manger une grande crêpe."
+],
+"hyp": "Il a plu à son grand-père de manger un grampouezh."
+},
+{
+"br": "Plijout a rafe deomp ober un dro e Montroulez.",
+"refs": [
+"Nous voudrions faire un tour à Morlaix."
+],
+"hyp": "Il plaît à faire un tour en son Morlaix."
+},
+{
+"br": "Ar sae a brenan.",
+"refs": [
+"J'achète la robe."
+],
+"hyp": "Elle achète une robe."
+},
+{
+"br": "Yannig a welez.",
+"refs": [
+"Tu vois Yannig."
+],
+"hyp": "Yannig est à Welez."
+},
+{
+"br": "Amañ e kavo-hi ur wetur.",
+"refs": [
+"Elle trouvera une voiture ici."
+],
+"hyp": "Ici dans la cave un voiture."
+},
+{
+"br": "Kousket ne rin ket.",
+"refs": [
+"Je ne dormirai pas."
+],
+"hyp": "Je ne fais pas de sommeil."
+},
+{
+"br": "Ne'z ajen ket.",
+"refs": [
+"Je ne serais pas allée."
+],
+"hyp": "Ne vas pas."
+},
+{
+"br": "Me ne brenin ket an dra-se.",
+"refs": [
+"Moi je n'achèterai pas ça."
+],
+"hyp": "Je ne vois pas le roi."
+},
+{
+"br": "Ne daolimp ket ar bili war ar geot.",
+"refs": [
+"On ne jettera pas les galets sur la pelouse."
+],
+"hyp": "Il n'y a pas de table sur le galet."
+},
+{
+"br": "Va zud ne ouzont ket.",
+"refs": [
+"Ma famille ne le sait pas."
+],
+"hyp": "Les gens ne savent pas."
+},
+{
+"br": "Ne oar ket va zud.",
+"refs": [
+"Ma famille ne le sait pas."
+],
+"hyp": "Je ne sais pas bien des gens."
+},
+{
+"br": "Brav he deus lammet.",
+"refs": [
+"Elle a bien sauté."
+],
+"hyp": "Il a eu une chute."
+},
+{
+"br": "Skuizh-bras eo hi.",
+"refs": [
+"Elle est très fatiguée."
+],
+"hyp": "Elle est très fatiguée."
+},
+{
+"br": "Pegement e labour-hi e-pad an devezh?",
+"refs": [
+"Elle travaille combien par jour ?"
+],
+"hyp": "Combien de travail il y a pendant la journée ?"
+},
+{
+"br": "Va gwreg ne vo ket eno kennebeut.",
+"refs": [
+"Ma femme n'y sera pas non plus."
+],
+"hyp": "Ma femme n'est plus là-bas."
+},
+{
+"br": "Ar merc'hed hepken a zeuy d'ar c'hendalc'h.",
+"refs": [
+"Seules les filles viendront au congrès."
+],
+"hyp": "Les filles seulement viennent au congrès."
+},
+{
+"br": "N'he deus klasket zoken gwalc'hiñ he belo.",
+"refs": [
+"Elle n'a même pas cherché à laver son vélo."
+],
+"hyp": "Il n'a même pas cherché à laver son vélo."
+},
+{
+"br": "Yann a rae stamm, Mari a laboure.",
+"refs": [
+"Yann tricotait, Marie travaillait."
+],
+"hyp": "Yann a fait du tricot, Mari a labouré."
+},
+{
+"br": "Yann a davas, Mari e oa skuizh.",
+"refs": [
+"Yann se tût, Marie était fatiguée."
+],
+"hyp": "Yann a besoin, Marie est fatiguée."
+},
+{
+"br": "Setu an dorgenn ma savas-hi he zi warni.",
+"refs": [
+"Voici la colline sur laquelle elle a construit sa maison."
+],
+"hyp": "Voilà le rocher qui monte sur son côté."
+},
+{
+"br": "Gwelout e vignonez a ra Yann.",
+"refs": [
+"Yann voit sa copine."
+],
+"hyp": "Je vois mon ami à Yann."
+},
+{
+"br": "Gwelout e vignonez en deus graet Yann.",
+"refs": [
+"Yann a vu sa copine."
+],
+"hyp": "Je vois mon ami avoir fait Yann."
+},
+{
+"br": "Gwelet en deus Yann e vignonez.",
+"refs": [
+"Yann a vu sa copine."
+],
+"hyp": "Je vois mon ami Yann."
+},
+{
+"br": "Klask a ra Yann ul levr.",
+"refs": [
+"Yann cherche un livre."
+],
+"hyp": "Yann cherche un livre."
+},
+{
+"br": "Klask ul levr a ra Yann.",
+"refs": [
+"Yann cherche un livre."
+],
+"hyp": "Yann cherche un livre à lui."
+},
+{
+"br": "Yann a zibab ul levr.",
+"refs": [
+"Yann choisit un livre."
+],
+"hyp": "Yann a choisi un livre."
+},
+{
+"br": "Ul levr a zibab Yann.",
+"refs": [
+"Yann choisit un livre."
+],
+"hyp": "Un livre est à choisir à Yann."
+},
+{
+"br": "Yann a wel Morwenna.",
+"refs": [
+"Yann voit Morwenna."
+],
+"hyp": "Yann est à la mer de Morwenna."
+},
+{
+"br": "Morwenna a wel Yann.",
+"refs": [
+"Yann voit Morwenna."
+],
+"hyp": "Morwenna est à la mer Yann."
+},
+{
+"br": "Morwenna e wel Yann.",
+"refs": [
+"Yann voit Morwenna."
+],
+"hyp": "Morwenna est dans la vue de Yann."
+},
+{
+"br": "El liorzh e c'hortoz Yann.",
+"refs": [
+"Yann attend dans le jardin."
+],
+"hyp": "Dans le jardin, il attend Yann."
+},
+{
+"br": "Piv a wel Yannig ?",
+"refs": [
+"Qui voit Yannig ?"
+],
+"hyp": "Qui est-ce qui croit Yannig ?"
+},
+{
+"br": "Mari a wel Yannig.",
+"refs": [
+"Mari voit Yannig."
+],
+"hyp": "Le mari est à Yannig."
+},
+{
+"br": "Al labour e kavo mat.",
+"refs": [
+"Il appréciera le travail."
+],
+"hyp": "Le travail se fait bien dans la cave."
+},
+{
+"br": "Diskouezit din an ti !",
+"refs": [
+"Montrez-moi la maison!"
+],
+"hyp": "Montrez-moi la maison !"
+},
+{
+"br": "Na ziskouezit ket din an ti!",
+"refs": [
+"Ne me montrez pas la maison!"
+],
+"hyp": "Ne rentrez pas dans la maison !"
+},
+{
+"br": "Va selaouit!",
+"refs": [
+"Écoutez-moi!"
+],
+"hyp": "Écoute bien !"
+},
+{
+"br": "Na selaouit ket ac'hanon!",
+"refs": [
+"Ne m'écoutez pas!"
+],
+"hyp": "Il n'écoute pas un mot !"
+},
+{
+"br": "Pesketaer e vo Yannig a-hed e vuhez.",
+"refs": [
+"Yannig sera pêcheur toute sa vie."
+],
+"hyp": "Le pêcheur est Yannig tout au long de sa vie."
+},
+{
+"br": "Yannig a vo pesketaer a-hed e vuhez.",
+"refs": [
+"Yannig sera pêcheur toute sa vie."
+],
+"hyp": "Yannig est son pêcheur le long de sa vie."
+},
+{
+"br": "A-hed e vuhez e vo Yannig pesketaer.",
+"refs": [
+"Yannig sera pêcheur toute sa vie."
+],
+"hyp": "Le long de sa vie il est pêcheur."
+},
+{
+"br": "Debriñ a ra Mona he boued er gegin.",
+"refs": [
+"Mona mange son repas dans la cuisine."
+],
+"hyp": "Manger à faire Mona son bouillon dans le ventre."
+},
+{
+"br": "Mona a zebr he boued er gegin.",
+"refs": [
+"Mona mange son repas dans la cuisine."
+],
+"hyp": "Mona a vu son zèbre dans le coin."
+},
+{
+"br": "He boued e tebr Mona er gegin.",
+"refs": [
+"Mona mange son repas dans la cuisine."
+],
+"hyp": "Il sonne dans la gorge de Mona le commencement."
+},
+{
+"br": "Ne gavo ket ho preudeur a labour e Pariz.",
+"refs": [
+"Vos frères ne trouveront pas d'emploi à Paris."
+],
+"hyp": "Je ne donne pas de travail à votre frère à Paris."
+},
+{
+"br": "Ne gavo ho preudeur labour ebet e Pariz.",
+"refs": [
+"Vos frères ne trouveront aucun emploi à Paris."
+],
+"hyp": "Il n'y a pas de travail pour son frère à Paris."
+},
+{
+"br": "E Pariz ne gavo ho preudeur a labour.",
+"refs": [
+"Point ne trouveront d'emploi vos frères à Paris."
+],
+"hyp": "Je ne vois pas mon frère à Paris, il travaille."
+},
+{
+"br": "E Pariz ne gavo ho preudeur labour ebet.",
+"refs": [
+"À Paris, vos frères ne trouveront aucun emploi."
+],
+"hyp": "Je ne vois pas de preudeur à Paris qui ne travaille pas."
+},
+{
+"br": "Ho preudeur ne gavint ket a labour e Pariz.",
+"refs": [
+"Vos frères ne trouveront pas d'emploi à Paris."
+],
+"hyp": "Mon frère n'a pas trouvé son travail à Paris."
+},
+{
+"br": "Ho preudeur ne gavint labour ebet e Pariz.",
+"refs": [
+"Vos frères ne trouveront aucun emploi à Paris."
+],
+"hyp": "Mon frère n'a pas trouvé son travail à Paris."
+},
+{
+"br": "E Pariz ho preudeur ne gavint ket a labour.",
+"refs": [
+"À Paris, vos frères ne trouveront pas d'emploi."
+],
+"hyp": "Je ne trouverai pas de travail à Paris chez votre frère."
+},
+{
+"br": "E Pariz ho preudeur ne gavint labour ebet.",
+"refs": [
+"À Paris, vos frères ne trouveront aucun emploi."
+],
+"hyp": "Je n'ai pas trouvé de traduction."
+},
+{
+"br": "Labourer-douar eo bet Yannig e-pad daou vloaz.",
+"refs": [
+"Yannig a été agriculteur pendant deux ans."
+],
+"hyp": "Le fermier était Yannig pendant deux ans."
+},
+{
+"br": "Yannig a zo bet labourer-douar e-pad daou vloaz.",
+"refs": [
+"Yannig a été agriculteur pendant deux ans."
+],
+"hyp": "Yannig a été fermier pendant deux ans."
+},
+{
+"br": "E-pad daou vloaz eo bet labourer-douar Yannig.",
+"refs": [
+"Pendant deux ans Yannig a été agriculteur."
+],
+"hyp": "Pendant deux ans, il a été fermier."
+},
+{
+"br": "Bet eo Yannig labourer-douar e-pad daou vloaz.",
+"refs": [
+"Yannig a été agriculteur pendant deux ans."
+],
+"hyp": "Il y a deux ans, Yannig était fermier."
+},
+{
+"br": "Deut eo Yannig da vezañ labourer-douar.",
+"refs": [
+"Yannig est devenu agriculteur."
+],
+"hyp": "C'est de lui que Yannig est un fermier."
+},
+{
+"br": "Debriñ en deus graet Yann e voued er wetur.",
+"refs": [
+"Yann a mangé son repas dans la voiture."
+],
+"hyp": "Manger deux fois a fait Yann son repas dans la voiture."
+},
+{
+"br": "Yann en deus debret e voued er wetur.",
+"refs": [
+"Yann a mangé son repas dans la voiture."
+],
+"hyp": "Yann a mangé dans la voiture."
+},
+{
+"br": "E voued en deus debret Yann er wetur.",
+"refs": [
+"Son repas, Yann l'a mangé dans la voiture."
+],
+"hyp": "Je vais manger dans la voiture de Yann."
+},
+{
+"br": "Debret en deus Yann e voued er wetur.",
+"refs": [
+"Yann a mangé son repas dans la voiture."
+],
+"hyp": "Manger deux fois Yann dans la voiture."
+},
+{
+"br": "E zebret en deus Yann er wetur.",
+"refs": [
+"Yann l'a mangé dans la voiture."
+],
+"hyp": "Yann a mangé dans la voiture."
+},
+{
+"br": "N'o deus ket gwelet ar wazed an ti-se.",
+"refs": [
+"Les hommes n'ont pas vu cette maison."
+],
+"hyp": "On n'a pas vu l'homme de la maison-ci."
+},
+{
+"br": "Ar wazed n'o deus ket gwelet an ti-se.",
+"refs": [
+"Les hommes n'ont pas vu cette maison."
+],
+"hyp": "L'homme n'a pas vu la maison-ci."
+},
+{
+"br": "An ti-se n'o deus ket gwelet ar wazed.",
+"refs": [
+"Cette maison, les hommes ne l'ont pas vue."
+],
+"hyp": "Il n'y a pas d'homme là-bas."
+},
+{
+"br": "An ti-se ar wazed n'o deus ket e welet.",
+"refs": [
+"Cette maison, les hommes ne l'ont pas vue."
+],
+"hyp": "Le mari n'a pas vu ça chez l'homme."
+},
+{
+"br": "O naetaat e oa Divi e gambrig-kousket gant evezh.",
+"refs": [
+"Divi nettoyait méticuleusement sa chambre."
+],
+"hyp": "Oh, il nettoie son lit avec attention."
+},
+{
+"br": "Divi a oa o naetaat e gambrig-kousket gant evezh.",
+"refs": [
+"Divi nettoyait méticuleusement sa chambre."
+],
+"hyp": "Il y a deux sens possibles pour la phrase :"
+},
+{
+"br": "E gambrig-kousket e oa Divi o naetaat gant evezh.",
+"refs": [
+"Divi nettoyait méticuleusement sa chambre."
+],
+"hyp": "Il y avait deux ours qui se nettoyaient avec attention."
+},
+{
+"br": "Bet eo Divi o naetaat e gambrig-kousket gant evezh.",
+"refs": [
+"Divi a nettoyé méticuleusement sa chambre."
+],
+"hyp": "Il est Divi qui nettoie son lit avec attention."
+},
+{
+"br": "O naetaat anezhi e oa Divi gant evezh.",
+"refs": [
+"Divi la nettoyait méticuleusement."
+],
+"hyp": "Elle était propre, mais il y avait deux hommes avec elle."
+},
+{
+"br": "Disul, goude an oferenn, ar beleg a zo aet da c'hoari c'hartoù.",
+"refs": [
+"Dimanche après la messe, le prêtre est allé joué aux cartes."
+],
+"hyp": "Dimanche, après la messe, le prêtre est allé jouer aux cartes."
+},
+{
+"br": "Disul, goude an oferenn, ez eo aet ar beleg da c'hoari c'hartoù.",
+"refs": [
+"Dimanche après la messe, le prêtre est allé joué aux cartes."
+],
+"hyp": "Dimanche, après la messe, il est allé jouer aux cartes."
+},
+{
+"br": "Me a yelo di hag a gavo an teñzor.",
+"refs": [
+"J'y irai et je trouverai le trésor."
+],
+"hyp": "Je vais à la maison et je trouve le trésor."
+},
+{
+"br": "C'hwi a yelo, pe e kavo Lan hoc'h arc'hant.",
+"refs": [
+"Vous y irez, ou bien Lan trouvera votre argent."
+],
+"hyp": "Tu vas à la cave de Lan pour son argent."
+},
+{
+"br": "Me a breno ar sae, hogen c'hwi a wisko anezhi.",
+"refs": [
+"J'achèterai la robe mais vous la mettrez."
+],
+"hyp": "Je vois à ta robe, mais toi, tu la laves."
+},
+{
+"br": "Rodig hag a dro, a ra bro.",
+"refs": [
+"Petite roue qui tourne parcourt du pays."
+],
+"hyp": "Tour et à faire un pays."
+},
+{
+"br": "Pa c'hellin dont, e teuin.",
+"refs": [
+"Si je peux venir, je viendrai."
+],
+"hyp": "Quand je serai venu, je reviendrai."
+},
+{
+"br": "Int a zeuy pa roy mammig dezho arc'hant.",
+"refs": [
+"Ils viendront quand maman leur donnera de l'argent."
+],
+"hyp": "Il est venu à la maman de vous donner de l'argent."
+},
+{
+"br": "Int a zeuy pe a yay.",
+"refs": [
+"Ils feront des aller-retours."
+],
+"hyp": "Je suis venu ou je suis à la mer."
+},
+{
+"br": "Me 'lavar deoc'h ar marc'h-se a oa re gozh.",
+"refs": [
+"Je vous dis que ce cheval était trop vieux."
+],
+"hyp": "Je te parle du cheval-ci, il est très vieux."
+},
+{
+"br": "N'em eus ket kavet ar mignon-se da Ber.",
+"refs": [
+"Je n'ai pas trouvé cet ami de Pierre."
+],
+"hyp": "Je n'ai pas trouvé l'ami là où il était à Per."
+},
+{
+"br": "Ne c'hellan ket gwelout ar prenestroù eus e di.",
+"refs": [
+"Je ne peux pas voir les fenêtres de sa maison."
+],
+"hyp": "Je ne vois pas les fenêtres de sa maison."
+},
+{
+"br": "Me zo o komz gant ma amezeg.",
+"refs": [
+"Je suis en train de parler avec mon voisin."
+],
+"hyp": "Je suis en train de parler avec mon voisin."
+},
+{
+"br": "Me a gomz gant ma amezeg.",
+"refs": [
+"Je parle avec mon voisin."
+],
+"hyp": "Je parle bien avec mon voisin."
+},
+{
+"br": "Ul levr zo ganin.",
+"refs": [
+"J'ai un livre avec moi."
+],
+"hyp": "J'ai un livre à être chanté."
+},
+{
+"br": "Un died zo ganit.",
+"refs": [
+"Tu as une boisson."
+],
+"hyp": "Il y a une maison où l'on chante."
+},
+{
+"br": "Un urzhiataer zo gantañ.",
+"refs": [
+"Il a apporté un ordinateur."
+],
+"hyp": "Il a un ordinateur."
+},
+{
+"br": "Ur bugel zo ganti.",
+"refs": [
+"Elle est avec un enfant."
+],
+"hyp": "Un enfant est avec elle."
+},
+{
+"br": "Ur c'harr zo ganimp.",
+"refs": [
+"Nous sommes en voiture."
+],
+"hyp": "Nous avons une voiture qui nous chante."
+},
+{
+"br": "Un ti zo ganeoc'h.",
+"refs": [
+"Vous avez une maison."
+],
+"hyp": "Il y a une maison qui chante."
+},
+{
+"br": "Arc'hant zo ganto.",
+"refs": [
+"Ils ont de l'argent."
+],
+"hyp": "Ils ont de l'argent."
+},
+{
+"br": "Ur gevezadeg ziaes ha brudet eo an Olimpiadennoù, met ouzhpenn an dra-se ez int.",
+"refs": [
+"Les jeux Olympiques sont plus qu'une compétition difficile et renommée."
+],
+"hyp": "Une compétition difficile et réputée est l'olympiade, mais en plus de cela, elles sont."
+},
+{
+"br": "An takad merket gant ar bir n'eo ket ur c'halaksienn met ur bouilh stered ha gaz a zeu eus unan eus ar galaksiennoù distummet gant efed ar gravitadur.",
+"refs": [
+"La zone indiquée par la flèche n'est pas une galaxie, mais une éruption d'étoiles et de gaz provenant d'une des galaxies déformée par effet gravitationnel."
+],
+"hyp": "La zone marquée avec la flèche n'est pas un amas d'étoiles mais un remous de gaz à la surface d'une galaxie distordue par l'effet de la gravitation."
+},
+{
+"br": "Grit anaoudegezh gant istor an Hollved kontet deoc'h a-hed e bazennoù bras war-bouez gerioù eeun dalc'hmat.",
+"refs": [
+"Découvrez l’histoire de l’Univers racontée dans ses grandes étapes avec un souci constant de simplicité."
+],
+"hyp": "Je fais la reconnaissance avec l'histoire du grand univers, à part les mots simples, toujours."
+},
+{
+"br": "Katalog menegerioù lodenn ar Rannvro atebek a oa bet kinniget da-geñver ar memes dalc'h.",
+"refs": [
+"Le catalogue des indicateurs du volet Région responsable a été présenté lors de la même session."
+],
+"hyp": "Le catalogue des mentions de la partie de la Région responsable a été maintenu à l'occasion de la même proposition."
+},
+{
+"br": "Framm dave an diorren padus e Breizh",
+"refs": [
+"Le cadre de référence du développement durable en Bretagne"
+],
+"hyp": "La structure durable du développement en Bretagne."
+},
+{
+"br": "Penaos displegañ kement-se ?",
+"refs": [
+"Comment expliquer cela ?"
+],
+"hyp": "Comment expliques-tu cela ?"
+},
+{
+"br": "Muzuliañ uhelder Sterenn an Norzh zo kement hag anavezout ledred al lec'h (hag a-c'hin).",
+"refs": [
+"Mesurer la hauteur de l'étoile polaire, c'est connaître la latitude du lieu (et inversement)."
+],
+"hyp": "Mesurer l'altitude d'une étoile du Nord est chaque chose et connaître la latitude du lieu (et à partir de là)."
+},
+{
+"br": "Treiñ a ra an Douar en-dro d'an Heol (360°) en ur ober 365 devezh.",
+"refs": [
+"Effectivement, la Terre tourne autour du Soleil (360°) en 365 jours."
+],
+"hyp": "La Terre tourne autour du Soleil (360°) en une année, c'est-à-dire en 365 jours."
+},
+{
+"br": "Heuliet e oa bet pizh kresk ar vugale e-touez gorilhed ar menezioù.",
+"refs": [
+"Le développement de l'enfant a été suivi avec minutie chez le gorille de montagne."
+],
+"hyp": "Les enfants suivaient exactement la croissance des gorilles parmi les montagnes."
+},
+{
+"br": "takad teñval",
+"refs": [
+"zone obscure"
+],
+"hyp": "La zone sombre."
+},
+{
+"br": "Domani Arvorig an Hanternoz",
+"refs": [
+"Domaine nord armoricain"
+],
+"hyp": "Le domaine de l'Armorique au nord."
+},
+{
+"br": "Ar Vreizhiz a ranko deskiñ terkañ mat o bro ma fell dezho mirout he neuz dibar dezhi.",
+"refs": [
+"Les Bretons devront apprendre à perfectionner l'aménagement du territoire s'ils veulent lui préserver son originalité."
+],
+"hyp": "Les Bretons doivent bien apprendre à aménager leur pays à leur manière, loin de réserver son aspect particulier."
+},
+{
+"br": "E-doug ar mizioù diwezhañ ho poa pouezet war ar ret m’eo ober ur c’hemm armerzhel.",
+"refs": [
+"Au cours de ces derniers mois, vous aviez insisté sur la nécessité d’une mutation économique."
+],
+"hyp": "Pendant les mois derniers, il a eu besoin de faire un changement économique nécessaire."
+},
+{
+"br": "Gant Ofis ar Brezhoneg eo bet troet al levr-mañ.",
+"refs": [
+"This work has been translated by the Office de la Langue Bretonne.",
+"Cet ouvrage a été traduit par l'Office de la Langue Bretonne."
+],
+"hyp": "Ce dictionnaire donne le sens de certains mots, sous la forme : mot = lemme : sens possibles."
+},
+{
+"br": "Daou arvest eus buhez Sant Erwan",
+"refs": [
+"Deux scènes de la vie de Saint Yves"
+],
+"hyp": "Deux scènes de la vie de saint Erwan."
+},
+{
+"br": "Porzh-mor bihan ouzh sklaer al loar",
+"refs": [
+"Petit port au clair de lune"
+],
+"hyp": "Le petit port maritime est contre la lune claire."
+},
+{
+"br": "Porzh Pont-Aven",
+"refs": [
+"Le port de Pont-Aven"
+],
+"hyp": "Le port de Pont-Aven."
+},
+{
+"br": "Donder an dourioù, gourdrouz an oabl a zeu da zegas takadoù teñval, glas ha rous, ha frammañ an ec’honder.",
+"refs": [
+"La profondeur des eaux, la menace du ciel qui vient apporter des touches sombres, bleues et brunes, et construire l'espace."
+],
+"hyp": "La profondeur de l'eau, la menace du ciel est venue apporter des zones sombres, bleues et rouges, et structurer l'étendue."
+},
+{
+"br": "En em gavout a ra gant Gauguin e 1888.",
+"refs": [
+"En 1888, il rencontre Gauguin."
+],
+"hyp": "En 1888, Gauguin a fait un voyage avec son peintre."
+},
+{
+"br": "Hemañ a erbed dezhañ en em ouestlañ penn-da-benn d'al livañ.",
+"refs": [
+"Celui-ci lui conseille de se consacrer entièremement à la peinture."
+],
+"hyp": "Celui-ci est recommandé à lui dans l'ouest complètement pour peindre le."
+},
+{
+"br": "Ezel eus Kevredigezh al Livourien-engraverien c'hall, e produ dourioù-kreñv.",
+"refs": [
+"Membre de la Société des Peintres-graveurs français, il exécute des eaux-fortes."
+],
+"hyp": "Membre de la société des peintres-graveurs français produit de l'eau forte."
+},
+{
+"br": "Embann a ra ivez levrioù ha pennadoù niverus.",
+"refs": [
+"Il publie également des livres et de nombreux articles."
+],
+"hyp": "On édite à des livres et des articles nombreux."
+},
+{
+"br": "Gouestlet eo an darn vrasañ eus e oberenn d’an engravañ.",
+"refs": [
+"L'essentiel de son œuvre est consacré à la gravure."
+],
+"hyp": "Il a consacré la plus grande partie de son oeuvre à l'engraver."
+},
+{
+"br": "E 1994 e oa bet gouestlet un diskouezadeg adsell dezhañ gant mirdi Montroulez.",
+"refs": [
+"Le musée de Morlaix lui a consacré en 1994 une exposition rétrospective."
+],
+"hyp": "En 1994, il y avait été consacré une exposition rétrospective par le musée de Morlaix."
+},
+{
+"br": "Arzourien ar gevredigezh Spered Kelt",
+"refs": [
+"Artistes de l’association Spered Kelt"
+],
+"hyp": "L'artiste de l'esprit celtique."
+},
+{
+"br": "En deroù e talveze ar c'henemglev evit an eskemmoù kenwerzhel hag ekonomikel dreist-holl, met tamm-ha-tamm eo bet astennet da dachennoù all.",
+"refs": [
+"Plutôt concentrée sur les échanges commerciaux et économiques dans la phase de démarrage, la coopération s’est progressivement étendue à d’autres secteurs."
+],
+"hyp": "Dans les débuts, on croyait que la convention était réservée aux échanges commerciaux et économiques surtout, mais peu à peu elle s'est étendue à d'autres domaines."
+},
+{
+"br": "Tennit dousik-kenañ war an neudenn evit lakaat donder.",
+"refs": [
+"Tirez très légèrement sur votre fil pour donner du relief."
+],
+"hyp": "On retire très doucement le fil pour mettre la profondeur."
+},
+{
+"br": "Treuzit an holl wiadoù, tennit ho nadoz er-maez en ur zilec’hiañ anezhi, hag all.",
+"refs": [
+"Traversez toutes les étoffes, ressortez votre aiguille en la décalant et ainsi de suite."
+],
+"hyp": "Passer parmi tous les tissus, retirer votre aiguille dehors dans un autre déplacement, et l'autre."
+},
+{
+"br": "Tennit an nadoz just e-kichen ho neudenn gentañ en ur lakaat an nadoz da dremen dreist ho neudenn.",
+"refs": [
+"Ressortez juste à côté de votre premier fil en faisant passer l'aiguille au-dessus de votre fil."
+],
+"hyp": "Retirez l'aiguille juste à côté de votre fil premier dans un passage par-dessus votre fil."
+},
+{
+"br": "Evel-se e c’haller stardañ mat ar perlez.",
+"refs": [
+"Cela permet de bien serrer les perles."
+],
+"hyp": "C'est comme ça qu'on peut bien freiner le cheval."
+},
+{
+"br": "Modernaat ar porzhioù rannvroel",
+"refs": [
+"Moderniser les ports à vocation régionale"
+],
+"hyp": "Modernisation des ports régionaux."
+},
+{
+"br": "E 2004 e oa bet embannet gant an Ofis diagnostikoù war stad ar brezhoneg evit pep bro.",
+"refs": [
+"L’Office a publié en 2004 pour chaque pays des diagnostics sur l’état de la langue bretonne."
+],
+"hyp": "En 2004, il a été publié par l'Office des diagnostics sur l'état du breton pour chaque pays."
+},
+{
+"br": "Paul Molac, prezidant KSB",
+"refs": [
+"Paul Molac, président du CCB"
+],
+"hyp": "Paul Molac, président du CCB."
+},
+{
+"br": "Ar ger tiriad-se n’eo ket gwall anavezet c’hoazh.",
+"refs": [
+"Ce mot “tiriad” n’est pas encore très connu."
+],
+"hyp": "Le territoire de là-bas n'est pas encore très bien connu."
+},
+{
+"br": "Ar c’hinnig kelenn divyezhek e 2007/2008",
+"refs": [
+"L’offre de l’enseignement bilingue en 2007/2008"
+],
+"hyp": "L'offre d'enseignement bilingue en 2007/2008."
+},
+{
+"br": "Kargoù hollek",
+"refs": [
+"Charges à caractère général"
+],
+"hyp": "Cargos généraux"
+},
+{
+"br": "Kargoù sokial diseurt all",
+"refs": [
+"Autres charges sociales diverses"
+],
+"hyp": "Les cargos sont sociaux et divers pour l'autre."
+},
+{
+"br": "Skoaziadennoù mont en-dro evit ar c’hevredigezhioù ha tud all a wir brevez",
+"refs": [
+"Subventions de fonctionnement aux associations et autres personnes de droit privé"
+],
+"hyp": "Les subventions vont de nouveau à la communauté et aux gens privés qui sont vraiment à leur place."
+},
+{
+"br": "Hiziv e vo kinniget an 19 skipailh d’an holl.",
+"refs": [
+"Les 19 équipes seront présentées aujourd'hui publiquement."
+],
+"hyp": "Aujourd'hui, il y a la proposition de 19 équipes de tous."
+},
+{
+"br": "Priziet eo ar brezhoneg gant ar gevredigezh hiziv an deiz, met ezhomm he deus bezañ emskiantekoc’h eus talvoudegezh ar yezh.",
+"refs": [
+"Aujourd’hui, la société estime la langue bretonne, mais elle a besoin d’être davantage consciente de son importance."
+],
+"hyp": "On évalue la langue bretonne comme étant importante pour la société aujourd'hui, mais il y a besoin d'être plus conscient de la valeur de la langue."
+},
+{
+"br": "Degas a ra ar statud ofisiel ur framm lezennel a-benn normalaat implij ur yezh vihanniver.",
+"refs": [
+"Le statut officiel apporte en effet un cadre juridique pour normaliser l’emploi d’une langue minoritaire."
+],
+"hyp": "Il faut apporter à la minorité linguistique une structure légal pour l'emploi d'une langue officielle."
+},
+{
+"br": "Adalek 2007 e vo ur programm nevez war meur a vloaz evit ar frammoù a labour evit skoazellañ ar yezhoù bihanniver en Europa.",
+"refs": [
+"À partir de 2007, elle va mettre en place un programme pluriannuel pour les structures travaillant au soutien des langues minoritaires en Europe."
+],
+"hyp": "À partir de 2007, il y a un programme nouveau sur de nombreuses années pour les cadres qui travaillent pour aider les langues minoritaires en Europe."
+},
+{
+"br": "An darn vrasañ eus ar budjed-se a vez gouestlet d'ar galleg atav.",
+"refs": [
+"La majeure partie de ce budget reste toujours consacrée à la langue française."
+],
+"hyp": "La partie la plus grande de ce budget-ci est toujours consacrée au français."
+},
+{
+"br": "Gant ar PS hag an UDB e oa bet embannet diazez ur politikerezh yezh gant pennaennoù resis zoken.",
+"refs": [
+"Les bases d’une politique linguistique comprenant des principes précis avaient même été publiées par le PS et l’UDB."
+],
+"hyp": "Avec le PS et le UDB, il a été établi une base politique linguistique avec des principes précis même."
+},
+{
+"br": "Kinnigoù pennañ politikerezh yezh Rannvro Breizh evit ar brezhoneg",
+"refs": [
+"Principales propositions de la politique linguistique de la Région Bretagne pour la langue bretonne"
+],
+"hyp": "L'offre principale de politique linguistique de la Région Bretagne pour le breton."
+},
+{
+"br": "ar budjed gouestlet d'ar yezhoù rannvro gant Kuzulioù-rannvro all e Frañs",
+"refs": [
+"le budget alloué aux langues régionales par d’autres Conseils régionaux en France"
+],
+"hyp": "Le budget consacré aux langues régionales avec les conseils régionaux d'autres régions en France."
+},
+{
+"br": "Nebeutoc'h a venegoù a vo troet er reter koulskoude.",
+"refs": [
+"Toutefois, moins de mentions seront traduites à l’est."
+],
+"hyp": "Il n'est pas très mentionné à être tourner dans le côté pourtant."
+},
+{
+"br": "Dilennidi, teknikourien ar gumun ha frammoù dave (Ofis ar Brezhoneg en o zouez) a ya d’ober ar bodadoù trakêr-se.",
+"refs": [
+"Ces commissions municipales se composent d’élus, de techniciens de la commune et de structures de référence (dont l’Office de la langue bretonne)."
+],
+"hyp": "Les élus, les techniciens du conseil municipal et les cadres de référence (l'Office de la langue bretonne en tête) vont s'occuper de ces réunions extra-municipales."
+},
+{
+"br": "Un Aotreegezh gant ar meneg yezhoù ha sevenadur rannvro zo kinniget d’ar studierien hepken.",
+"refs": [
+"Elle ne propose aux étudiants qu’une Licence intitulée « Langues et culture régionales »."
+],
+"hyp": "Une licence linguistique et culturelle de la région est proposée aux étudiants seulement."
+},
+{
+"br": "Evit echuiñ, kinnig a ra Skol-veur Breizh-Izel un diplom skol-veur « Yezhoù ha sevenadur Breizh ».",
+"refs": [
+"Enfin, l’Université de Bretagne Occidentale propose un diplôme universitaire “Langues et culture de Bretagne”."
+],
+"hyp": "Pour finir, la proposition est faite par l'Université de Basse-Bretagne d'attribuer un diplôme universitaire en « Linguistique et culture de Bretagne »."
+},
+{
+"br": "Karget eo da genurzhiañ ar studioù war an dachenn geltiek.",
+"refs": [
+"Il est chargé de coordonner les études sur la matière celtique."
+],
+"hyp": "La responsabilité est d'être chargé de diriger les études sur le domaine celtique."
+},
+{
+"br": "Diorroet eo bet ar c’hinnig dre rouedadoù gant labour ar c’hevreadoù.",
+"refs": [
+"L’offre s’est développée en réseau par le travail des fédérations."
+],
+"hyp": "Le projet a été présenté par les réseaux avec le travail des fédérations."
+},
+{
+"br": "Stad ar c’hinnig kentelioù noz",
+"refs": [
+"État des lieux de l’offre de cours du soir"
+],
+"hyp": "L'état de la proposition de cours du soir."
+},
+{
+"br": "Alies ne gavont ket e diabarzh o framm ar barregezhioù ret evit diorren implij ar yezh ouzhpenn-se.",
+"refs": [
+"Souvent, qui plus est, ils manquent à trouver à l’intérieur de leur structure les compétences nécessaires pour développer l’usage de la langue."
+],
+"hyp": "Souvent, ils ne trouvent pas nécessairement à l'intérieur de leur structure le développement de l'emploi de la langue en plus."
+},
+{
+"br": "Skoazellet eo an embann e brezhoneg gant ar galloudoù foran.",
+"refs": [
+"L’édition en breton est soutenue par les pouvoirs publics."
+],
+"hyp": "L'aide est dans la puissance extérieure avec la déclaration en breton."
+},
+{
+"br": "Kinniget eo ar produiñ kleweled e brezhoneg d’ar c’houlz-se ivez.",
+"refs": [
+"La production audiovisuelle en langue bretonne est présentée à la même occasion."
+],
+"hyp": "L'offre est faite de produire des contenus audiovisuels en breton à ce moment-là aussi."
+},
+{
+"br": "Sinet e oa bet ur c’hendivizad palioù ha danvezioù etre ar Stad, France 3 ha Strollegezh Korsika evit krouiñ ar chadenn e miz Ebrel 2006.",
+"refs": [
+"L’État, France 3 et la Collectivité de Corse ont signé une convention d’objectifs et de moyens pour la création de la chaîne en avril 2006."
+],
+"hyp": "Un dictionnaire donne le sens de certains mots, sous la forme : mot = lemme : sens possibles. Choisis le sens qui convient à la phrase."
+},
+{
+"br": "Met nevez eo ar c’hinnig-se.",
+"refs": [
+"Mais cette offre est récente."
+],
+"hyp": "Mais c'est une nouvelle proposition."
+},
+{
+"br": "an diskoulmoù hag an diaesterioù evit diorren ar c’hinnig",
+"refs": [
+"obstacles and solutions to the development of the offer",
+"les blocages et les solutions au développement de l'offre"
+],
+"hyp": "Les solutions et les difficultés pour développer l'offre."
+},
+{
+"br": "Ur raktres bras e oa, pa oa anv da gaout un talbenn daou-ugent metr hed.",
+"refs": [
+"C'était un projet ambitieux puisqu’il prévoyait une longueur de façade de quarante mètres."
+],
+"hyp": "Un projet grand est son, quand il a le nom d'avoir une façade de quarante mètres de longueur."
+},
+{
+"br": "Koll a reas an abatioù eus o galloud neuze.",
+"refs": [
+"Les abbayes perdirent alors de leur pouvoir."
+],
+"hyp": "La perte est à l'abbaye de leur pouvoir alors."
+},
+{
+"br": "kresk kêr",
+"refs": [
+"le développement urbain"
+],
+"hyp": "La croissance de la ville."
+},
+{
+"br": "Gant ar porzh o kreskiñ e teuas greantioù d’en em staliañ eno.",
+"refs": [
+"Le développement du port incita les industries à s’y implanter."
+],
+"hyp": "Avec le port, ils augmentent, et les usines sont venues s'installer là-bas."
+},
+{
+"br": "Kinnig a raio kelc’hioù keltiek gwellañ Breizh o frogramm 2002.",
+"refs": [
+"Les meilleurs cercles de Bretagne présenteront leur programme 2002."
+],
+"hyp": "La proposition de présentation des cercles celtiques les meilleurs de Bretagne par leur programme 2002."
+},
+{
+"br": "Warno e veze lakaet anv ar gwaz pe hini ar wreg.",
+"refs": [
+"Elles portaient le nom du mari ou de l’épouse."
+],
+"hyp": "Sur son nom, il est écrit le nom de l'homme ou celui de la femme."
+},
+{
+"br": "Un torkad bokedoù mar plij.",
+"refs": [
+"Un bouquet s'il vous plaît."
+],
+"hyp": "Un groupe de fleurs qui plaît si."
+},
+{
+"br": "Get an TTB emañ Gwened àr-hed teir euriad d'ar muiañ a Bariz, gant meur a dren bemdez.",
+"refs": [
+"En TGV, Vannes est à tout au plus à trois heures de Paris, avec de nombreuses liaisons par jour."
+],
+"hyp": "Pas le TGV est à Gwen à trois heures du matin à Paris, avec beaucoup de trains tous les jours."
+},
+{
+"br": "Kresk an niver ar skolidi, en holl, zo 660 skoliad e-keñver an distro-skol kent.",
+"refs": [
+"La croissance des effectifs en nombre absolu est de 660 élèves par rapport à la rentrée dernière."
+],
+"hyp": "La croissance du nombre des élèves, dans tous les cas, est de 660 élèves par comparaison à la rentrée scolaire précédente."
+},
+{
+"br": "DASTUMADOÙ HA TUD",
+"refs": [
+"DES COLLECTIONS ET DES HOMMES"
+],
+"hyp": "Les collections des gens."
+},
+{
+"br": "àr tachenn ar sevenadur",
+"refs": [
+"dans le domaine culturel"
+],
+"hyp": "Sur le terrain de la culture."
+},
+{
+"br": "ur gevredigezh rannvroel e servij obererien sevenadurel ar c'humunioù war ar maez pe ar c'hêrioù krenn",
+"refs": [
+"une association régionale au service des acteurs culturels des communes en zones rurales et des villes moyennes"
+],
+"hyp": "Un service culturel régional pour les travailleurs des communes en campagne ou en ville moyenne."
+},
+{
+"br": "Abaoe 2001 e vez kinniget arvestoù digor d'an holl gant an ti-kêr.",
+"refs": [
+"Depuis 2001, la municipalité propose au public des spectacles ouverts à tous."
+],
+"hyp": "Depuis 2001, il y a des scènes ouvertes pour tous avec la mairie."
+},
+{
+"br": "standoù ar c'hevredigezhioù",
+"refs": [
+"association stands",
+"les stands des associations"
+],
+"hyp": "Les stands des associations."
+},
+{
+"br": "Ofis ar Brezhoneg eo aozadur dave ar strollegezhioù lec'hel àr tachenn ar politikerezh yezh.",
+"refs": [
+"L'Office de la Langue Bretonne est l'organisme de référence pour les collectivités locales en matière de politique linguistique."
+],
+"hyp": "L'Office de la langue bretonne est une organisation de référence pour les collectivités locales sur le terrain de la politique linguistique."
+},
+{
+"br": "krouiñ ur roll niverennet diouzh an arventennoù dre ziouer red",
+"refs": [
+"créer une liste numérotée selon les paramètres par défaut habituels"
+],
+"hyp": "Créer une liste des numéros manquants par rapport aux objectifs."
+},
+{
+"br": "keñveriañ an teul-mañ gant ar stumm enrollet da ziwezhañ war ar servijer",
+"refs": [
+"comparer ce document avec la dernière version enregistrée sur le serveur"
+],
+"hyp": "Comparer le document-ci avec la forme enregistrée à la dernière sur le service."
+},
+{
+"br": "eilañ war-du",
+"refs": [
+"copier vers"
+],
+"hyp": "Accomplir quelque chose dans une direction."
+},
+{
+"br": "Klaskit gwelet hag-eñ eo reizh hoc'h anv implijer hag ho ker-tremen.",
+"refs": [
+"Vérifiez que votre nom d'utilisateur et votre mot de passe sont corrects."
+],
+"hyp": "Est-ce que vous cherchez à voir si c'est juste votre nom d'employeur et votre adresse ?"
+},
+{
+"br": "Ne c'haller ouzhpennañ implijer ebet d'ar roll.",
+"refs": [
+"Impossible d'ajouter un ou plusieurs utilisateurs à la liste."
+],
+"hyp": "Il n'est pas possible d'ajouter l'utilisateur à la liste."
+},
+{
+"br": "eilañ perzhioù an teuliad",
+"refs": [
+"copier les propriétés du dossier"
+],
+"hyp": "Copier les qualités du dossier."
+},
+{
+"br": "Ne c'haller ket lenn ur perzh skrivañ hepken.",
+"refs": [
+"Impossible de lire une propriété d'écriture unique."
+],
+"hyp": "Il n'est possible de lire qu'une qualité d'écriture."
+},
+{
+"br": "Unan eus ho kontoù pe meur a gont a gas ar c'hemennadoù nevez d'ar restr roadennoù-mañ.",
+"refs": [
+"Un ou plusieurs de vos comptes envoient les nouveaux messages dans ce fichier de données."
+],
+"hyp": "Un seul de vos comptes ou un grand nombre de comptes envoient les instructions nouvelles à ce fichier de données-ci."
+},
+{
+"br": "Evel-se e tiwaller na vefe paouezet ho roll gant embanner un deiziadur Kenrouedad.",
+"refs": [
+"Ceci permet d'éviter la suspension éventuelle de votre liste par l'éditeur d'une éphéméride Internet."
+],
+"hyp": "Comme ça, je suis dans la liste ni cesser votre rôle avec l'éditeur un calendrier Internet."
+},
+{
+"br": "kevreañ ouzh ur servijer LDAP evit klask ha gwiriañ ar chomlec'hioù postel ha titouroù all",
+"refs": [
+"se connecter à un serveur LDAP pour rechercher et vérifier les adresses de messagerie et autres informations"
+],
+"hyp": "Se connecter à un autre service LDAP pour rechercher et vérifier les adresses courriel et les informations supplémentaires."
+},
+{
+"br": "Gant ar servijer-mañ e vez goulennet diganin kevreañ.",
+"refs": [
+"Ce serveur exige que je me connecte."
+],
+"hyp": "Nous sommes demandés à nous connecter par le service-ci."
+},
+{
+"br": "Kefluniet brav eo ho kont postel evit implijout.",
+"refs": [
+"Votre compte de messagerie est correctement configuré pour l'utilisation."
+],
+"hyp": "Configurer votre compte courriel pour employer."
+},
+{
+"br": "An titouroù a eskemmit gant al lec'hienn-mañ ne c'hallont ket bezañ lennet pe cheñchet gant implijerien all.",
+"refs": [
+"Les informations que vous échangez avec ce site ne peuvent pas être consultées ou modifiées par d'autres utilisateurs."
+],
+"hyp": "Les informations ne peuvent pas être lues ou modifiées par d'autres employeurs."
+},
+{
+"br": "Skriverezit anv ar voest posteloù en deus kefluniet ho merour evidoc'h.",
+"refs": [
+"Tapez le nom de la boîte aux lettres que l'administrateur a configurée pour vous."
+],
+"hyp": "Vous écrivez le nom du gestionnaire de votre courriel après l'avoir configuré."
+},
+{
+"br": "Peurliesañ e klot anv ar voest posteloù gant hoc'h anv implijer.",
+"refs": [
+"La plupart du temps, le nom de votre boite mail et votre nom d'utilisateur concordent."
+],
+"hyp": "Généralement, le nom du courriel est avec le nom de l'utilisateur."
+},
+{
+"br": "Pouezit war F1 evit kaout skoazell war ar voest kendiviz.",
+"refs": [
+"Appuyez sur F1 pour obtenir de l'aide sur la boîte de dialogue."
+],
+"hyp": "Elle est sur la Formule 1 pour avoir une aide sur le grand débat."
+},
+{
+"br": "eilañ ar grafik",
+"refs": [
+"copier le graphique"
+],
+"hyp": "Copier le graphique."
+},
+{
+"br": "Un destenn erlec'hiañ a vez implijet ivez evit an dud nammet.",
+"refs": [
+"On utilise aussi un texte de remplacement pour les personnes handicapées."
+],
+"hyp": "Un texte de remplacement est utilisé aussi pour les gens handicapés."
+},
+{
+"br": "N'eo ket implijet ar perzh-mañ gant ahel an talvoudoù.",
+"refs": [
+"Cette propriété n'est pas utilisée par les axes de valeurs."
+],
+"hyp": "Ce n'est pas la qualité-ci qui est utilisée avec l'axe des valeurs."
+},
+{
+"br": "N'eo ket implijet ar perzh-mañ gant ahel ar rummadoù.",
+"refs": [
+"Cette propriété n'est pas utilisée par les axes de catégories."
+],
+"hyp": "Ce dictionnaire n'est pas utilisé avec cette qualité-ci parmi les catégories."
+},
+{
+"br": "takad testenn",
+"refs": [
+"zone de texte"
+],
+"hyp": "Zone de texte."
+},
+{
+"br": "kemmañ ar bannoù hag an arventennoù",
+"refs": [
+"modifier les colonnes et les paramètres"
+],
+"hyp": "Changer les montants et les prévisions."
+},
+{
+"br": "5",
+"refs": [
+"5"
+],
+"hyp": "Cinq"
+},
+{
+"br": "Klikit war Echuiñ evit krouiñ danevell an daolenn kroaziet dinamek.",
+"refs": [
+"Cliquez sur Terminer pour créer le rapport de tableau croisé dynamique."
+],
+"hyp": "Clic sur la fin pour créer une narration du paysage croisé dynamiquement."
+},
+{
+"br": "mirout ar c'hemmoù enrollet dija",
+"refs": [
+"conserver les modifications déjà enregistrées"
+],
+"hyp": "Conserver le changement enregistré déjà."
+},
+{
+"br": "Ha c'hoant hoc'h eus da gefluniañ ur gont postel ?",
+"refs": [
+"Voulez-vous configurer un compte de messagerie ?"
+],
+"hyp": "Avez-vous envie d'avoir un ton à configurer un courriel ?"
+},
+{
+"br": "Peurliesañ ho po c'hoant da virout ar reolennoù war ar servijer.",
+"refs": [
+"Vous voudrez la plupart du temps garder les règles sur le serveur."
+],
+"hyp": "Généralement, il est envie de conserver les règles sur le service."
+},
+{
+"br": "Ha c'hoant hoc'h eus da verañ ho rolloù kaserien berzet bremañ ?",
+"refs": [
+"Voulez-vous maintenant gérer vos listes des expéditeurs indésirables ?"
+],
+"hyp": "Avez-vous envie de gérer la liste des expéditeurs interdits actuellement ?"
+},
+{
+"br": "Merañ ar rolloù...",
+"refs": [
+"Gérer les listes..."
+],
+"hyp": "Gérer la liste..."
+},
+{
+"br": "Logo / Galloud",
+"refs": [
+"Logo / Pouvoir"
+],
+"hyp": "Logo de la puissance."
+},
+{
+"br": "E-kreiz ar reuz e voe kreñvaet o galloud gant an Duged ha krouet un danvez Stad vodern.",
+"refs": [
+"Au milieu de ces difficultés, le nouveau pouvoir ducal se renforça et façonna un embryon d’État moderne."
+],
+"hyp": "Au milieu du ravage, il a été renforcé par leur pouvoir avec le duc et créé un état moderne."
+},
+{
+"br": "Kevredigezh Breizh dindan ar Renad Kozh",
+"refs": [
+"La société bretonne sous l'Ancien Régime"
+],
+"hyp": "L'association de la Bretagne sous l'ancien régime."
+},
+{
+"br": "Ur vro zo pinvidik a wazed hag a vaouezed.",
+"refs": [
+"Un pays est riche d'hommes et de femmes."
+],
+"hyp": "Un pays est riche à l'homme et à la femme."
+},
+{
+"br": "Brasaet e voe ar c'hastell hag adsavet e voe moger-dro kêr a-raok he astenn.",
+"refs": [
+"Le château fut agrandi et l'enceinte urbaine fut reconstruite et étendue."
+],
+"hyp": "Le château a grandi et la muraille de la ville a connu une renaissance avant son extension."
+},
+{
+"br": "Evit adkregiñ ganti, pouezit adarre war an douchenn PAUSE-se.",
+"refs": [
+"Pour la reprendre, appuyez à nouveau sur cette touche PAUSE."
+],
+"hyp": "Pour éviter de recommencer avec Bouaye, de nouveau sur le dictionnaire, ça."
+},
+{
+"br": "Gouestlet eo ar werenn-mañ d'ar binvioù merdeiñ.",
+"refs": [
+"Cette vitrine est consacrée aux instruments de navigation."
+],
+"hyp": "Le verre-ci est consacré aux bateaux de navigation."
+},
+{
+"br": "Gouestlet eo an eil gwerenn e-kreiz da ensavadurioù ar c'henwerzh ha d' ar c'huzul-kêr.",
+"refs": [
+"La deuxième vitrine au centre est consacrée aux institutions du négoce et à la municipalité."
+],
+"hyp": "On s'engage à la deuxième place au milieu du commerce et du conseil municipal."
+},
+{
+"br": "Dindan un nebeud bloavezhioù eo deuet Sant-Nazer da vezañ porzh bras an aber ha keveziñ a ra ouzh Naoned.",
+"refs": [
+"En quelques années, Saint-Nazaire est devenu le grand port de l'estuaire et il concurrence Nantes."
+],
+"hyp": "Il y a quelques années, Saint-Nazaire est devenu un grand port de l'embouchure et il rivalise avec Nantes."
+},
+{
+"br": "D'ar greanterezhioù nevez eo gouestlet ar peurrest eus ar sal.",
+"refs": [
+"Le reste de la salle est consacré aux nouvelles industries."
+],
+"hyp": "L'industrie nouvelle est consacrée au reste de la salle."
+},
+{
+"br": "Evit pennadurezhioù Frañs libr eo ret adsevel ar porzh a-raok pep tra.",
+"refs": [
+"Pour les autorités de la France libre, la priorité est la reconstruction du port."
+],
+"hyp": "Il est nécessaire pour l'autorité de la France de relever la porte avant chaque chose."
+},
+{
+"br": "An douvezioù, ar porzh hag an hent-ged a c'haller gweladenniñ digoust.",
+"refs": [
+"Les douves, la cour et le chemin de ronde sont en accès libre."
+],
+"hyp": "Les douves, le port et le chemin de ronde peuvent être visités gratuitement."
+},
+{
+"br": "niv. d'ober war an douchennaoueg",
+"refs": [
+"n° à composer sur votre clavier"
+],
+"hyp": "Le numéro de l'action sur le dictionnaire."
+},
+{
+"br": "2602 Porzh Naoned e 1914",
+"refs": [
+"2602 Le port de Nantes en 1914"
+],
+"hyp": "Le port de Nantes en 1914."
+},
+{
+"br": "2803 Amprest evit adsevel porzh Naoned",
+"refs": [
+"2803 Emprunt pour la reconstruction du port"
+],
+"hyp": "2803 emprunts pour relever le port de Nantes."
+},
+{
+"br": "Gwezharall e talveze ar Blavezh da harzoù naturel er c'hornôg d'ar gêr.",
+"refs": [
+"Le Blavet à l'ouest de la ville servait jadis de frontière naturelle."
+],
+"hyp": "Les arbres poussent naturellement le long de la frontière du Blavet à l'ouest de la ville."
+},
+{
+"br": "gounidegezh an annezidi, live an tailhoù, kresk ar boblañs ha kresk niver an implijoù",
+"refs": [
+"le revenu des habitants, le niveau des impôts, l'augmentation de population et l'augmentation du nombre d'emplois"
+],
+"hyp": "L'agriculture des habitants, la couleur des façons, la croissance de la population et l'augmentation du nombre d'emplois."
+},
+{
+"br": "Galvet e vo ar poloù kevezusted, an embregerezhioù, ar poellgorioù rannvro, ar c'hreizennoù skiantel, an ensavadurioù enklask hag an obererien sevenadurel dave, da ziskouez o skiant-prenet war an tachennoù-se.",
+"refs": [
+"Il sera fait appel à l'expérience empirique des pôles de compétitivité, des entreprises, des comités régionaux, des centres scientifiques, des instituts de recherche et des acteurs culturels faisant référence dans ces domaines."
+],
+"hyp": "Les pôles de compétitivité, les entreprises, les conseils régionaux, les centres scientifiques, les institutions d'enquête et les professionnels culturels se réfèrent à leur expérience sur ces domaines."
+},
+{
+"br": "Peseurt palioù zo d'ar Gevrat-se ?",
+"refs": [
+"Quels sont les objectifs de ce Contrat ?"
+],
+"hyp": "Quel est l'objectif de la Gevrat ?"
+},
+{
+"br": "37 gwazour o doa embannet o youl da luskañ an argerzh-se war o zachenn barregezh ha bremañ e kemeront perzh da gas ar c'houlzad war-raok ;",
+"refs": [
+"37 agents se sont déclarés volontaires pour animer cette démarche dans leur champ de compétences et participent aujourd'hui à la progression de l'opération ;"
+],
+"hyp": "37 agents ont décidé d'animer ce processus sur leur terrain de compétence et maintenant ils prendront en charge la relance."
+},
+{
+"br": "- termeniñ kevelerien a c'hallfe bezañ war dachenn al labour-douar padus",
+"refs": [
+"- identifier des partenaires potentiels en matière d'agriculture durable"
+],
+"hyp": "Les partenaires pourraient être sur le terrain de l'agriculture durable."
+},
+{
+"br": "War dachenn ar sevenadur e vo broudet an div Rannvro da zizoleiñ holl dachennoù krouidigezh sevenadurel an eil hag eben.",
+"refs": [
+"Dans le domaine culturel, les deux Régions seront incitées à découvrir l'une de l'autre tous les domaines de la création culturelle."
+],
+"hyp": "Sur le terrain de la culture, il y a incitation pour les deux Régions à découvrir tous les lieux de création culturelle, l'un et l'autre."
+},
+{
+"br": "Laouen on get an emdroadur-se.",
+"refs": [
+"Je me réjouis de cette évolution."
+],
+"hyp": "Je suis pas d'accord avec l'évolution ça."
+},
+{
+"br": "Ha c’hoant hoc'h eus da virout kambreier ?",
+"refs": [
+"Désirez-vous réserver des chambres ?"
+],
+"hyp": "Ah, j'ai envie d'avoir un ton à conserver pour me faire peur ?"
+},
+{
+"br": "Ha c’hoant hoc’h eus da virout predoù ?",
+"refs": [
+"Désirez-vous réserver des repas ?"
+],
+"hyp": "Ah, j'ai envie d'avoir un ton à conserver pour les prédictions."
+},
+{
+"br": "2002 Lidañ a reer digoradur ar framm touristel degemer « Douar an Holen »",
+"refs": [
+"2002 Inauguration de la structure touristique d’accueil « Terre de Sel »"
+],
+"hyp": "En 2002, on a célébré l'ouverture du cadre touristique d'accueil « Terre du Sel »."
+},
+{
+"br": "KINNIG DEOC'H DISKOULMOÙ PERSONELAET",
+"refs": [
+"VOUS OFFRIR DES SOLUTIONS PERSONNALISEES"
+],
+"hyp": "Proposition de solution personnelle."
+},
+{
+"br": "keodedourien, strollegezhioù, obererien armerzhel...",
+"refs": [
+"citoyens, collectivités, acteurs économiques…"
+],
+"hyp": "Citoyens, collectivités, travailleurs économiques..."
+},
+{
+"br": "Skoazellet e vez mont en-dro ar gevredigezh gant ar Rannvro hag emañ goprad ar gevredigezh gant un implij kevredigezhel a laz rannvroel.",
+"refs": [
+"La Région apporte à l'association un soutien au fonctionnement et le salarié de l'association est sur un emploi associatif d'intérêt régional."
+],
+"hyp": "L'aide est donnée à la région avec le Laz régional et l'employé de la région est avec un emploi sociétal à la équipe."
+},
+{
+"br": "Kinnig ar gêr pe ar vro",
+"refs": [
+"Présenter la ville ou le pays"
+],
+"hyp": "Proposition de la ville ou de la patrie."
+},
+{
+"br": "Saverion bennañ àr o zachenn",
+"refs": [
+"Des constructeurs leaders dans leur domaine"
+],
+"hyp": "Saverion fait face à leur champ."
+},
+{
+"br": "Ur gorread leur a 350 m² a vo da bep hini hag hañval e vo o framm.",
+"refs": [
+"De structures similaires, ils disposeront chacun d'une surface au sol de 350 m²."
+],
+"hyp": "Un plancher leur a 350 m² à chaque celui et semblable à son cadre."
+},
+{
+"br": "Laouen eo kêr Wened o kinnig deoc'h he lec'hienn Internet nevez.",
+"refs": [
+"La ville de Vannes est heureuse de vous présenter son nouveau site Internet."
+],
+"hyp": "Laouen est content d'être à la ville de Gwen, oh, leur, lui présente son site Internet nouveau."
+},
+{
+"br": "Kinnig a ra al lec'hienn deoc'h un dorikell c'halloudel evit ho tifraeoù melestradurel.",
+"refs": [
+"Le site vous propose un guichet virtuel d'accès aux démarches administratives."
+],
+"hyp": "L'administration vous propose un guichet virtuel pour vos formalités administratives."
+},
+{
+"br": "Kargoù ar maer",
+"refs": [
+"Les fonctions du maire"
+],
+"hyp": "Les lettres du maire."
+},
+{
+"br": "Ul lec'h evit kinnigoù hag eskemmoù eo ivez.",
+"refs": [
+"Elles sont également un lieu de propositions et d'échanges."
+],
+"hyp": "Un endroit pour des propositions et des échanges est aussi cela."
+},
+{
+"br": "Aezamant 28° eo gwrezverk dour ar poull sport.",
+"refs": [
+"Confort La température de l'eau du bassin sportif est de 28°."
+],
+"hyp": "Le confort est de 28 degrés, il fait chaud dans l'eau de la piscine de sport."
+},
+{
+"br": "Ag ar mammennoù d'ar c'hogoù",
+"refs": [
+"De la source au robinet"
+],
+"hyp": "À la source des vagues."
+},
+{
+"br": "Graet e vezont àr standilhonoù dastumet àr-eeun diouzh ar c'hogoù.",
+"refs": [
+"Ils sont réalisés sur des échantillons prélevés directement au robinet."
+],
+"hyp": "On fait sonner les cloches ensemble sur les églises."
+},
+{
+"br": "■ 60 tonennad produioù da naetaat marc'hadoù hag abadennoù.",
+"refs": [
+"■ 60 tonnes de produits de nettoyage des marchés et manifestations."
+],
+"hyp": "60 tonnes de produits à nettoyer pour les marchés et les émissions."
+},
+{
+"br": "Labourioù diouzh ar c'houlz (karter ar porzh) ha dreistordinal a vez graet alies.",
+"refs": [
+"Des opérations saisonnières (secteur du port) et exceptionnelles sont organisées fréquemment."
+],
+"hyp": "Les travaux de la cour (du quartier du port) et exceptionnels sont faits souvent."
+},
+{
+"br": "Ho kont",
+"refs": [
+"Votre compte"
+],
+"hyp": "Votre compte."
+},
+{
+"br": "Deiziataer ar c'hevredigezhioù",
+"refs": [
+"Agenda des associations"
+],
+"hyp": "L'agenda des associations."
+},
+{
+"br": "Klask un abadenn",
+"refs": [
+"Rechercher une manifestation"
+],
+"hyp": "Rechercher un spectacle."
+},
+{
+"br": "- ar retredidi hag an dud oadet",
+"refs": [
+"- les retraités et personnes âgées"
+],
+"hyp": "Les anciens et les gens âgés."
+},
+{
+"br": "Monet d'ar poull",
+"refs": [
+"Accès au bassin"
+],
+"hyp": "Monnaie de la mare."
+},
+{
+"br": "E 1952 e oa daet da vout ezel ag ar Gevredigezh Liesdiskiblezh.",
+"refs": [
+"En 1952, il devint membre de la Société Polymathique."
+],
+"hyp": "En 1952, il était devenu membre de la Ligue des Droits de l'Homme."
+},
+{
+"br": "« Ar c'horn azasaet ouzh an dud e kadorioù-ruilh zo aveet gant skrammoù difer evit titouriñ ar veajourien ha dudiañ anezho.",
+"refs": [
+"« L'espace adapté pour les personnes en fauteuil roulant est équipé spécifiquement d'écrans d'information voyageurs et loisirs."
+],
+"hyp": "Les écrans adaptés contre les gens dans les salles d'attente sont affublés de différents écrans pour renseigner les voyageurs et les divertir."
+},
+{
+"br": "Reiñ a reont un neuz c'hwekoc'h d'an tren ha gallout a reer krouiñ kinkladurioù gouloù ganto. »",
+"refs": [
+"Elles permettent de donner un aspect plus chaleureux au train et de créer des décors lumineux »"
+],
+"hyp": "Ils peuvent créer des ornement lumineux pour le train."
+},
+{
+"br": "pedadenn evit daou zen",
+"refs": [
+"invitation pour deux personnes"
+],
+"hyp": "L'invitation pour deux personnes."
+},
+{
+"br": "Dibabet he deus Breizh ivez degas skoazell d'an deskadurezh uhel evit diorren ur c'hinnig stummañ kempouezet e-barzh ar vro.",
+"refs": [
+"La Bretagne a également choisi d'apporter son soutien à l'enseignement supérieur afin de développer une offre de formation équilibrée sur le territoire."
+],
+"hyp": "Il a choisi d'avoir la Bretagne aussi pour apporter une aide à l'enseignement haut pour développer une proposition de formation équilibrée à l'intérieur du pays."
+},
+{
+"br": "prezidant Kuzul-rannvro Breizh (PS)",
+"refs": [
+"président du Conseil régional de Bretagne (PS)"
+],
+"hyp": "Le président du Conseil régional de Bretagne (PS)"
+},
+{
+"br": "Un taol-chañs eo ar c'hresk poblañs-se.",
+"refs": [
+"Cette progression démographique est une chance."
+],
+"hyp": "C'est une chance unique que l'augmentation de la population-ci."
+},
+{
+"br": "a brient ar c'hinnigoù",
+"refs": [
+"prépare les propositions"
+],
+"hyp": "Je propose la traduction suivante :"
+},
+{
+"br": "Muioc'h-mui a dud a zebr boued bio.",
+"refs": [
+"De plus en plus de personnes consomment bio."
+],
+"hyp": "De plus en plus de personnes mangent de la nourriture bio."
+},
+{
+"br": "Sin vat eo.",
+"refs": [
+"C'est bon signe."
+],
+"hyp": "C'est très bien."
+},
+{
+"br": "Gant ur c'hresk a 35% eus ar veajourien dindan pemp bloaz, emañ Breizh e penn rannvroioù Frañs evit an TER.",
+"refs": [
+"Avec une croissance de fréquentation du TER de 35% en cinq ans, la Bretagne se classe en tête des régions de France."
+],
+"hyp": "Avec une augmentation de 35% des voyageurs de moins de cinq ans, la Bretagne est à la tête des régions de France pour le TER."
+},
+{
+"br": "En holl lec'hioù e c'hall mont an dud nammet.",
+"refs": [
+"L’ensemble des espaces est accessible aux personnes à mobilité réduite"
+],
+"hyp": "Tout lieu son dans lequel peuvent aller les gens handicapés."
+},
+{
+"br": "Evit tizhout ar pal-se e tleer suraat hag aesaat labour ar wazourien.",
+"refs": [
+"Pour atteindre cet objectif, il est nécessaire d'améliorer le niveau de sécurité et de confort au travail des agents."
+],
+"hyp": "Pour atteindre son objectif, il faut sécuriser et faciliter le travail des agents."
+},
+{
+"br": "An holl frammoù a sav kartennoù hetoù ha da gentañ holl evit lidañ ar bloavezh nevez.",
+"refs": [
+"Tous les organismes impriment des cartes de vœux et particulièrement pour souhaiter la bonne année."
+],
+"hyp": "Tous les cadres sont montés en cartes d'antan et pour la première fois tous pour célébrer l'année nouvelle."
+},
+{
+"br": "staliañ ar brezhoneg e diabarzh mont en-dro ho framm",
+"refs": [
+"installer la langue bretonne au cœur du fonctionnement de votre organisme"
+],
+"hyp": "Installer le breton à l'intérieur de votre cadre."
+},
+{
+"br": "Ofis ar Brezhoneg a sav kontoù e zisoc'hoù eus ar 1añ a viz Genver d'ar 31añ a viz Kerzu.",
+"refs": [
+"L'Office de la Langue Bretonne établit ses comptes de résultats du 1er janvier au 31 décembre."
+],
+"hyp": "L'office du breton donne le résultat de la montée de comptes du 1er janvier au 31 décembre."
+},
+{
+"br": "War-dro 5.000 den o doa lestret e bigi ar gompagnunezh-vor Penn-ar-Bed evit mont da Eusa, Sun ha Molenez e-kerzh an dibenn-sizhun Pask tremen.",
+"refs": [
+"Le dernier week-end de Pâques a vu près de 5.000 personnes embarquer avec la Compagnie maritime Penn ar Bed pour les îles d'Ouessant, Sein et Molène."
+],
+"hyp": "Environ 5 000 personnes ont pris le vaisseau de la compagnie de la mer du Finistère pour aller à Ouessant, au suc et à l'Île-Molène pendant le week-end de Pâques passé."
+},
+{
+"br": "A-benn tizhout e balioù en doa disklêriet an emstriver sokialour e oa « a-du » evit krouiñ ministrerezh ar Mor.",
+"refs": [
+"Pour atteindre ces objectifs, le candidat socialiste s'est déclaré \"favorable\" à la création d'un ministère de la Mer."
+],
+"hyp": "Pour atteindre son but, il a déclaré que le candidat socialiste était \"d'accord\" pour créer le ministère de la Mer."
+},
+{
+"br": "« Ma'z on dilennet da brezidant ar Republik e vo degemeret mat ar c'hinnig-se ganin », en doa lavaret dirak 1.000 den bodet d'abardaez e Palez ar C'hendalc'hioù an Oriant.",
+"refs": [
+"\"Si je suis élu président de la République, j'accueillerai positivement une telle proposition\", a-t-il déclaré devant 1.000 personnes réunies en début de soirée au palais des Congrès de Lorient."
+],
+"hyp": "Lorsque j'ai été élue présidente de la République, j'ai été accueillie très bien avec cette proposition-ci que je fais, a-t-elle dit devant 1.000 personnes réunies le soir au Palais des Congrès de l'Orient."
+},
+{
+"br": "Ma'z ouzhpenner ar familh hag ar vignoned, pedet ur wezh an amzer, e tizher e-tro 3 milion den.",
+"refs": [
+"Si l'on ajoute les invités occasionnels, famille et amis, ce total atteint dans les trois millions de personnes."
+],
+"hyp": "Ma famille et mes amis, dans le monde, il y a environ 3 millions de personnes."
+},
+{
+"br": "Dedennet eo gant an deskadurezh ha kemer a ra perzh e kevredigezhioù a bep seurt a stourm evit stummañ ar re yaouank.",
+"refs": [
+"Il est intéressé par le monde de l'éducation et il est impliqué dans différentes associations qui militent pour la formation des jeunes."
+],
+"hyp": "Les jeunes sont attirés par l'enseignement et prennent part à diverses associations pour former les jeunes."
+},
+{
+"br": "Kement abadenn sevenadurel a denn da zanvez Breizh a vez brudet gant pedadennoù divyezhek.",
+"refs": [
+"Les manifestations culturelles font l’objet de communication bilingue systématique quand ils concernent des thèmes bretons."
+],
+"hyp": "Chaque émission culturelle à tendu à la matière de Bretagne est réputée avec des publics bilingues."
+},
+{
+"br": "Al linenn reter-kornôg a zarempredo an takadoù annez, implij hag obererezh pennañ.",
+"refs": [
+"La ligne est-ouest desservira les principaux secteurs d’habitation, d’emploi et d’activité."
+],
+"hyp": "La ligne est-ouest mène à la zone de logement, d'emploi et d'activité principale."
+},
+{
+"br": "Un aod traezh munut !",
+"refs": [
+"Une plage de sable fin !"
+],
+"hyp": "Une côte sablonneuse fine !"
+},
+{
+"br": "P'edon war bont an Naoned, an deiz all o kanañ...",
+"refs": [
+"Quand je chantais l'autre jour sur le pont de Nantes..."
+],
+"hyp": "Je suis sur le pont de Nantes, le jour d'après, ils chantent..."
+},
+{
+"br": "Me 'welas ur verjelenn war ar pont o ouelañ.",
+"refs": [
+"Je vis une bergère qui pleurait sur le pont."
+],
+"hyp": "Je vois un joli pont sur le pont le plus long."
+},
+{
+"br": "Petra 'peus 'ta plac'h yaouank?",
+"refs": [
+"Qu'as-tu donc jeune fille ?"
+],
+"hyp": "Qu'est-ce que tu as, la petite fille ?"
+},
+{
+"br": "Petra 'ra dit gouelañ ?",
+"refs": [
+"Qu'est-ce qui te fait pleurer ?"
+],
+"hyp": "Qu'est-ce qu'il fait pour pleurer ?"
+},
+{
+"br": "Va gwalenn aour, emezi, zo kouezhet er mor amañ.",
+"refs": [
+"Mon anneau d'or, dit-elle, est tombé là dans la mer."
+],
+"hyp": "Mon anneau d'or, si je dis, est tombé dans la mer ici."
+},
+{
+"br": "Petra 'roi din, plac'h yaouank? Me 'yelo d'he zapañ.",
+"refs": [
+"Que me donneras-tu, jeune fille ? J'irai le chercher."
+],
+"hyp": "Qu'est-ce que tu fais là, petite fille ? Je vais chercher son sac."
+},
+{
+"br": "Hanter-kant skoed, emezi, em eus em yalc'h amañ.",
+"refs": [
+"Cinquante écus, dit-elle, que j'ai là dans ma bourse."
+],
+"hyp": "J'ai cinquante échecs, je dis que j'ai une bourse ici."
+},
+{
+"br": "'vit ar c'hentañ ploñjadenn, netra gwelet e oa.",
+"refs": [
+"Au premier plongeon, il ne vit rien."
+],
+"hyp": "Le premier jour, il n'y avait rien à voir en lui."
+},
+{
+"br": "'vit an eilvet ploñjadenn, 'r walenn touchet e oa.",
+"refs": [
+"Au deuxième plongeon, il a touché l'anneau."
+],
+"hyp": "Le deuxième jour, le serpent touchait son anneau."
+},
+{
+"br": "'vit an drede ploñjadenn, ar paotr beuzet e oa.",
+"refs": [
+"Au troisième plongeon, le garçon était noyé."
+],
+"hyp": "Le troisième jour, le garçon fort était là."
+},
+{
+"br": "studiañ an Istor",
+"refs": [
+"étudier l'Histoire"
+],
+"hyp": "Étudier l'histoire."
+},
+{
+"br": "dre al lec'hioù",
+"refs": [
+"par les lieux"
+],
+"hyp": "Par les lieux."
+},
+{
+"br": "dre ar sevenadurioù",
+"refs": [
+"par les cultures"
+],
+"hyp": "Par les cultures."
+},
+{
+"br": "dre an darvoudoù",
+"refs": [
+"par les événements"
+],
+"hyp": "Par les événements."
+},
+{
+"br": "ar brezelioù hag o heuliadoù",
+"refs": [
+"les guerres et leurs suites"
+],
+"hyp": "Les guerres et leurs suites."
+},
+{
+"br": "istor diavaez ar brezhoneg",
+"refs": [
+"l'histoire externe du breton"
+],
+"hyp": "L'histoire extérieure du breton."
+},
+{
+"br": "Er bloaz 1950 ne chome mui nemet 100 000 a dud na ouient nemet brezhoneg.",
+"refs": [
+"Il ne restait plus en 1950 que 100 000 brittophones monolingues."
+],
+"hyp": "En 1950, il n'y avait plus que 100 000 personnes qui ne savaient que le breton."
+},
+{
+"br": "Er bloaz 1977 eo bet krouet ar skolioù Diwan.",
+"refs": [
+"Les écoles Diwan ont été créés en 1977."
+],
+"hyp": "Dans l'année 1977, les écoles Diwan ont été créées."
+},
+{
+"br": "Er skolioù-se e vez desket dre ar brezhoneg (4 087 skoliad da vare an distro-skol e 2015).",
+"refs": [
+"Dans ces écoles l'enseignement est fait en breton (4 087 écoliers lors de la rentrée scolaire de 2015)."
+],
+"hyp": "Dans les écoles-ci, on apprend le breton. (4 087 élèves à la rentrée scolaire en 2015)."
+},
+{
+"br": "Miliadoù a dud yaouank (16 345 e 2015) a ya da skolioù seurt-se adal ar skol-vamm betek fin al lise.",
+"refs": [
+"Des milliers de jeunes (16 345 en 2015) sont scolarisés dans de telles écoles de la maternelle jusqu’à la fin du lycée."
+],
+"hyp": "Des milliers de jeunes (16 345 en 2015) vont à cette sorte d'école depuis l'école maternelle jusqu'à la fin du lycée."
+},
+{
+"br": "Dre an daolenn dindan e c'haller gwelet ar pezh zo heñvel etre brezhoneg (hini Gwened ha KLT) ha kerneveureg, gallaoueg ha galleg.",
+"refs": [
+"On peut voir dans le tableau ci-dessous les similarités entre le breton (Vannetais et KLT) et le cornique, le gallo et le français."
+],
+"hyp": "On peut trouver des similitudes entre le breton (celui de Gwen et KLT) et le cornique, le gallo et le français."
+},
+{
+"br": "A-benn talañ ouzh an diouer a gelennerien stummet war an deskadurezh vrezhoneg ez eus bet krouet yalc'hadoù gant ar rannvroioù hag ar c'huzul bro.",
+"refs": [
+"Les régions et les cantons ont créé des bourses pour parer au manque d'enseignants formés en enseignement brittophone."
+],
+"hyp": "Pour affronter le manque de professeurs formés à l'enseignement du breton, des bourses ont été créées avec les régions et le conseil du pays."
+},
+{
+"br": "Muioc'h-mui e adkaver ivez ar yezh vrezhon e-liamm gant ar bed ekonomikel.",
+"refs": [
+"La langue bretonne est aussi de plus en plus présente dans le monde économique."
+],
+"hyp": "La langue bretonne est de plus en plus découverte aussi par le monde économique."
+},
+{
+"br": "Er maez eus an Emsav e adkaver nebeut implij eus ar yezh vrezhon war an dachenn bolitikel.",
+"refs": [
+"Si ce n'est dans l'Emsav, la langue bretonne est peu employée dans le domaine politique."
+],
+"hyp": "Dans le paysage de l'Emsav, on trouve peu d'emploi de la langue bretonne sur le terrain politique."
+},
+{
+"br": "Ral eo da gavout ur c'hoant gwirion da souten ar yezh.",
+"refs": [
+"Il est rare de rencontrer une réelle envie de soutenir la langue."
+],
+"hyp": "Il est rare d'avoir l'envie réelle de soutenir la langue."
+},
+{
+"br": "Hervez un enklask kaset en-dro gant Fañch Broudig ha TMO, paeet gant Kuzul Rannvro Breizh, ne vije nemet 207 000 brezhoneger ken e 2007.",
+"refs": [
+"Selon une nouvelle enquête de Fañch Broudig et TMO, commanditée par le Conseil Régional de Bretagne, il n'y aurait plus en 2007 que 207 000 brittophones."
+],
+"hyp": "Selon une enquête envoyée de nouveau par Fañch Broudig et TMO, payée par le Conseil Régional de Bretagne, il n'y aurait que 207 000 locuteurs bretons si l'on en croit jusqu'en 2007."
+},
+{
+"br": "Hervez enklask an INSEE, kempoelloc'h hervez Hervé Abalain, graet e 1999, e vefe 295 000.",
+"refs": [
+"Selon l'enquête de l'INSEE de 1999, plus cohérente selon Hervé Abalain, ce serait 295 000."
+],
+"hyp": "Selon l'enquête de l'INSEE, ce qui est cohérent selon Hervé Abalain, il y a eu en 1999, il y a 295 000."
+},
+{
+"br": "Ur vro eo Breizh.",
+"refs": [
+"La Bretagne est un pays."
+],
+"hyp": "La Bretagne est un pays."
+},
+{
+"br": "Unan eus ar riezoù kentañ bet krouet en Europa eo ivez.",
+"refs": [
+"C'est aussi un des premiers états créés en Europe."
+],
+"hyp": "Un dictionnaire donne le sens de certains mots, sous la forme : mot = lemme : sens possibles. Choisis le sens qui convient à la phrase."
+},
+{
+"br": "Krouet e oa ar rannvro Breizh ez-ofisiel e 1943 gant gouarnamant Vichy, enni pevar departamant eus Breizh istorel hepken.",
+"refs": [
+"La région Bretagne a été créée officiellement en 1943 par le gouvernement de Vichy, à partir de seulement quatre départements de la Bretagne historique."
+],
+"hyp": "La région de Bretagne a été officiellement créée en 1943 par le gouvernement de Vichy, dans laquelle se trouvaient seulement quatre départements historiques de Bretagne."
+},
+{
+"br": "Chaseal a raent kirvi, yourc'hed ha lern.",
+"refs": [
+"Ils chassaient des cerfs, des chevreuils et renards."
+],
+"hyp": "Chasser à faire un chevreuil, chevreuil et lern."
+},
+{
+"br": "Pesketa ha kregina a raent ivez a-benn debriñ.",
+"refs": [
+"Ils pêchaient aussi poissons et coquillages pour se nourrir."
+],
+"hyp": "Pêche et fruits sont aussi pour manger."
+},
+{
+"br": "Stagañ a raent da c'hounit plant, ha da zoñvaat loened.",
+"refs": [
+"Ils commençaient à cultiver des plantes et à domestiquer des animaux."
+],
+"hyp": "Attacher à faire à la mémoire de la plante, et à soigner les animaux."
+},
+{
+"br": "Ar Gelted ne implijent ket ar skritur da gustum.",
+"refs": [
+"Les Celtes n'employaient qu'exceptionnellement l'écriture."
+],
+"hyp": "Les Celtes ne sont pas accoutumés à l'écriture tonique."
+},
+{
+"br": "Antreal a rae hor bro en istor.",
+"refs": [
+"Notre pays entrait dans l'histoire."
+],
+"hyp": "Nous allons entrer dans notre histoire."
+},
+{
+"br": "Lakaet e oa izili ar sened d'ar marv hag ar \"peurrest\" eus ar bobl a oa gwerzhet evel sklaved.",
+"refs": [
+"Les membres du sénat étaient mis à mort et le \"reste\" du peuple vendu en esclavage."
+],
+"hyp": "Les membres du Sénat de Bretagne étaient vendus comme esclaves, et le reste de la population était condamné à mort."
+},
+{
+"br": "Distrujet e oa kalz kêriadennoù.",
+"refs": [
+"Beaucoup des villages étaient détruits."
+],
+"hyp": "Il y avait beaucoup de villages détruits."
+},
+{
+"br": "Graet e oa kalz pezhioù moneiz.",
+"refs": [
+"Il était frappé beaucoup des pièces de monnaie."
+],
+"hyp": "Il y avait beaucoup d'argent."
+},
+{
+"br": "War ar memes tro eo aloubet reter an enezenn gant pobloù german, an Angled hag ar Saozon peurgetket, a argas ar Vrezhoned trema ar c'hornôg.",
+"refs": [
+"Au même moment l'est de l'île est envahi par des peuples germaniques, les Angles et les Saxons notamment, qui chassent les Brittons vers l'ouest."
+],
+"hyp": "Sur la même île, il y a envahi le peuple german, les Anglais et les Anglais notamment, à l'est, mais les Bretons sont vers l'ouest."
+},
+{
+"br": "Bodet e oa bet an teir rouantelezh dindan aotrouniezh roueed ha duged Breizh en IXvet kantved.",
+"refs": [
+"Les trois royaumes ont été regroupés sous l'autorité des rois et ducs de Bretagne au IXème siècle."
+],
+"hyp": "Les trois royaumes ont été regroupés sous l'autorité du roi et du duc de Bretagne au IXe siècle."
+},
+{
+"br": "rouantelezh Breizh",
+"refs": [
+"le royaume de Bretagne"
+],
+"hyp": "Royaume de Bretagne"
+},
+{
+"br": "D’ar mare-se e voe staget Bro-Naoned ha Bro-Roazhon ouzh rouantelezh Breizh.",
+"refs": [
+"C'est à ce moment-là que furent rattachés le Pays nantais et le Pays Rennais au royaume de Bretagne."
+],
+"hyp": "À ce moment-là, le Pays Nantais et le Pays Rennais furent attachés au royaume de Bretagne."
+},
+{
+"br": "Ar Vikinged, siwazh d’ar Vretoned, a aloubas Stad unanet kentañ Breizh e 913.",
+"refs": [
+"Malheureusement pour les Bretons, les Vikings envahirent le premier État unifié de Bretagne en 913."
+],
+"hyp": "Les Vikings, hélas des Bretons, envahirent l'état uni de la Bretagne en 913."
+},
+{
+"br": "Distrujet hag aloubet e voe war-lerc’h gant ar Vikinged e deroù an Xvet kantved.",
+"refs": [
+"Il fut ensuite détruit et envahi par les Vikings au début du Xème siècle."
+],
+"hyp": "Les Vikings détruisirent et envahirent ensuite avec les Vikings au début du Xe siècle."
+},
+{
+"br": "Melestradurezh c’hall ar Renadur kozh a anaveze Breizh da vroad.",
+"refs": [
+"L'administration française de l'ancien Régime reconnaissait la Bretagne comme nation."
+],
+"hyp": "L'administration peut le régime ancien considérer la Bretagne comme une nation."
+},
+{
+"br": "Da-heul e voe trec’h rouantelezh Bro-C’hall, ur rouantelezh c’halloudus anezhi, war an dugelezh da vare emgannoù 1488 ha 1491.",
+"refs": [
+"Ensuite le royaume de France, un royaume puissant, vainquit le duché lors des batailles de 1488 et 1491."
+],
+"hyp": "Après, elle fut victorieuse, le royaume de France, un royaume puissant, sur le duché à la suite des batailles de 1488 et 1491."
+},
+{
+"br": "Gant se e oa bet boulc’het an hent a gase d’an unaniezh.",
+"refs": [
+"Ainsi fut initié le processus qui menait à l'union."
+],
+"hyp": "Avec ça, il y a été entamé le chemin à travers l'union."
+},
+{
+"br": "Daou seurt unaniezh a voe.",
+"refs": [
+"Il y eût deux sortes d'unions."
+],
+"hyp": "Deux sortes d'union existent."
+},
+{
+"br": "Gant an arc’hant bras dastumet d’ar mare-se e voe diorroet-mat glad ar savouriezh er vro.",
+"refs": [
+"Le patrimoine architectural du pays s'est grandement épanoui des richesses alors amassées."
+],
+"hyp": "Avec l'argent très grand ensemble de ce moment, il a été bien développé le patrimoine de l'architecture dans le pays."
+},
+{
+"br": "Ostel an Arc’hant Roazhon a oa an hini kentañ eus Frañs.",
+"refs": [
+"The Hôtel des Monnaies in Rennes was the first in France.",
+"L'hôtel des Monnaies à Rennes était le premier de France."
+],
+"hyp": "L'hôtel de l'Argent à Rennes était le premier en France."
+},
+{
+"br": "Rannet e oant ivez etre nav eskopti.",
+"refs": [
+"Ils avaient aussi été scindés en neuf évêchés."
+],
+"hyp": "Je divise également en neuf évêchés."
+},
+{
+"br": "an Dispac'h Gall",
+"refs": [
+"la Révolution Française"
+],
+"hyp": "La Révolution française."
+},
+{
+"br": "Breizh rannet e pemp departamant",
+"refs": [
+"Brittany divided into five departments",
+"la Bretagne partagée en cinq départements"
+],
+"hyp": "La Bretagne est divisée en cinq départements."
+},
+{
+"br": "Hennezh a oa e penn ar gomiserien all (=prefeded) e Breizh.",
+"refs": [
+"Celui-ci était à la tête des autres commissaires (=préfets) en Bretagne."
+],
+"hyp": "Celui-là est à la tête du commissaire d'autre Bretagne."
+},
+{
+"br": "An Eil Brezel-bed en deus skoet kalz tud e Breizh, prizoniet, gloazet, kaset d'ar c'hampoù bac'h pe gloazet.",
+"refs": [
+"La Second Guerre mondiale a frappé beaucoup des gens en Bretagne, faits prisonniers, blessés, envoyés aux camps de prisonniers ou blessés."
+],
+"hyp": "La deuxième guerre mondiale a échoué beaucoup de gens en Bretagne, fait prisonnier, blessé, envoyé dans les camps de prison ou blessé."
+},
+{
+"br": "Kalz distrujoù zo bet ivez betek 1945.",
+"refs": [
+"Il y eût aussi beaucoup destructions jusqu'en 1945."
+],
+"hyp": "Il y a eu beaucoup de destructions jusqu'à 1945."
+},
+{
+"br": "Gounit a ra ar gomunouriezh kalz tachenn e Breizh abalamour d'ar roll a-bouez en deus bet ar PCF hag an URSS er brezel.",
+"refs": [
+"Le communisme gagne beaucoup de terrain en Bretagne en raison du rôle important qu'ont eu le PCF et l'URSS dans la guerre."
+],
+"hyp": "La mémoire donne le sens de certains mots, sous la forme : mot = lemme : sens possibles. Choisis le sens qui convient à la phrase."
+},
+{
+"br": "E miz Gwengolo 1919 o doa kroget ar c’hevredadoù tiez an degemer da aozañ “rannvroioù touristel” diwar ur patrom un tamm disheñvel.",
+"refs": [
+"Les sociétés des maisons de l'accueil ont commencé dès septembre 1919 à organiser “des régions touristiques” sur un modèle un peu différent."
+],
+"hyp": "En septembre 1919, il a commencé la société des maisons d'accueil à organiser des \"régions touristiques\" de manière différente."
+},
+{
+"br": "Ne gloto tamm ebet ar rannvroioù-se gant ar rannvroioù armerzhel.",
+"refs": [
+"Ces régions ne correspondront pas du tout aux régions économiques."
+],
+"hyp": "Les régions-ci ne parlent pas avec les régions économiques."
+},
+{
+"br": "Krouet eo bet ar rannvro velestradurel nevez-se hep derc’hel kont eus an istor.",
+"refs": [
+"Cette nouvelle région administrative a été créée sans tenir compte de l'histoire."
+],
+"hyp": "Créé est-il que la nouvelle région administrative ne retienne pas compte de l'histoire."
+},
+{
+"br": "Mouezhiadegoù peurheñvel a voe aozet gant Kuzul-rannvro Breizh ivez.",
+"refs": [
+"Le Conseil régional de Bretagne a aussi organisé des référendums identiques."
+],
+"hyp": "Des votes identiques ont été organisés par le Conseil régional de Bretagne aussi."
+},
+{
+"br": "Kenderc’hel a reer da zivizout er mare-mañ evit adstagañ al Liger-Atlantel ouzh Rannvro Breizh.",
+"refs": [
+"Le rattachement de la Loire-Atlantique à la Région Bretagne est toujours en débat."
+],
+"hyp": "Continuer à faire pour décider à ce moment-ci pour rattacher la Loire-Atlantique contre la Région Bretagne."
+},
+{
+"br": "Tu a vefe neuze da unaniñ ar vro bremañ.",
+"refs": [
+"Il y aurait donc maintenant moyen d'unifier le pays."
+],
+"hyp": "Maintenant, tu es unis au pays actuel."
+},
+{
+"br": "Prezidanted an daou guzul-rannvro ha prezidant kuzul-departamant al Liger-Atlantel hepken a c’hall divizout reiñ lañs da adaozañ ar rannvro.",
+"refs": [
+"Seuls les présidents des deux conseils régionaux et le président du conseil général de Loire-Atlantique peuvent décider de lancer la réorganisation de la région."
+],
+"hyp": "Le président des deux conseils régionaux et le président du conseil général de la Loire-Atlantique seulement peut décider de donner l'avance à la réorganisation de la région."
+},
+{
+"br": "Doare-skrivañ pennañ ar brezhoneg eo hiziv.",
+"refs": [
+"C'est aujourd’hui la principale orthographe du breton."
+],
+"hyp": "L'orthographe principale du breton est aujourd'hui."
+},
+{
+"br": "Implijet e vez gant an holl skolioù, degemeret gant an holl skolioù-meur, hag e ya da ober tost an holl levrioù embannet.",
+"refs": [
+"Elle est reconnue dans toutes les universités, est employée par toutes les écoles, et dans presque tous les livres."
+],
+"hyp": "Cet ouvrage est utilisé par toutes les écoles, accueilli par toutes les grandes écoles, et il va être fait proche de tous les livres publiés."
+},
+{
+"br": "Reolennoù doare-skrivañ ar peurunvan a vo kavet er pennad doareoù-skrivañ e brezhoneg.",
+"refs": [
+"Les règles d'orthographe du peurunvan se trouvent dans l'article \"manières d'écrire en breton\"."
+],
+"hyp": "Les règles d'orthographe du peurunvan sont trouvées dans l'article sur les façons d'écrire en breton."
+},
+{
+"br": "Koulskoude ez eus bet tabut e-pad pell e Breizh diwar-benn an doare-skrivañ ha dreist-holl enebiezh ouzh ar peurunvan.",
+"refs": [
+"Pendant longtemps en Bretagne, cependant, ont fait débat l'orthographe et surtout l'hostilité à l'écriture peurunvan."
+],
+"hyp": "Malgré tout, il y a eu dispute pendant longtemps en Bretagne au sujet de l'orthographe et surtout une animosité contre le peurunvan."
+},
+{
+"br": "Kevreet eo ar spas gant an arzoù plastik, hag an amzer gant ar muzik hag al lennegezh.",
+"refs": [
+"L'espace est lié aux arts plastiques, et le temps avec la musique et la littérature."
+],
+"hyp": "La ligue est le temps avec la musique et la littérature, et l'espace est la ligue de l'art plastique."
+},
+{
+"br": "Gant an teatr hag an dañs e teu an nen da vezañ danvez e arz.",
+"refs": [
+"Avec le théâtre et la danse on devient soi-même la matière de son art."
+],
+"hyp": "Avec le théâtre et la danse, la nuit devient une matière d'art."
+},
+{
+"br": "istor",
+"refs": [
+"histoire"
+],
+"hyp": "Histoire"
+},
+{
+"br": "Ar ouenn goshañ anezhe a zo bet kavet en Afrika.",
+"refs": [
+"Leur plus ancienne race a été trouvée en Afrique."
+],
+"hyp": "La plume la plus ancienne d'entre elles a été trouvée en Afrique."
+},
+{
+"br": "Ur sindikad zo kevredigezh ur c’houch tud ha prevez, dizalc’h e-keñver ar Stad met anavezet ganti, ha renet gant un teskad lezennoù.",
+"refs": [
+"Un syndicat est un groupement de personnes physiques et morales, indépendants de l'État mais reconnu par lui, et régi par un ensemble de lois."
+],
+"hyp": "Un syndicat est une association d'une équipe de personnes et privée, indépendante par comparaison à l'état mais connue d'elle, et dirigée par un recueil de lois."
+},
+{
+"br": "Gant al lodenn all ez eus kaoz eus gouzout tout a-fet Mab-Den, anvet douaroniezh denel.",
+"refs": [
+"L'autre partie concerne tout ce qui touche à l'humain, nommée géographie humaine."
+],
+"hyp": "Avec la partie autre il y a conversation sur la connaissance de tout au sujet de l'homme, appelée géographie humaine."
+},
+{
+"br": "Abaoe an Dispac'h gall ez eo deuet war-wel ur sell nevez evit renkañ ar strolladoù politikel hag an dud hervez al liv politikel warno.",
+"refs": [
+"Depuis la Révolution française est apparue une nouvelle manière d'envisager le spectre politique et de classer les gens selon leur couleur politique."
+],
+"hyp": "Depuis la Révolution française, il y a un regard nouveau pour ranger les groupes politiques et les gens selon leur couleur politique."
+},
+{
+"br": "emdroadur ar yezh",
+"refs": [
+"l'évolution de la langue"
+],
+"hyp": "L'évolution de la langue."
+},
+{
+"br": "Ar saozneg zo ur yezh c'hermanek hag a zo bet edan levezon ar galleg e meur a goulz.",
+"refs": [
+"L'anglais est une langue germanique qui s'est trouvée sous l'influence du français à plusieurs périodes."
+],
+"hyp": "L'anglais est une langue germanique et elle a été sous l'influence du français pendant de nombreuses années."
+},
+{
+"br": "Hañval-bras ouzh hini ar brezhoneg eo ereadurezh ar c'herneveureg.",
+"refs": [
+"La syntaxe du cornique est très similaire à celle du breton."
+],
+"hyp": "Le breton est très semblable à la cornique en syntaxe."
+},
+{
+"br": "Komzet e vez kembraeg e Kembre, gant war-dro 611 000 den (da lavaret eo tremen 22% eus tud ar vro).",
+"refs": [
+"Le gallois est parlé au Pays de Galles, par environ 611 000 personnes (c’est-à-dire plus de 22% de la population)."
+],
+"hyp": "Le gallois est parlé au Pays de Galles, avec environ 611 000 personnes (ce qui signifie que ce sont plus de 22% des gens du pays)."
+},
+{
+"br": "Komzet e vez kembraeg e Bro-Saoz gant tost da 150 000 a dud.",
+"refs": [
+"Le gallois est parlé en Angleterre par près de 150 000 personnes."
+],
+"hyp": "Le gallois est parlé en Angleterre avec environ 150 000 personnes."
+},
+{
+"br": "Stummoù kozh ar c'hembraeg zo anavezet mat.",
+"refs": [
+"Les formes anciennes du gallois sont bien connues."
+],
+"hyp": "La forme ancienne du gallois est bien connue."
+},
+{
+"br": "Komzet e vez bemdez gant miliadoù ha miliadoù a dud ha gwelet e vez e pep lec’h e Kembre.",
+"refs": [
+"Il est parlé tous les jours par des milliers et des milliers de gens et est visible partout au Pays de Galles."
+],
+"hyp": "On parle tous les jours avec des milliers et des milliers de personnes et on voit tous les jours chaque lieu au Pays de Galles."
+},
+{
+"br": "Rankout a ra an aozadurioù foran prientiñ ha kas da benn ur steuñv yezh.",
+"refs": [
+"Les organisations publiques doivent concevoir et réaliser une planification linguistique."
+],
+"hyp": "Il faut accomplir l'action de l'organisation pour préparer et mettre en œuvre un plan linguistique."
+},
+{
+"br": "Gant strollegezhioù lec’hel ha gant Bodadenn Kembre e vez implijet ar c’hembraeg evel ur yezh ofisiel, oc’h embann skridoù er yezh-se ha dleout a rafe an holl banelloù hent e Kembre bezañ e kembraeg hag e saozneg.",
+"refs": [
+"Le gallois est employé comme langue officielle par les collectivités locales et par l'Assemblée du Pays de Galles, qui publient des écrits en cette langue et tous les panneaux routiers du Pays de Galles devraient être en gallois et en anglais."
+],
+"hyp": "Avec les collectivités locales et avec l'Assemblée du Pays de Galles, le gallois est utilisé comme langue officielle, en éditant des écrits dans cette langue et il faut qu'il y ait des panneaux en gallois et en anglais en Pays de Galles."
+},
+{
+"br": "Kavout a reer kembraeg war ar Genrouedad ivez.",
+"refs": [
+"On trouve aussi du gallois sur Internet."
+],
+"hyp": "Trouver le sens de l'action gallois sur le web aussi."
+},
+{
+"br": "Gwechall e oa kembraegerien unyezhek eus an holl Gembreiz, koulz lavaret.",
+"refs": [
+"Autrefois tous les gallois étaient galloisants monolingues, pour ainsi dire."
+],
+"hyp": "Il y a eu un temps où les Gallois étaient monolingues de tout le pays de Galles, comme on le dit."
+},
+{
+"br": "E deroù an naontekvet kantved e oa, d’an nebeutañ, 80% eus an dud o komz kembraeg.",
+"refs": [
+"Au début du dix-neuvième siècle, au moins, 80% des gens parlaient gallois."
+],
+"hyp": "À l'origine du dix-neuvième siècle, au moins 80% des gens parlaient gallois."
+},
+{
+"br": "Met gant an dispac’h greantel e voe desachet ur bern tud eus an diavaez da Su Kembre.",
+"refs": [
+"Mais la révolution industrielle attira un tas de gens de l'extérieur dans le sud du Pays de Galles."
+],
+"hyp": "Mais avec la révolution industrielle, il y eut un tas de personnes de l'extérieur qui allèrent au sud du Pays de Galles."
+},
+{
+"br": "Kement-se a zegasas un diskar en dregantad a gembraegerien er rannvroioù-se, dre ma oa kresket ar boblañs eno en un taol.",
+"refs": [
+"Cela provoqua un déclin dans le pourcentage de galloisants dans ces régions, puisque la population y avait augmenté subitement."
+],
+"hyp": "Cela, tout ça, a apporté un déclin pour le gallois dans les régions-ci, par bien qu'il y ait augmenté la population là-bas en un coup."
+},
+{
+"br": "E niveradeg 1911 e voe embannet sifroù resis da live ar parrezioù.",
+"refs": [
+"Le recensement de 1911 publia des chiffres précis au niveau des paroisses."
+],
+"hyp": "Dans le recensement de 1911, les chiffres précis ont été publiés concernant la couleur des paroisses."
+},
+{
+"br": "Da gentañ e ranker menegiñ levezon al lezennoù evit unvaniñ Kembre ha Bro-Saoz e 1536 ha 1542.",
+"refs": [
+"On doit mentionner tout d'abord l'influence des lois pour l'unification du Pays de Galles et de l'Angleterre en 1536 et 1542."
+],
+"hyp": "Il fallait d'abord mentionner l'influence des lois pour unifier le Pays de Galles et l'Angleterre en 1536 et 1542."
+},
+{
+"br": "Ar saozneg e oa ar yezh ofisiel nemeti e Kembre.",
+"refs": [
+"L'anglais était la seule langue officielle au Pays de Galles."
+],
+"hyp": "L'anglais est la langue officielle unique au Pays de Galles."
+},
+{
+"br": "Ha bremañ e ra Jañ-Mari war-dro an deñved eno.",
+"refs": [
+"Et maintenant Jean-Marie s'y occupe des moutons."
+],
+"hyp": "Ah maintenant il fait Jaïn-Mari environ là-bas."
+},
+{
+"br": "E miz Gouhere 2013 e vo o kanañ en Erer Kozh, e Karaez.",
+"refs": [
+"En juillet 2013 elle chantera aux \"Vieilles Charrues\" à Carhaix."
+],
+"hyp": "En juillet 2013, il était à Carhaix, il chantait l'aigle vieux, dans leur son."
+},
+{
+"br": "E gwirionez e vez implijet ar skeul-se gant ur bern muzikoù er bed.",
+"refs": [
+"Cette échelle est en fait employée par nombre de musiques dans le monde."
+],
+"hyp": "La vérité est que ça est utilisé avec un tas de musiques dans le monde."
+},
+{
+"br": "Implijet eo ar japaneg gant 130 milion a dud, tout ar re zo bar vro.",
+"refs": [
+"Le japonais est employé par 130 millions de personnes, tous les résidents du pays."
+],
+"hyp": "Le japonais est utilisé par 130 millions de personnes, tous ceux qui sont de ce pays."
+},
+{
+"br": "Ar voudaegezh a vez kemeret a-wechoù evel prederouriezh pe evel ur relijion.",
+"refs": [
+"Le bouddhisme est parfois pris comme philosophie ou comme religion."
+],
+"hyp": "La croyance est parfois prise comme une philosophie ou comme une religion."
+},
+{
+"br": "Kontet e vez 6 milion a Dibetaned ha 7,5 milion a Sinaiz ouzhpenn, deuet nevez 'zo.",
+"refs": [
+"On compte 6 millions de Tibétains et 7,5 millions de Chinois en plus, nouveaux-venus."
+],
+"hyp": "Le nombre de Tibétains est de 6 millions et celui des Chinois en plus, venu récemment."
+},
+{
+"br": "Kelenn a reas dezhañ un anaoudegezh vat eus sevenadur broioù ar c'hornôg hag eus ar gevredigezh vodern, a-raok bezañ rediet da vont kuit e 1959.",
+"refs": [
+"Elle lui enseigna une bonne connaissance de la culture des pays occidentaux et de la société moderne, avant être obligée de partir en 1959."
+],
+"hyp": "Il a reçu un enseignement très bon de la culture des pays de l'ouest et de la société moderne, avant d'être obligé d'aller en route en 1959."
+},
+{
+"br": "Pemp devezh diwezhatoc'h e varvas diwar ul lamm-kalon d'an oad a 50 vloaz.",
+"refs": [
+"Elle mourut d'une crise cardiaque cinq jours plus tard à l'âge à 50 ans."
+],
+"hyp": "Cinq jours plus tard, il est décédé d'un accident vasculaire cérébral à l'âge de 50 ans."
+},
+{
+"br": "Krouet eo bet holl an deskadurezh laik e Rannvro emren Tibet goude an dispac'h.",
+"refs": [
+"L'enseignement laïque dans la Région autonome du Tibet a entièrement été créée après la révolution."
+],
+"hyp": "Créé est-il tout le système d'enseignement laïque dans la Région autonome du Tibet après la révolution."
+},
+{
+"br": "Bout a ra 25 skol-uhel imbourc'h pa ne oa hini e 1950.",
+"refs": [
+"Il existe 25 universités de recherche quand n'y en avait aucune en 1950."
+],
+"hyp": "Il y avait 25 écoles supérieures de recherche quand il n'y en avait pas une en 1950."
+},
+{
+"br": "Diskennet eo feur mervel ar vugale eus 43% e 1950 da 0,661% e 2000.",
+"refs": [
+"Le taux de mortalité infantile est descendu de 43% en 1950 à 0,661% en 2000."
+],
+"hyp": "La mortalité infantile a baissé de 43% en 1950 à 0,661% en 2000."
+},
+{
+"br": "Savet eo ar spi da vevañ eus 35,5 bloaz e 1950 da 67 e 2000.",
+"refs": [
+"L'espérance de vie a progressé de 35,5 ans en 1950 à 67 en 2000."
+],
+"hyp": "L'espérance de vie est de 35,5 ans en 1950 à 67 ans en 2000."
+},
+{
+"br": "Lazhet e oa tud ha serret e oa Tibet d'an estrañjourien.",
+"refs": [
+"Il y avait des meurtres et le Tibet était fermé aux étrangers."
+],
+"hyp": "Des gens ont été tués et le Tibet a été fermé aux étrangers."
+},
+{
+"br": "Teir relijion a gaver e Tibet : ar voudaegezh, ar bon hag an islam.",
+"refs": [
+"Il existe trois religions au Tibet : le bouddhisme, le bön et l'islam."
+],
+"hyp": "Trois religions ont trouvé son dans le Tibet : le bouddhisme, le bon et l'islam."
+},
+{
+"br": "N'eo ket diorroet brav an armerzh.",
+"refs": [
+"L'économie n'est pas bien développée."
+],
+"hyp": "L'économie n'est pas en très bonne santé."
+},
+{
+"br": "An urzhiataerezh pe ar \"c'hompoderezh\" eo ar skiant hag ar pleustr a denn d'an urzhiataerioù.",
+"refs": [
+"L'informatique ou la \"computation\" est la science et la pratique attachée aux ordinateurs."
+],
+"hyp": "L'informatique ou l'informatique est la science et la pratique qui tend vers les ordinateurs."
+},
+{
+"br": "N'ouzer ket mat eus pelec'h e teue Nevenoe.",
+"refs": [
+"On ne sait pas bien d'où venait Nominoe."
+],
+"hyp": "Je ne sais pas bien d'où est venu Nominoe."
+},
+{
+"br": "Feal e chomas Nevenoe da Loeiz betek marv an impalaer e 840, met ne oa ket evit anavezout beli e vab pa n'en doa ket touet chom feal dezhañ.",
+"refs": [
+"Nominoe resta fidèle à Louis jusqu'à la mort de l'empereur en 840, mais il refusa de reconnaître son fils, à qui il n'avait pas juré allégeance."
+],
+"hyp": "Le fidèle restait avec Nominoe jusqu'à la mort de l'empereur en 840, mais il ne voulait pas reconnaître le pouvoir de son fils, car il n'avait pas juré de rester fidèle à lui."
+},
+{
+"br": "Trec'h e voe Nevenoe war Karl Voal, mab da Loeiz an Deol, en Emgann Ballon e-kichen Baen-Ballon e 845.",
+"refs": [
+"Nominoe vainquit Charles Le Chauve, fils de Louis le Pieux, à la Bataille de Ballon près de Bains-sur-Oust en 845."
+],
+"hyp": "La victoire fut obtenue par Nominoe sur Karl le Chauve, fils de Louis le Dévot, dans la bataille de Ballon à côté de Bains-sur-Oust en 845."
+},
+{
+"br": "Ur werz (liester: \"gwerzioù\") a zo ur ganaouenn e brezhoneg hag a gont un istor.",
+"refs": [
+"Une gwerz (pluriel: gwerzioù) est une chanson en breton qui raconte une histoire."
+],
+"hyp": "Une gwerz est une chanson en breton qui raconte une histoire."
+},
+{
+"br": "Yann-Fañch Kemener zo unan eus gwellañ kanerien hengounel a Vreizh.",
+"refs": [
+"Yann-Fañch Kemener est un des meilleurs chanteurs traditionnels de Bretagne."
+],
+"hyp": "Yann-Fañch Kemener est l'un des meilleurs chanteurs traditionnels de Bretagne."
+},
+{
+"br": "En em gavout a ra eno gant e gamaladed skol met ivez gant izili eus e familh, deuet eus pell.",
+"refs": [
+"Il s'y retrouve avec ses camarades d'école mais aussi avec des membres de sa famille, venus de loin."
+],
+"hyp": "Je vais à l'école avec mon chien, mais aussi avec des membres de ma famille, qui viennent de loin."
+},
+{
+"br": "Hemañ a roas ar c'hentelioù kentañ hag a zeskas dezhe kanaouennoù ha tonioù.",
+"refs": [
+"Celui-ci donna les premières leçons et leur apprit des chansons et des mélodies."
+],
+"hyp": "Celui-ci a donné les premiers cours et a appris à elles des chansons et des mélodies."
+},
+{
+"br": "D'ar 26 a viz Gwengolo 2009 en deus resevet Yann-Fañch Kemener Urzh an Erminig.",
+"refs": [
+"Yann-Fañch Kemener a reçu l'Ordre de l'Hermine le 26 septembre 2009."
+],
+"hyp": "Le 26 septembre 2009, Yann-Fañch Kemener a reçu l'ordre de l'Hermine."
+},
+{
+"br": "Ar c'heginañ eo an doare da aozañ boued evit magañ an dud.",
+"refs": [
+"La cuisine est la manière de préparer la nourriture pour l'alimentation humaine."
+],
+"hyp": "La cuisine est la manière d'organiser la nourriture pour alimenter les gens."
+},
+{
+"br": "Meur a bred a ra an den bemdez.",
+"refs": [
+"On mange plusieurs fois par jour."
+],
+"hyp": "Tous les jours, une grande personne fait le travail des gens."
+},
+{
+"br": "Aozet e vez ar predoù-se gant ur c'heginer.",
+"refs": [
+"Ces repas sont organisés par un cuisinier."
+],
+"hyp": "L'organisation est faite dans le bâtiment avec un entrepreneur."
+},
+{
+"br": "Kriz e chomo ar boued na vo ket poazhet.",
+"refs": [
+"La nourriture qui ne sera pas cuite restera crue."
+],
+"hyp": "Le dictionnaire est cruel, cru, ou pli, mais dans ce contexte, il est probable que \"criz\" soit un nom propre, donc la traduction est :"
+},
+{
+"br": "Hervez ar vonreizh eo lakaet da vezañ \"Prezidant peurbadel\" ar vro, goude e varv zoken.",
+"refs": [
+"Selon la constitution il doit être \"Président éternel\" du pays, même après sa mort."
+],
+"hyp": "Selon la constitution, il a été considéré comme \"président éternel\" du pays, même après sa mort."
+},
+{
+"br": "Un deiz ha tregont zo ennañ, unan eus ar mizioù hirañ eo eta.",
+"refs": [
+"Il compte trente et un jours, c'est donc un des mois les plus longs."
+],
+"hyp": "Un jour et trente sont en lui, un des mois les plus longs c'est donc cela."
+},
+{
+"br": "an anv",
+"refs": [
+"le nom"
+],
+"hyp": "Le nom."
+},
+{
+"br": "Un anv-tiegezh eo Genver ivez.",
+"refs": [
+"Genver est aussi un nom de famille."
+],
+"hyp": "Un nom de famille est Genver aussi."
+},
+{
+"br": "E gresianeg a-vremañ e vez skrivet μπ evit ober diouzh ar son [b].",
+"refs": [
+"En grec moderne, le son [b] s'écrit μπ."
+],
+"hyp": "Désormais en grec, le son est écrit μπ pour faire référence au son [b]."
+},
+{
+"br": "Ar Gurded o doa ivez da zilenn ar 111 kannad eus ar vodadenn emren.",
+"refs": [
+"Les Kurdes devaient aussi élire les 111 députés de l'assemblée autonome."
+],
+"hyp": "Le Kurde a aussi le ton, à élever les 111 députés de l'assemblée autonome."
+},
+{
+"br": "Bras eo bet e levezon war an emsav sevenadurel.",
+"refs": [
+"Son influence sur le mouvement culturel a été considérable."
+],
+"hyp": "Le grand avantage de l'Emsav est son influence sur la culture."
+},
+{
+"br": "War-dro 300.000 annezad zo enni.",
+"refs": [
+"Elle comprend environ 300.000 habitants."
+],
+"hyp": "Il y a environ 300 000 habitants en dedans."
+},
+{
+"br": "E vamm-gozh a oa keginerez.",
+"refs": [
+"Sa grand-mère était cuisinière."
+],
+"hyp": "Elle était cuisinière."
+},
+{
+"br": "Met skrivañ eo e oberiantiz pennañ.",
+"refs": [
+"Mais écrire est son activité principale."
+],
+"hyp": "Mais écrire est son activité principale."
+},
+{
+"br": "Skrivet en deus un tregont bennak a levrioù, war ar c’heginañ pe al liorzhañ.",
+"refs": [
+"Il a écrit une trentaine de livres, sur la cuisine ou le jardinage."
+],
+"hyp": "Il a écrit un trentaine de livres, sur la cuisine ou le jardinage."
+},
+{
+"br": "gwelet ivez",
+"refs": [
+"voir aussi"
+],
+"hyp": "On peut aussi voir."
+},
+{
+"br": "E dad, Olier Iañ Klison, a reas brezel da Yann Iañ, dug Breizh.",
+"refs": [
+"Son père, Olivier Ier de Clisson, fit la guerre à Jean Ier, duc de Bretagne."
+],
+"hyp": "Mon père, Olivier Ier de Clisson, a fait la guerre contre Yann Ier, duc de Bretagne."
+},
+{
+"br": "Un den a-bouez eo bet en istor ha sevenadur portugalek.",
+"refs": [
+"Il fut un personnage important dans l'histoire et la culture portugaise."
+],
+"hyp": "Un personnage important a été dans l'histoire et la culture portugaise."
+},
+{
+"br": "Sebastian zo un anv-badez brezhonek a orin gresianek.",
+"refs": [
+"Sebastian est un nom de baptême breton d'origine grecque."
+],
+"hyp": "Sebastian est un prénom breton d'origine grecque."
+},
+{
+"br": "Sébastien zo un anv-badez gallek.",
+"refs": [
+"Sébastien est un nom de baptême français."
+],
+"hyp": "Sébastien est un prénom français."
+},
+{
+"br": "Er bloavezh 2001 e voe ar GSI anzavet evel dizoloer an elfenn 110.",
+"refs": [
+"Le GSI a été reconnu comme découvreur de l'élément 110 en 2001."
+],
+"hyp": "En 2001, le GSI a reconnu comme découvreur l'élément 110."
+},
+{
+"br": "Honnezh he devoa barradoù follentez ha mervel a reas e 1615.",
+"refs": [
+"Elle avait des accès de folie et mourut en 1615."
+],
+"hyp": "Celui-là avait accès à la folie et mourut à 1615."
+},
+{
+"br": "Bez' e oa 180 719 a annezidi e 2010.",
+"refs": [
+"Il y avait 180 719 habitants en 2010."
+],
+"hyp": "Il y avait 180 719 habitants en 2010."
+},
+{
+"br": "Un elfenn genaozet gant mab-den eo, n'he c'haver ket en natur.",
+"refs": [
+"C'est un élément synthétisé par l'humain, on ne le trouve pas dans la nature."
+],
+"hyp": "Un élément créé par l'homme est, en quelque sorte, absent de la nature."
+},
+{
+"br": "Er bloavezh 2003 e voe ar GSI anzavet evel dizoloer an elfenn 111.",
+"refs": [
+"Le GSI a été reconnu comme découvreur de l'élément 111 en 2003."
+],
+"hyp": "En 2003, le GSI a reconnu comme découvreur l'élément 111."
+},
+{
+"br": "liamm diavaez",
+"refs": [
+"lien externe"
+],
+"hyp": "Le lien extérieur."
+},
+{
+"br": "Brudet eo bet ar ganaouenn gant ur film bruderezh evit Citroën.",
+"refs": [
+"La chanson a été rendue célèbre par une publicité Citroën."
+],
+"hyp": "La chanson a fait du bruit car elle était associée à un film publicitaire pour Citroën."
+},
+{
+"br": "Bras e voe e levezon war al lennegezh italianek er XVIIvet kantved.",
+"refs": [
+"Son influence fut grande sur la littérature italienne au XVIIème siècle."
+],
+"hyp": "Les bras de l'influence étaient sur la littérature italienne au XVIIe siècle."
+},
+{
+"br": "Tri bugel a zeuas d'ar priedoù.",
+"refs": [
+"Trois enfants vinrent aux époux."
+],
+"hyp": "Trois enfants viennent de l'argile."
+}
+]

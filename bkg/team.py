@@ -1,7 +1,8 @@
 """Second graph-building agent: a proposer, a verifier and a judge, three roles of the same small LLM.
 
-1. The tools compute the options of each form (all rules together, whole Breton Wikipedia). "Risky" forms are those where the
-   counts say nothing: mutated words more frequent than their radical (gein, from kein), finite verb forms (chomo).
+1. The tools compute the options of each form (all rules together, whole Breton Wikipedia). "Risky" forms are those for
+   which the usual rules find nothing and only looser ones do: a radical up to ten times rarer (gein, from kein), or an
+   infinitive for any verb ending (chomo).
 2. Proposer: gives a lemma freely. The decisions of graph v3.3 are reused as its answers.
 3. Verifier: does not see that answer; picks one numbered option, with a corpus sentence as context.
 4. They agree: their answer is kept. They disagree: the most frequent option of the tools is taken, except for risky forms,
@@ -18,7 +19,7 @@ import argparse, functools, json, os, re, threading
 from concurrent.futures import ThreadPoolExecutor
 from .agent import mutation_candidates, plural_candidates
 from .corpus import Corpus, norm, split
-from .evaluate import hints, rules_pred
+from .evaluate import lemmatise
 from .kg import KG
 from .llm import LOG, LLM, parse_json
 from .rules import ENDS, SUF, VERB_ENDS
@@ -41,7 +42,7 @@ PROMPTS = {
 def options(w, freq):
     """Every lemma that the rules allow for this form, whatever the rule."""
     out = plural_candidates(w, freq) if any(w.endswith(s) for s, _ in SUF) else []
-    out += mutation_candidates(w, freq, hard=False) + (verb_candidates(w, freq) if w.endswith(VERB_ENDS) else [])
+    out += mutation_candidates(w, freq) + (verb_candidates(w, freq) if w.endswith(VERB_ENDS) else [])
     return [c for c in dict.fromkeys(out) if c != w][:6]
 
 
@@ -210,14 +211,9 @@ def analyse(w, kg, freq):
     return resolve(max(o, key=lambda c: freq[c]), kg) if o else w
 
 
-def predict(forms, kg, freq=None):
-    pred = rules_pred(forms, hints(forms, kg))
-    return pred if freq is None else [analyse(norm(f), kg, freq) if p == norm(f) else p for f, p in zip(forms, pred)]
-
-
 def score(kg, name, freq=None):
     part = split(name)
-    ok = sum(norm(p) == norm(g) for s in part for p, (_, g) in zip(predict([f for f, _ in s], kg, freq), s))
+    ok = sum(norm(p) == norm(g) for s in part for p, (_, g) in zip(lemmatise([f for f, _ in s], kg, freq)[0], s))
     return ok, sum(map(len, part))
 
 

@@ -1,50 +1,61 @@
-"""OpenAI-compatible client (OpenRouter by default, Groq, OpenAI) with rate-limit handling and a trace of every call."""
-import json, os, re, threading, time
+"""OpenAI-compatible client (OpenRouter by default) with rate-limit handling and a trace of every call."""
+import functools, json, os, re, threading, time
 from openai import OpenAI
 
 LOG = os.environ.get("BKG_LOGS", "logs")
+LLAMA, GPT5 = "meta-llama/llama-3.1-8b-instruct", "openai/gpt-5"
 LOCK = threading.Lock()                                  # the ReAct agent calls the LLM from several threads
 
 
 class LLM:
-    def __init__(self, model=None):
-        # run.py sets LLM_BASE_URL, LLM_MODEL and LLM_API_KEY; without them: Llama 3.1 8B on OpenRouter
+    def __init__(self, model=None, replay=False):
+        """replay=True: a prompt already answered in logs/llm_calls.jsonl is not sent (nor paid) again, and needs no API key."""
+        self.model = model or os.environ.get("LLM_MODEL", LLAMA)
+        if not replay:
+            self.client                                      # stops now if there is no key
+        self.delay = float(os.environ.get("LLM_DELAY", 1))   # pause between calls; rate-limit errors are waited out anyway
+        os.makedirs(LOG, exist_ok=True)
+        self.replay, self.known = replay, {}
+        if replay and os.path.exists(f"{LOG}/llm_calls.jsonl"):
+            for d in map(json.loads, open(f"{LOG}/llm_calls.jsonl", encoding="utf-8")):
+                if d["model"] == self.model and d["response"]:
+                    self.known[d["prompt"]] = d["response"]
+
+    @functools.cached_property
+    def client(self):
+        """OpenRouter, or any OpenAI-compatible server with LLM_BASE_URL and LLM_API_KEY."""
         base = os.environ.get("LLM_BASE_URL")
         key = os.environ.get("LLM_API_KEY" if base else "OPENROUTER_API_KEY")
         if not key:
             raise SystemExit("No API key: set OPENROUTER_API_KEY in .env (see .env.example).")
-        self.model = model or (os.environ["LLM_MODEL"] if base else "meta-llama/llama-3.1-8b-instruct")
-        self.client = OpenAI(base_url=base or "https://openrouter.ai/api/v1", api_key=key)
-        self.delay = float(os.environ.get("LLM_DELAY", 1))   # pause between calls; rate-limit errors are waited out anyway
-        os.makedirs(LOG, exist_ok=True)
+        return OpenAI(base_url=base or "https://openrouter.ai/api/v1", api_key=key)
 
     def ask(self, prompt, max_tokens=2000):
+        if prompt in self.known:
+            return self.known[prompt]
         if "gpt-5" in self.model or self.model.startswith(("o1", "o3", "o4")):   # reasoning models: no temperature
             effort = os.environ.get("REASONING_EFFORT", "medium")
             kw = ({"max_tokens": 16000, "extra_body": {"reasoning": {"effort": effort}}}
                   if "openrouter" in str(self.client.base_url) else
                   {"max_completion_tokens": 16000, "reasoning_effort": effort})
-        elif "gpt-oss" in self.model:
-            kw = {"max_tokens": 3000, "temperature": 0, "reasoning_effort": "low"}
         else:
             kw = {"max_tokens": max_tokens, "temperature": 0}
-        content = prompt + (" /no_think" if "qwen" in self.model.lower() else "")
         for attempt in range(12):
             t0 = time.time()
             try:
-                r = self.client.chat.completions.create(model=self.model, messages=[{"role": "user", "content": content}], **kw)
+                r = self.client.chat.completions.create(model=self.model, messages=[{"role": "user", "content": prompt}], **kw)
                 out = re.sub(r"<think>.*?</think>", "", r.choices[0].message.content or "", flags=re.S)
                 self._log(prompt, out, time.time() - t0, None, r.choices[0].finish_reason)
+                if self.replay and out:
+                    self.known[prompt] = out                 # the same prompt always gets the same answer
                 time.sleep(self.delay)
                 return out
             except Exception as e:
                 self._log(prompt, None, time.time() - t0, str(e)[:500])
-                if any(f"Error code: {c}" in str(e) for c in (400, 401, 402, 403, 404)):
+                if any(f"Error code: {c}" in str(e) for c in (400, 401, 402, 403, 404)) and "in-flight" not in str(e):
                     raise SystemExit(f"{self.model}: {str(e)[:300]}\nCheck the API key and the credits (.env, provider's site).")
-                m = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", str(e))   # Groq says how long to wait
-                wait = int(m[1] or 0) * 60 + float(m[2]) + 5 if m else 60
-                print(f"{self.model}: {str(e)[:120]} -> waiting {wait / 60:.0f} min")
-                time.sleep(wait)
+                print(f"{self.model}: {str(e)[:120]} -> waiting 1 min")
+                time.sleep(60)
         raise RuntimeError("API failed 12 times.")
 
     def _log(self, prompt, out, latency, error, finish=None):

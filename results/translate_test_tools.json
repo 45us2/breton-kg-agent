@@ -1,0 +1,1410 @@
+[
+{
+"br": "Soñjal a ran enni.",
+"refs": [
+"Je pense à elle."
+],
+"hyp": "Je pense à faire quelque chose."
+},
+{
+"br": "Degouezhet eo da gentañ.",
+"refs": [
+"Il est arrivé en premier."
+],
+"hyp": "C'est la première occasion."
+},
+{
+"br": "Degouezhet eo da eil.",
+"refs": [
+"Il est arrivé en deuxième."
+],
+"hyp": "Il y a une occasion à la deuxième."
+},
+{
+"br": "Degouezhet eo da drede.",
+"refs": [
+"Il est arrivé en troisième."
+],
+"hyp": "Il y a une occasion à la troisième."
+},
+{
+"br": "Piv eo ar pempvet?",
+"refs": [
+"Qui est le cinquième?"
+],
+"hyp": "Qui est le cinquième ?"
+},
+{
+"br": "Hi eo ar bempvet.",
+"refs": [
+"C'est elle la cinquième."
+],
+"hyp": "Il est le cinquième."
+},
+{
+"br": "Hi zo pempvet.",
+"refs": [
+"Elle est cinquième."
+],
+"hyp": "Il est cinquième."
+},
+{
+"br": "Piv zo da bevare?",
+"refs": [
+"Qui est arrivé quatrième?"
+],
+"hyp": "Qui est à quatre ?"
+},
+{
+"br": "Kontadennoù niverus en doa gellet dastum diwar komzoù Stéphanie Guillaume, eus Gavr.",
+"refs": [
+"Elle avait pu rassembler de nombreux contes de la bouche de Stéphanie Guillaume, du Gâvres."
+],
+"hyp": "Les contes nombreux ont eu un sens ensemble, de paroles de Stéphanie et Guillaume, de Gâvres."
+},
+{
+"br": "En teuliad e vez kinniget ur pennad diwar-benn stad an dachenn douar, arouezius eus an dizemglev padus etre Israeliz ha Palestiniz.",
+"refs": [
+"Le dossier contient un article sur l'état du terrain, symbole de la mésentente durable entre israéliens et palestinens."
+],
+"hyp": "Dans ce dossier, on présente un article au sujet de l'état de la terre, significatif de la mésentente durable entre Israéliens et Palestiniens."
+},
+{
+"br": "En India eo bet kemeret ar skeudennoù.",
+"refs": [
+"Les images ont été prises en Inde."
+],
+"hyp": "En Inde, il y a des images."
+},
+{
+"br": "Ouzhpenn 20 beaj zo bet graet gantañ en India abaoe e 25 bloaz.",
+"refs": [
+"Il a fait plus de vingt voyages en Inde depuis ses vingt-cinq ans."
+],
+"hyp": "Il a fait plus de 20 voyages en Inde depuis 25 ans."
+},
+{
+"br": "A-bouez bras eo al livioù.",
+"refs": [
+"Les couleurs sont très importantes."
+],
+"hyp": "Les couleurs sont importantes."
+},
+{
+"br": "Diskouezadegoù skeudennoù a vez graet ingal gant Skol Diwan Roazhon.",
+"refs": [
+"L'école Diwan de Rennes organise régulièrement des expositions iconograhiques."
+],
+"hyp": "Expositions d'images sont faites régulièrement avec l'école Diwan de Rennes."
+},
+{
+"br": "Staliet e Konk-Kerne emañ.",
+"refs": [
+"Elle est installée à Concarneau."
+],
+"hyp": "Il est installé à Concarneau."
+},
+{
+"br": "Ranket em boa dilezel geriaoueg voutin ar rock evit sevel ur pennad diwar-benn ar bladenn-se.",
+"refs": [
+"J'avais dû me défaire du vocabulaire habituel du rock pour écrire un article sur ce disque."
+],
+"hyp": "Je vais avoir besoin de délaisser le vocabulaire pour être au sujet de ce rock, pour construire un article sur ce film-ci."
+},
+{
+"br": "Diskennit div loaiad vras a zourenn bleuñv-orañjez en un hanter litrad a zour o virviñ.",
+"refs": [
+"Versez deux cuillères à soupe d'eau de fleurs d'oranger dans un demi-litre d'eau bouillante."
+],
+"hyp": "Descendre deux cuillerées grandes d'eau orange-bleu dans un demi-litre d'eau oh est trop."
+},
+{
+"br": "Ouzhpennit div loaiad vras a sukr rouz.",
+"refs": [
+"Ajoutez deux cuillerées à soupe de sucre roux."
+],
+"hyp": "On a ajouté deux cuillères pleines de sucre roux."
+},
+{
+"br": "Pa grog da virviñ adarre, tennit diwar an tan.",
+"refs": [
+"Au retour de l'ébullition, tirez du feu."
+],
+"hyp": "Quand le feu a commencé, il a pris de nouveau de l'eau de la rivière."
+},
+{
+"br": "Ho fent avat a chom unan eus ho perzhioù gwellañ.",
+"refs": [
+"Mais votre humour reste une de vos plus grandes qualités."
+],
+"hyp": "Votre peinture alors est à rester un de vos qualités les meilleures."
+},
+{
+"br": "Ne vezit dilezet gwezh ebet gantañ.",
+"refs": [
+"Il ne vous quittera jamais."
+],
+"hyp": "Il ne l'a jamais vu démissionner une seule fois avec lui."
+},
+{
+"br": "Beajoù a c'hellfe bezañ mat evit ho labour.",
+"refs": [
+"Voyager pourrait vous aider professionnellement."
+],
+"hyp": "Ce voyage pourrait être très utile pour votre travail."
+},
+{
+"br": "A-hed ar bloavezh, klaskit chom gant ur spered distan, ha derc'hel d'ho palioù.",
+"refs": [
+"Durant l'année, cherchez la sérénité et restez concentrés sur vos objectifs."
+],
+"hyp": "Le long de l'année, on cherche à rester avec un esprit calme, et à tenir à vos objectifs."
+},
+{
+"br": "Ober a reot pep tra evit en em staliañ da vat, en ho puhez personel koulz hag en ho puhez labour.",
+"refs": [
+"Vous ferez tout pour vous installer réellement, personnellement comme professionnellement."
+],
+"hyp": "Faire à chaque chose pour installer à votre vie personnelle bien, à votre vie de travail."
+},
+{
+"br": "Labourit an toaz un tammig.",
+"refs": [
+"Travaillez un peu la pâte."
+],
+"hyp": "Je travaille sur un petit morceau de pâte."
+},
+{
+"br": "Gant beg ur gontell, tresit linennoù war ar gorre.",
+"refs": [
+"Avec la pointe d'un couteau, dessinez des lignes à la surface."
+],
+"hyp": "Avec une pointe d'un crayon, dessinez des lignes sur la surface."
+},
+{
+"br": "Klaskit chom e peoc'h.",
+"refs": [
+"Cherchez le calme."
+],
+"hyp": "Rechercher à rester dans la paix."
+},
+{
+"br": "Pasianted ivez!",
+"refs": [
+"Et la patience!"
+],
+"hyp": "Il faut avoir patience aussi !"
+},
+{
+"br": "Tarzhañ ne zegaso mann ebet deoc'h.",
+"refs": [
+"Un accès de colère ne vous apportera rien."
+],
+"hyp": "Il n'y a pas d'éclat de zéro ton en toi."
+},
+{
+"br": "Ret e vo deoc'h kemer divizioù, en em zifenn, fiñval ha cheñch.",
+"refs": [
+"Il vous faudra prendre des décisions, vous défendre, bouger et changer."
+],
+"hyp": "Prends une décision, défends-toi, bouge et change."
+},
+{
+"br": "Ret e vo derc'hel mat.",
+"refs": [
+"Il vous faudra tenir bon."
+],
+"hyp": "Il est bien en train de tenir."
+},
+{
+"br": "Aesoc'h e vo an traoù deoc'h.",
+"refs": [
+"Cela vous sera plus facile."
+],
+"hyp": "C'est facile pour toi être la chose à toi."
+},
+{
+"br": "Un nebeud diaesterioù a c'hellfe c'hoarvezout en ho puhez kalon pe en ho labour.",
+"refs": [
+"Vous pourriez rencontrer quelques difficultés dans votre vie émotionnelle ou professionnelle."
+],
+"hyp": "Un peu de difficulté peut arriver dans votre vie de cœur ou dans votre travail."
+},
+{
+"br": "Arabat deoc'h en em santout re gablus ma rit fazioù.",
+"refs": [
+"Ne vous sentez pas trop coupable si vous faites des erreurs."
+],
+"hyp": "Il est interdit à celui qui est coupable de bien faire des erreurs."
+},
+{
+"br": "Ho youl da eeunaat an traoù a vo a-walc'h evit bezañ digarezet.",
+"refs": [
+"Votre volonté d'éclaircir les choses amènera le pardon."
+],
+"hyp": "Votre volonté de simplifier les choses est assez pour être excuse."
+},
+{
+"br": "Sirius-tre eo an afer-mañ.",
+"refs": [
+"Cette affaire est très sérieuse."
+],
+"hyp": "C'est un problème sérieux."
+},
+{
+"br": "Un teuliad peder fajennad zo bet gouestlet en niverenn-mañ da Vro-Euskadi.",
+"refs": [
+"This issue has devoted a four-page dossier to the Basque Country.",
+"Ce numéro a consacré un dossier de quatre pages au Pays Basque."
+],
+"hyp": "Un dossier de quatre pages est consacré dans ce numéro à la Communauté autonome du Pays basque."
+},
+{
+"br": "Sinema, kontadennoù, dañs, sonerezh, c'hoariva, barzhonegoù, kendivizoù, stajoù...",
+"refs": [
+"Du cinéma, des contes, de la danse, de la musique, du théâtre, des poèmes, des discussions, des stages..."
+],
+"hyp": "Cinéma, contes, danse, musique, théâtre, poèmes, débats, stages..."
+},
+{
+"br": "Kontet gant ur paotrig, mab d'un den gwenn ha d'ur plac'h du, e tizho an istor-mañ tud a bep seurt oadoù.",
+"refs": [
+"Cette histoire, contée par un petit garçon fils d'un homme blanc et d'une femme noire, touchera tous les âges."
+],
+"hyp": "Compte avec un petit garçon, fils d'un homme blanc et d'une femme noire, dans cette histoire-ci de gens de chaque sorte d'âge."
+},
+{
+"br": "Lakait er yenerez.",
+"refs": [
+"Mettez au réfrigérateur."
+],
+"hyp": "Mettez-le dans le réfrigérateur."
+},
+{
+"br": "En ur girin, savit da erc'h ar 4 gwenn-vi.",
+"refs": [
+"Dans une terrine, levez les quatre blancs en neige."
+],
+"hyp": "Dans un tourbillon, il y a une montée de neige sur le 4ème blanc d'œuf."
+},
+{
+"br": "Ouzhpennit ar meskaj bleud, ha goude-se an amann blotaet, meskit kaer a-benn chom hep terriñ ar vioù.",
+"refs": [
+"Ajoutez le mélange de farine, puis le beurre amolli, mélangez précautionneusement de manière à ne pas casser les œufs."
+],
+"hyp": "On ajoute le mélange de farine, et ensuite le beurre fondu, on mélange le beau pour rester sans casser les choses."
+},
+{
+"br": "An teuliad peder fajennad zo gouestlet da adunvanidigezh Breizh.",
+"refs": [
+"Le dossier de quatre pages est consacré à la réunification de la Bretagne."
+],
+"hyp": "Le dossier de quatre pages est consacré à la réunification de la Bretagne."
+},
+{
+"br": "Merket e vo poentoù ganeoc'h pa dizhoc'h harnez ar c'hoarierien all.",
+"refs": [
+"Vous marquerez des points quand vous atteindrez le harnais des autres joueurs."
+],
+"hyp": "Quand tu portes l'armure des autres joueurs, tu marques des points en chantant."
+},
+{
+"br": "Kontet e vo ar poentoù er fin gant an urzhiataer.",
+"refs": [
+"L'ordinateur comptera les points à la fin."
+],
+"hyp": "Le compte est enfin fait des points avec l'ordinateur."
+},
+{
+"br": "Meskit an hanter eus ar c'heuz gant ar c'hraoñ-kelvez pilet hag an eoul.",
+"refs": [
+"Mélangez la moitié du fromage avec les noisettes écrasées et l'huile."
+],
+"hyp": "Mes kit à moitié de fromage avec le moulin à huile."
+},
+{
+"br": "Ho pet pasianted!",
+"refs": [
+"Soyez patients!"
+],
+"hyp": "Je n'ai pas la patience !"
+},
+{
+"br": "Cheñchamantoù bras a vo evidoc'h, met ne vint ket graet trumm.",
+"refs": [
+"Vous noterez de grands changements, mais ils ne seront pas instantanés."
+],
+"hyp": "Les grands changements se produisent à un moment donné, mais ils ne se font pas instantanément."
+},
+{
+"br": "Klaskit chom e peoc'h.",
+"refs": [
+"Recherchez la paix."
+],
+"hyp": "Rechercher à rester dans la paix."
+},
+{
+"br": "Un emzalc'h doujus ha spis a zereo kalz gwelloc'h.",
+"refs": [
+"Un comportement clair et respectueux conviendra bien mieux."
+],
+"hyp": "Un comportement respectueux et clair est à beaucoup mieux."
+},
+{
+"br": "Tachennoù an arc'hant hag ar familh a vo gwarezet.",
+"refs": [
+"Le capital et la famille seront protégés."
+],
+"hyp": "Les questions d'argent et de famille seront protégées."
+},
+{
+"br": "En holl e vefe bet tizhet etre 2,1 ha 4,8 milion a dud.",
+"refs": [
+"Entre 2,1 et 4,8 millions de personnes auraient été touchées."
+],
+"hyp": "Dans tout son, il y a entre 2,1 et 4,8 millions de personnes."
+},
+{
+"br": "Kinnig a ra ar gevredigezh Kentelioù an Noz un dibenn-sizhun staj er Poulgwenn (44) d'ar Sadorn 15 ha d'ar Sul 16 a viz Meurzh 2008.",
+"refs": [
+"L'association Kenteliou an Noz propose un week-end de stage au Pouliguen (44) les samedi 15 et dimanche 16 mars 2008."
+],
+"hyp": "L'entreprise Kentelioù an Noz propose un stage de week-end à Poulgwenn (44) le samedi 15 et le dimanche 16 mars 2008."
+},
+{
+"br": "Pezhioù-c'hoari a bep seurt a vo kinniget e Konk-Kerne, Pont-Aven, Sant-Ivi, Tregon.",
+"refs": [
+"Il y aura des pièces de théâtres de toutes sortes à Concarneau, Pont-Aven, Saint-Yvi, Trégunc."
+],
+"hyp": "Les objets de jeu de chaque sorte sont proposés à Concarneau, Pont-Aven, Saint-Yvi, Trégunc."
+},
+{
+"br": "Ar re o deus ezhomm groñs eus ur c'harr-saout (4x4) evit o micher (labour-douar, labour er c'hoadoù) a vefe aotreet da gaout unan.",
+"refs": [
+"Les professionnels (agriculture, foresterie) qui nécessitent un quatre roues motrices (4x4) obtiendraient une autorisation."
+],
+"hyp": "Il a besoin très urgent d'un 4x4 pour son travail (agriculture, travail dans les bois) pour qu'il soit autorisé à en avoir un."
+},
+{
+"br": "Kenaozet e vo an degouezh er bloaz-mañ gant Park an Arvorig.",
+"refs": [
+"L'évènement sera co-organisé cette année avec le Parc d’Armorique."
+],
+"hyp": "Coorganiser le son, dans, en l'occasion du champ-ci avec Park d'Armorique."
+},
+{
+"br": "Ma n'ho peus ket lennet al lodenn gentañ er sizhun tremenet, klikit amañ evit lenn anezhi pe war Bremaik ar sizhun dremenet.",
+"refs": [
+"Si vous n'avez pas lu la première partie la semaine dernière, cliquez ici pour la lire sur le Bremaik de la semaine dernière."
+],
+"hyp": "Je n'ai pas lu la première partie de la semaine passée, cliquez ici pour la lire ou sur Bremaik de la semaine dernière."
+},
+{
+"br": "Hag int kroget da c'hounit tachenn en-dro memes tra.",
+"refs": [
+"Et ils commencèrent tout de même à regagner du terrain."
+],
+"hyp": "Et ils sont repartis sur le même terrain."
+},
+{
+"br": "Dek kilometrad a-raok ar fin, e oa daou varc'hhouarner oc'h en em gannañ evit ar plas kentañ.",
+"refs": [
+"Dix kilomètres avant la fin, deux cyclistes se battaient pour la première place."
+],
+"hyp": "Dix kilomètres avant enfin, il y avait deux cyclistes en train de se disputer la première place."
+},
+{
+"br": "Servijit diouzhtu.",
+"refs": [
+"Servez de suite."
+],
+"hyp": "Je vous servirai tout de suite."
+},
+{
+"br": "Hiziv, d'al Lun 8 a viz Meurzh, e vez lidet devezh etrebroadel ar maouezed.",
+"refs": [
+"Aujourd’hui, lundi 8 mars, est célébrée la journée internationale des femmes."
+],
+"hyp": "Aujourd'hui, le 8 mars, il est célébré la journée internationale des femmes."
+},
+{
+"br": "Hervez Burev Etrebroadel al Labour, 40 % eus an dud gopret er bed a zo merc'hed.",
+"refs": [
+"Selon le Bureau International du Travail, 40 % des salariés dans le monde sont des femmes."
+],
+"hyp": "Selon le Bureau International du Travail, 40 % des personnes salariées dans le monde sont des femmes."
+},
+{
+"br": "Met 60 % eus an dud a c'hounez nebeutoc'h eget 1 $ bemdez a zo merc'hed.",
+"refs": [
+"Mais 60% des gens qui gagnent moins d'1$ par jour sont des femmes."
+],
+"hyp": "60 % des gens gagnent moins de 1 $ tous les jours à qui sont des filles."
+},
+{
+"br": "E Frañs, e 2001, e oa bet jedet gant an EBSSA (INSEE) e veze paeet ar merc'hed, en embregerezhioù prevez hag evit memes amzer labour, tro-dro da 20 % nebeutoc'h eget ar baotred.",
+"refs": [
+"En France, en 2001, l'EBSSA (INSEE) a calculé que les filles étaient payées, dans les entreprises privées et pour même le temps de travail, autour de 20 % de moins que les garçons."
+],
+"hyp": "En France, en 2001, il était calculé avec l'INSEE que les filles étaient payées moins de 20 % que les garçons dans les entreprises privées pour le même temps de travail."
+},
+{
+"br": "Klaseloc'h e oa ar pezh kinniget e Kemper d'ar mare-mañ.",
+"refs": [
+"La pièce alors présentée à Quimper était plus classique."
+],
+"hyp": "C'est un classique, en ce moment, la proposition faite à Quimper."
+},
+{
+"br": "En dibenn-sizhun-mañ paseet e oa bet kroget kampionad ar bed an F1.",
+"refs": [
+"Le week-end passé a commencé le championnat du monde de F1."
+],
+"hyp": "Ce week-end-ci, le son a été commencé le championnat du monde de Formule 1."
+},
+{
+"br": "Peurrest ar skipailhoù a seblant pell a-walc'h eus al live avat.",
+"refs": [
+"Mais le reste des équipes semble loin du niveau."
+],
+"hyp": "Il reste à l'équipe l'apparence d'être à un niveau assez loin alors."
+},
+{
+"br": "Ur fest-deiz a vo kinniget goude an droiad er maezioù.",
+"refs": [
+"Après une ballade dans la campagne vous sera proposé un fest-deiz."
+],
+"hyp": "Un jour après la marche dans la campagne."
+},
+{
+"br": "Fellout a ra dezho e vefe savet un destenn ofisiel a-benn anzav n'eo ket doujet ouzh o gwirioù abaoe trevadennerezh Aostralia gant ar Rouantelezh.",
+"refs": [
+"Ils veulent l'obtention d'un texte officiel qui reconnaisse que leurs droits ont été bafoués depuis la colonisation de l'Australie par le Royaume."
+],
+"hyp": "Il est voulu qu'ils soient reconnus comme ayant été respectés contre leurs droits depuis la colonisation de l'Australie par le Royaume."
+},
+{
+"br": "Ar c'harotez a zle dont da vezañ tener-kenañ.",
+"refs": [
+"Les carottes doivent devenir très tendres."
+],
+"hyp": "Le ton de la carotte est à la dette de venir à être très tendre."
+},
+{
+"br": "Savet ez eus bet ur c'houlennaoueg gant tud Divskouarn eta, a-benn gouzout \"piv, petra ha penaos\" e-keñver ar c'hinnig brezhoneg d'ar bugaligoù er vro.",
+"refs": [
+"Les gens de Diskouarn ont donc monté un questionnaire pour connaitre le qui, le pourquoi et le comment de la proposition de breton aux enfants du pays."
+],
+"hyp": "Il y a eu une montée avec les gens de Divskouarn donc, pour savoir qui, quoi et comment par comparaison à la proposition bretonne pour les petits enfants dans le pays."
+},
+{
+"br": "Ret e vo kinnig 2 ganaouenn da nebeutañ hag an hollad ne ranko ket padout ouzhpenn 20 munutenn.",
+"refs": [
+"Il faudra proposer deux chansons, et le tout ne devra pas dépasser 20 minutes."
+],
+"hyp": "Il est question de la proposition de 2 chansons et que le total ne doit pas durer plus de 20 minutes."
+},
+{
+"br": "Tennit diouzh ar forn.",
+"refs": [
+"Sortez du four."
+],
+"hyp": "Retirez du four."
+},
+{
+"br": "200 den a oa bet lazhet diriaou, ha 1500 den gloazet, gant gwall-daolioù Madrid.",
+"refs": [
+"200 personnes ont été tuées jeudi, et 1500 blessées, dans les attentats de Madrid."
+],
+"hyp": "200 personnes ont été tuées jeudi, et 1500 personnes blessées, avec des coups de table de Madrid."
+},
+{
+"br": "Evit ar wech kentañ en he istor e kaso Frañs daou skipailh e kardgourfennoù kib kampioned Europa.",
+"refs": [
+"Pour la première fois de son histoire la France enverra deux équipes dans les quarts de finale de la coupe des champions d'Europe."
+],
+"hyp": "Pour la première fois dans son histoire, la France a éliminé deux équipes en quarts de finale de la coupe des champions d'Europe."
+},
+{
+"br": "Pennoù ar sindikadoù a stourm a-enep ar CPE o deus disklêriet dec'h e roent un \"ultimatom\" daou devezh d'ar gouarnamant evit lemel kinnig ar CPE.",
+"refs": [
+"Les têtes des syndicats opposés au CPE ont déclaré hier qu'ils donnaient un \"ultimatum\" de deux jours au gouvernement pour retirer le projet de loi CPE."
+],
+"hyp": "Les dirigeants des syndicats combattent contre le CPE qu'ils ont déclaré hier comme un \"ultimatum\" à deux jours pour que le gouvernement retire la proposition du CPE."
+},
+{
+"br": "En em vodañ a raio pennoù ar sindikadoù adarre hiziv evit gwelet penaos kas ar stourm war-raok.",
+"refs": [
+"Les têtes des syndicats se réuniront de nouveau aujourd'hui pour voir comment continuer la lutte."
+],
+"hyp": "Les dirigeants des syndicats se remettent en avant aujourd'hui pour voir comment le débit du combat avance."
+},
+{
+"br": "Kantikoù ha sonennoù a vo kanet er bloaz-mañ, en o zouez kantikoù gouestlet d'ar Werc'hez ha da Santez Anna.",
+"refs": [
+"Nous chanterons cette année cantiques et chansons, dont des cantiques dédiés à la Vierge et à Sainte Anne."
+],
+"hyp": "Les cantiques et les chansons ont été chantés dans cette année-ci, en leur sein des cantiques dédiés à la Vierge et à sainte Anne."
+},
+{
+"br": "Cheñch a raio spontus e vuhez abalamour d'an enklask-se.",
+"refs": [
+"Sa vie sera bouleversée par cette recherche."
+],
+"hyp": "Je change l'action effrayante de la vie à cause de cette enquête-ci."
+},
+{
+"br": "Dre veskañ ar meteier sokial ha diskouez heñvelderioù mab-den e sav ar film goulennoù dedennus-tre.",
+"refs": [
+"En mélangeant les milieux sociaux et en montrant les similarités humaines, le film pose des questions très intéressantes."
+],
+"hyp": "Par mélanger les métiers sociaux et montrer la conformité de l'homme en montée du film, intéressant très."
+},
+{
+"br": "Ijinit 'ta.",
+"refs": [
+"Imaginez."
+],
+"hyp": "Il a de l'inventivité."
+},
+{
+"br": "Meskit mat pep tra.",
+"refs": [
+"Mélangez bien tout."
+],
+"hyp": "Chaque chose est très bien."
+},
+{
+"br": "Ledit ar meskaj-se war an toaz.",
+"refs": [
+"Étalez ce mélange sur la pâte."
+],
+"hyp": "La largeur du mélange-ci est sur le pain."
+},
+{
+"br": "Kaotigell sivi a c'heller ouzhpennañ ivez.",
+"refs": [
+"On peut aussi ajouter de la confiture de fraises."
+],
+"hyp": "On peut ajouter de la confiture à la fraise aussi."
+},
+{
+"br": "Evel boaz e vo kinniget neuze a bep seurt traoù (sonerezh, c'hoariva, filmoù, arzoù a-vremañ).",
+"refs": [
+"Le programme sera comme d'habitude varié (musique, théâtre, films, arts contemporains)."
+],
+"hyp": "Comme une habitude, il sera présenté maintenant chaque sorte de chose (musique, théâtre, films, arts modernes)."
+},
+{
+"br": "Un nebeud strolladoù a vank c'hoazh er programm, kit neuze da welout al liammoù kinniget amañ dindan evit gouzout hiroc'h.",
+"refs": [
+"Quelques groupes manquent encore au programme, explorez-donc les liens ci-dessous pour en savoir plus."
+],
+"hyp": "Un petit groupe est encore à la banque, alors allez voir le lien présenté ici en dessous pour savoir plus."
+},
+{
+"br": "Ouzhpenn 200 darvoud liesseurt a vo kinniget war dachenn Frañs a-bezh.",
+"refs": [
+"Plus de 200 événements variés seront présentés dans toute la France."
+],
+"hyp": "Il y a plus de 200 événements divers qui se déroulent en France entièrement."
+},
+{
+"br": "Hag anavezout a rit an abadenn \"Mil dremm\" a vez kinniget bep sizhun war TV Breizh?",
+"refs": [
+"Connaissez-vous l'émission hebdomadaire \"Mil dremm\" [Mille visages] sur TV Breizh ?"
+],
+"hyp": "Connaissez-vous l'émission \"Mil dremm\" qui est diffusée chaque semaine sur TV Bretagne?"
+},
+{
+"br": "War an tele e tremen abred-tre d'ar Sadorn neuze, e-tro 7 eur.",
+"refs": [
+"So she's on TV very early on Saturdays, around 7 o'clock.",
+"Alors elle passe très tôt à la télé le samedi, vers 7 heures."
+],
+"hyp": "Sur le télé, il y a le dernier passage tôt ce samedi, autour de 7 heures."
+},
+{
+"br": "E gwerzh er stalioù levrioù a ginnig danvez Breizh, pe dre goumanant.",
+"refs": [
+"En vente dans les librairies de matière bretonne ou par abonnement."
+],
+"hyp": "Dans les magasins de livres, la vente de la matière sur la Bretagne est proposée à son son, ou par abonnement."
+},
+{
+"br": "Ganet eo bet e 1958 e Naoned ha marv e Pariz e 1993.",
+"refs": [
+"Elle est née à Nantes en 1958  et est morte à Paris en 1993."
+],
+"hyp": "Né en 1958 à Nantes et mort à Paris en 1993."
+},
+{
+"br": "Techet e oa al livour da skeudenniñ buhez pemdez ar 17vet kantved en e gorn-bro.",
+"refs": [
+"Le peintre était porté à représenter la vie quotidienne de son milieu au 17ᵉ siècle."
+],
+"hyp": "Un défaut de l'artiste était à représenter la vie quotidienne du 17e siècle dans son pays natal."
+},
+{
+"br": "Un \"dro bed ar sonerezh\" a zastumo war he hent 10 strollad a sono e-kerz 13vet Gouel an Erer Kozh.",
+"refs": [
+"Un \"tour du monde de la musique\" rassemblera dans son sillage 10 groupes qui se produiront à la treizième fête des \"Vieilles Charrues\"."
+],
+"hyp": "Un groupe de monde de la musique a allongé sur son chemin 10 groupes qui jouaient en possession de 13e Fête de l'Aigle Vieux."
+},
+{
+"br": "Ma fell deoc'h kemer perzh en Erer Yaouank e c'hellit lakaat hoc'h anv e-pad ur pennadig c'hoazh.",
+"refs": [
+"Si vous voulez participer aux \"Vieilles Charrues Jeunes\" vous avez encore un petit délai pour vous inscrire."
+],
+"hyp": "Mon aigle jeune prendra encore un moment ton nom."
+},
+{
+"br": "Ur stourm a ranko kenderc'hel (ha marteze dont da vezañ... nerzhusoc'h) ma fell d'ar Vretoned bezañ doujet evit pezh a sell ouzh skignañ o yezh er radio.",
+"refs": [
+"Un combat devra continuer (et peut-être prendre un peu de nerf) si les bretons veulent être respectés en ce qui concerne la diffusion radiophonique de leur langue."
+],
+"hyp": "Un combat doit continuer (et peut-être venir à) tonner si les Bretons veulent respecter l'importance de regarder diffuser leur langue à la radio."
+},
+{
+"br": "Ur pred krampouezh a vo kinniget war al lec'h.",
+"refs": [
+"Un repas de crêpes sera proposé sur place."
+],
+"hyp": "Un pré fait de crêpe est proposé sur le lieu."
+},
+{
+"br": "Kenaozet eo gant implijidi an ospital ha kevredigezhioù lec'hel.",
+"refs": [
+"Il est coorganisé avec les employés de l'hôpital et des associations locales."
+],
+"hyp": "Coorganiser est fait avec les employés de l'hôpital et les associations locales."
+},
+{
+"br": "An holl arc'hant dastumet a servijo da seveniñ raktresoù pe da brenañ dafar evit gwellaat degemer ar vugale en ospitalioù.",
+"refs": [
+"Les sommes récoltées serviront entièrement à réaliser des projets où à acheter du matériel pour améliorer les conditions d'accueil des enfants dans les hôpitaux."
+],
+"hyp": "Tout l'argent est utilisé pour réaliser des projets ou acheter du matériel pour améliorer l'accueil des enfants dans les hôpitaux."
+},
+{
+"br": "Gwelomp er sizhun-mañ peseurt strategiezhioù a vez lakaet e-pleustr gant an embregerezhioù bras-se evit mirout al labourerien-douar en o dalc'h.",
+"refs": [
+"Voyons cette semaine quelles stratégies sont pratiquées par ces grandes entreprises pour garder les agriculteurs sous leur coupe."
+],
+"hyp": "Nous voyons dans cette semaine-ci quelles stratégies sont mises en place par ces grandes entreprises pour garder les paysans dans leur maintien."
+},
+{
+"br": "Met n'eo ket sioul pep tra er palez.",
+"refs": [
+"Mais tout n'est pas tranquille dans le palais."
+],
+"hyp": "Il n'y a pas de chose tranquille dans le palais."
+},
+{
+"br": "Hervez al lec'h e vo marteze graet an dibab?",
+"refs": [
+"Le choix sera peut-être opéré selon le lieu ?"
+],
+"hyp": "Selon le lieu, est-ce qu'il a été fait le choix ?"
+},
+{
+"br": "Ar goulenn brasañ graet ganto zo krouiñ ur skoaziad arc'hant kevatal d'ar SMIC, evit ma c'hellfe bevañ en un doare aesoc'h an dud nammet betek chom hep gellout labourat.",
+"refs": [
+"Leur plus grande revendication est la création d'un soutien financier égal au SMIC pour faciliter la vie des personnes qui sont handicapées au point de pas pouvoir travailler."
+],
+"hyp": "La demande la plus importante faite par eux est de créer une subvention d'argent égale au SMIC, afin qu'ils puissent vivre de manière facile aux gens handicapés jusqu'à rester sans pouvoir travailler."
+},
+{
+"br": "E Kemper ez eo ar stourm evit ar c'helenn divyezhek a vo er jeu.",
+"refs": [
+"À Quimper c'est le combat pour le type d'enseignement bilingue qui sera en jeu."
+],
+"hyp": "Le combat à Quimper est pour l'enseignement bilingue à l'affaire."
+},
+{
+"br": "Rankout a reont bewech stourm ha stourm adarre evit rediañ Renerezh-eskopti ar c'helenn katolik da zigeriñ klasoù divyezhek nevez.",
+"refs": [
+"C'est pour eux un combat sans fin pour obliger la Direction de l'évêché de l'enseignement catholique à ouvrir des nouvelles classes bilingues."
+],
+"hyp": "Il faut devoir faire chaque fois un combat et un combat de nouveau pour obliger la direction de l'évêché du catolique à enseigner des classes bilingues neuves."
+},
+{
+"br": "E Brest, Douarnenez, Kemper, Montroulez ha Naoned e vo ivez tud bodet evit goulenn ar peoc'h etre Israel ha Palestina.",
+"refs": [
+"Il y aura aussi des rassemblements à Brest, Douarnenez, Quimper, Morlaix et Nantes pour demander la paix entre Israël et la Palestine."
+],
+"hyp": "Dans la ville de Brest, Douarnenez, Quimper, Morlaix et Nantes, il y aura aussi des gens réunis pour demander la paix entre Israël et la Palestine."
+},
+{
+"br": "Pep Kevre football amatour a zo e karg eus dibab ar c'hoarierien betek ar rummad DH hepken.",
+"refs": [
+"Chaque Ligue de football amateur est en charge de choisir les joueurs jusqu'à la catégorie DH seulement."
+],
+"hyp": "Chaque ligue de football amateur a son choix de joueurs jusqu'à la catégorie DH seulement."
+},
+{
+"br": "An dilennadegoù kanton o deus lakaet 4 departamant breton diwar 5 da vezañ renet gant an tu kleiz.",
+"refs": [
+"Les élections cantonales ont mis la gauche au pouvoir dans 4 des 5 départements bretons."
+],
+"hyp": "Les élections cantonales ont mis 4 départements bretons sous la direction de 5 côtés de gauche."
+},
+{
+"br": "Echuet eo bet tournamant ar 6 broad en dibenn-sizhun-mañ.",
+"refs": [
+"Le tournoi des 6 nations s'est fini ce week-end."
+],
+"hyp": "Le tournoi de la 6ème nation est fini en week-end-ci."
+},
+{
+"br": "Un dra all a chom da venegiñ eo ar fed ral a-walc'h ez eus bet moullet skritelloù gant an titl e brezhoneg evit ar film-mañ.",
+"refs": [
+"Une autre chose qui reste à mentionner est le fait assez rare que des affiches ont été imprimées pour ce film avec le titre en breton."
+],
+"hyp": "Il y a une chose rare qui a été mentionnée, c'est que le titre en breton a été imprimé pour ce film-ci."
+},
+{
+"br": "Koustañ a ra daou euro mui ar frejoù post.",
+"refs": [
+"Il en coûte deux euros plus les frais d'envoi."
+],
+"hyp": "Cela coûte deux euros de plus au frais de poste."
+},
+{
+"br": "Er mod-se eo bet saveteet gouenn \"yer-koukoug Bro-Roazhon\" pe an deñved bihan eus Enez Eusa.",
+"refs": [
+"C'est ainsi qu'a été sauvée la race \"poule-coucou du pays de Rennes\" ou des petits moutons de Ouessant."
+],
+"hyp": "Dans ce mode, il y a été sauvé la race \"poule-coucou du Pays de Rennes\" ou le petit oiseau de l'île d'Ouessant."
+},
+{
+"br": "Met chom a ra bresk-tre an traoù memes tra.",
+"refs": [
+"Mais cela reste tout de même très fragile."
+],
+"hyp": "Je reste très près de la chose fragile."
+},
+{
+"br": "Evit an 23e gwech e vo aozet ar gouel-se e Sant-Brieg.",
+"refs": [
+"Cette fête sera organisée à Saint-Brieux pour la 23ème fois."
+],
+"hyp": "La fête est organisée pour la 23e fois à Saint-Brieuc."
+},
+{
+"br": "Goude gerioù fromus ar ganerez Nolwenn Korbell e oa bet kaset an dibunadeg war-raok gant startijenn liseidi ha skolajidi an hentad kelenn dre soubidigezh.",
+"refs": [
+"Après les mots émouvants de la chanteuse Nolwenn Korbell, l'énergie des lycéens et collégiens de l'enseignement par immersion a mis en branle le défilé."
+],
+"hyp": "Après les mots émouvants de la chanteuse Nolwenn Korbell, il y eut un envoi en avant de la manifestation avec un dynamisme de lycéens et d'étudiants du circuit d'enseignement par immersion."
+},
+{
+"br": "Da eil e vez erlec'hiet genoù liesseurt-kenañ gant un doare gen hepken.",
+"refs": [
+"Ensuite on change des gènes très divers par un seul gène."
+],
+"hyp": "Il y a un seul ton, à deuxième ou à aide, si c'est très divers, avec une seule manière."
+},
+{
+"br": "Dimerc'her e c'hoario skipailh Roazhon a-enep Lyon.",
+"refs": [
+"On Wednesday the Rennes team will play against Lyon.",
+"Mercredi l'équipe de Rennes jouera contre Lyon."
+],
+"hyp": "Mercredi son équipe de Rennes contre Lyon."
+},
+{
+"br": "Implijidi an ospital, kenwerzherien Kreiz-Breizh, dilennidi ha tud ar vro, o labourat pe war o leve, a oa bodet holl evit goulenn e virfe ospital Karaez holl e servijoù.",
+"refs": [
+"Employés de l'hôpital, commerçants du Centre Bretagne, élus comme gens du pays, actifs ou retraités, étaient tous regroupés pour demander le maintien des services de l'hôpital de Carhaix."
+],
+"hyp": "Les commerçants du Centre Bretagne, les élus et les gens du pays, ou bien ceux qui sont en retraite, se sont réunis pour demander à conserver tous les services de l'hôpital de Carhaix."
+},
+{
+"br": "Disklêriet en deus Kristian Troadeg, maer Karaez ha prezidant kuzul-verañ an ospital, e oa ret derc'hel gant ar stourm.",
+"refs": [
+"Christian Troadec, maire de Carhaix et président de conseil de gestion de l'hôpital, a déclaré qu'il était nécessaire de poursuivre le combat."
+],
+"hyp": "Kristian Troadeg, maire de Carhaix et président du conseil de gestion de l'hôpital, a déclaré qu'il fallait tenir le combat."
+},
+{
+"br": "D'ar sadorn 5 ha Sul 6 a viz Ebrel e vo aozet e Brest ul lodenn eus kampionad Bro-C'hall kentañ rummad mell-droad war gador-ruilh.",
+"refs": [
+"Une partie du championnat de la France première catégorie de football sur fauteuil roulant sera organisée à Brest les samedi 5 et dimanche 6 avril."
+],
+"hyp": "Le premier tournoi de football de la première catégorie du championnat de France sera organisé le samedi 5 et le dimanche 6 avril à Brest."
+},
+{
+"br": "Koulskoude e tiviz Francis pediñ e zaou vreur d'ober ur veaj speredel e bro Indez e-pad ur miz.",
+"refs": [
+"Pourtant Francis décide d'inviter ses deux frères à faire un voyage spirituel d'un mois en Inde."
+],
+"hyp": "Malgré son désir, Francis a invité deux frères à faire un voyage spirituel dans le pays des Indes pendant un mois."
+},
+{
+"br": "Evel-just e c'hoarvezo ganto ur bern traoù iskis ha dic'hortoz o do pouez ha levezon war o darempredoù.",
+"refs": [
+"Naturellement il leur arrivera un tas de choses étranges et inattendues qui pèseront sur leurs relations et y laisseront leur trace."
+],
+"hyp": "Naturellement, je vois avec eux un tas de choses étranges et inattendues, oh, leur poids et leur influence sur leurs relations."
+},
+{
+"br": "Kinniget e vo gant Mirdi ar Faoued ouzhpenn 130 luc'hskeudenn ha skeudenn, bet graet e-kerzh an 19vet kantved, e Breizh.",
+"refs": [
+"Le Musée du Faouët va proposer plus de 130 photographies et images réalisées durant le 19ème siècle en Bretagne."
+],
+"hyp": "L'offre est faite par le musée de Faoued en plus de 130 photographies et images, réalisées pendant le 19e siècle, en Bretagne."
+},
+{
+"br": "Tu vo da welet labourioù luc'hskeudennerien gentañ ar vro koulz hag ur rummad skeudennoù \"touristel\" brudet-tre e fin an 19vet kantved.",
+"refs": [
+"On pourra voir les travaux des premiers photographes du pays ainsi qu'une catégorie d'images \"touristiques\" très célèbres à la fin du 19ème siècle."
+],
+"hyp": "Vous voyez du côté du pays, à ton ton, les premiers travaux de photographe très réputés touristiques enfin au 19e siècle."
+},
+{
+"br": "Displegañ a reer en diskouezadeg diaesterioù teknikel al luc'hskeudennerien hag o freder arzel ivez.",
+"refs": [
+"On explique dans l'exposition les difficultés techniques des photographes ainsi que leur réflexion artistique."
+],
+"hyp": "L'explication des difficultés techniques des photographes est dépliée à l'exposition."
+},
+{
+"br": "Ho puhez karantez a vo disheñvel.",
+"refs": [
+"Votre vie amoureuse changera."
+],
+"hyp": "Mon amour est différent."
+},
+{
+"br": "Da eil e c'helloc'h stabilaat an traoù da vat ha diskuizhañ un tamm.",
+"refs": [
+"Ensuite vous pourrez vraiment vous stabiliser et prendre un peu de repos."
+],
+"hyp": "Voici la traduction française de la phrase bretonne :"
+},
+{
+"br": "Gouest e vioc'h da gas ho raktresoù da vat !",
+"refs": [
+"Vous serez capable de réaliser vos projets !"
+],
+"hyp": "Vous êtes très capable d'accomplir vos projets !"
+},
+{
+"br": "An dud a labour ganeoc'h a vo souezhet ha plijet gant hoc'h emzalc'h.",
+"refs": [
+"Vos collègues seront surpris et ravis de votre comportement."
+],
+"hyp": "Les gens sont à la peine de chanter avec toi, ils sont surpris et agréés par ton comportement."
+},
+{
+"br": "Disklêriet en deus e oa nec'het gant ar feulster na glote ket gant mennozhioù ar C'hoarioù Olimpek.",
+"refs": [
+"Il a déclaré qu'il était affligé par la violence qui ne correspondait pas aux valeurs des Jeux Olympiques."
+],
+"hyp": "Il a déclaré avoir été blessé par la violence, mais pas comme idée des Jeux Olympiques."
+},
+{
+"br": "Miliadoù a dud a oa deuet da vanifestiñ dec'h er gêr-benn saoz evit skoazellañ tud Tibet gwasket gant gouarnamant Sina.",
+"refs": [
+"Des milliers de personnes étaient venus manifester hier dans la capitale anglaise en soutien aux tibétains opprimés par le gouvernement chinois."
+],
+"hyp": "Des milliers de personnes sont venues manifester hier à la capitale anglaise pour aider les Tibétains pressés par le gouvernement chinois."
+},
+{
+"br": "Boazet omp bremañ da welet milinoù-tredan a ya en-dro gant an avel e Breizh.",
+"refs": [
+"Nous sommes maintenant habitués à voir des éoliennes en Bretagne."
+],
+"hyp": "C'est une habitude d'être maintenant à voir les moulins électriques à aller de nouveau avec le vent en Bretagne."
+},
+{
+"br": "Met n'eo ket alies e vez klevet komz eus ar re a c'heller lakaat er mor.",
+"refs": [
+"Mais on n'entend pas souvent parler de celles que l'on peut mettre en mer."
+],
+"hyp": "Il n'est pas souvent entendu parler de ceux que l'on met à la mer."
+},
+{
+"br": "Gant redoù an dour pe gant al lanvioù e c'hellont bezañ lakaet da dreiñ.",
+"refs": [
+"Elles peuvent être mues par les courants marins ou par les marées."
+],
+"hyp": "Avec la marée ou avec l'eau, ils peuvent être mis à traduire."
+},
+{
+"br": "E miz Even 1998 e oa aet diwar wel Eric Tabarly war vor.",
+"refs": [
+"Eric Tabarly a disparu en mer en juin 1998."
+],
+"hyp": "En juin 1998, il était parti de la vue d'Eric Tabarly sur la mer."
+},
+{
+"br": "Antronoz e vo c'hoariet ar gourfenn adalek 5e g.m.",
+"refs": [
+"La finale sera jouée le lendemain à partir de 17h."
+],
+"hyp": "Demain, elle sera au jeu final à partir de 5 heures du soir."
+},
+{
+"br": "An abadenn nemeti er c'hwec'hkorn e vo.",
+"refs": [
+"Ce sera le seul match dans l'hexagone."
+],
+"hyp": "La deuxième émission dans l'hexagone sera."
+},
+{
+"br": "An teuliad peder fajennad zo gouestlet en niverenn-mañ da zisoc'hoù dilennadegoù kêr ha kanton 2008 e Breizh.",
+"refs": [
+"The four-page dossier in this issue is dedicated to the results of the 2008 municipal and cantonal elections in Brittany.",
+"Le dossier de quatre pages est dédié dans ce numéro aux résultats des élections municipales et cantonales 2008 en Bretagne."
+],
+"hyp": "Le dossier de quatre pages est consacré dans ce numéro à l'élection de la ville et du canton 2008 en Bretagne."
+},
+{
+"br": "Ne c'heller ket mui komz a hiniennoù pe a strolladoù bihan lezet d'ober ar pezh a garont.",
+"refs": [
+"On ne peut plus parler un-à-un ou en petits groupes d'autonomie laissés à leurs envies."
+],
+"hyp": "Il n'est plus permis de parler à des individus ou à des petits groupes qui se trouvent dans la cour pour faire ce qui est important pour les parents."
+},
+{
+"br": "Start a-walc'h eo buhez an dud er gêriadenn-se.",
+"refs": [
+"La vie des gens dans ce village est assez difficile."
+],
+"hyp": "La vie des gens est assez difficile dans ce village."
+},
+{
+"br": "Ur film a roio levenez d'an holl en desped da bep tra.",
+"refs": [
+"It's still a movie that will delight everyone.",
+"C'est un film qui ravira tout le monde malgré tout."
+],
+"hyp": "Un film est à ton bonheur dans le ton de chaque chose."
+},
+{
+"br": "Hemañ a ginnigo un veaj en amzer war-zu ar bloavezhioù 60 e saloñs ha kegin an daou haroz, bepred prest da ijinañ ur sotoni nevez.",
+"refs": [
+"Il proposera un voyage dans le temps vers les années 60 dans les salon et cuisine des deux héros, toujours prêts à inventer une nouvelle sottise."
+],
+"hyp": "Celui-ci va suggérer un voyage dans le temps vers les années 60 dans le salon et la cuisine des deux héros, toujours prêt à inventer une nouvelle sottise."
+},
+{
+"br": "Ur sizhunvezh c'hoazh...",
+"refs": [
+"Encore une semaine..."
+],
+"hyp": "Une semaine encore..."
+},
+{
+"br": "E niverenn miz Ebrel ar gelaouenn Bremañ e c'hellit lenn soñjoù ar strolladoù dilennet e Kuzul-rannvro Breizh war an danvezioù-se.",
+"refs": [
+"Dans le numéro d'avril du magazine Bremañ vous pouvez lire les positions des groupes élus dans le Conseil régional de Bretagne sur ces sujets."
+],
+"hyp": "Dans le numéro du mois d'avril de la revue Bremañ, on peut lire les pensées des groupes élus au Conseil régional de Bretagne sur ce sujet."
+},
+{
+"br": "Tro Bro Leon, savet e 1984, a oa da gentañ ur redadeg mirc'hi-houarn evit an dud na oant ket a-vicher.",
+"refs": [
+"Le tour du Léon, créé en 1984, était initialement une course de vélos amateurs."
+],
+"hyp": "Le Tour de Bretagne, créé en 1984, était à l'origine une course cycliste pour les personnes qui ne sont pas des professionnels."
+},
+{
+"br": "Tro-dro da vourk Lanniliz e vez aozet Tro Bro Leon bewech.",
+"refs": [
+"Le tour du Léon est toujours organisé autour du bourg de Lannilis."
+],
+"hyp": "Autour du bourg de Lannilis, il y a une organisation organisée chaque fois pour le Tour de Bretagne."
+},
+{
+"br": "Disul e vo aozet Tro Bro Leon 2007.",
+"refs": [
+"Dimanche aura lieu le Tour du Léon 2007."
+],
+"hyp": "Le dimanche est organisé Tour de Bretagne 2007."
+},
+{
+"br": "Digresket eo an niver an dud o kemer perzh er votadeg eus 4 foent keñveriet gant mouezhiadeg 2006.",
+"refs": [
+"Le nombre de votants aux élections a décru de 4 points comparé au vote de 2006."
+],
+"hyp": "La baisse est de 4 fois moins importante que le vote de 2006."
+},
+{
+"br": "Betek an 8 Even e vo kinniget \"Chanterioù\" er C'harter e Kemper.",
+"refs": [
+"\"Chantiers\" est ouvert jusqu'au 8 juin au Quartier à Quimper."
+],
+"hyp": "Jusqu'au 8 juin, il y aura une proposition de chantier dans le quartier de Quimper."
+},
+{
+"br": "Digeriñ a ra an diviz war ar perzh a vez roet hiriv d'an arzourien.",
+"refs": [
+"It opens the discussion on the role that is given to artists today.",
+"Il ouvre la discussion sur le rôle qui est aujourd’hui donné aux artistes."
+],
+"hyp": "Ouvrir à la décision sur la qualité qui est donnée aujourd'hui aux artistes."
+},
+{
+"br": "Kalz risklusoc'h e vo beaj FK Lannuon e gourenez Kraozon.",
+"refs": [
+"Le voyage de FK Lannuon dans la presqu'île de Crozon sera beaucoup plus dangereux."
+],
+"hyp": "Beaucoup de voyages dangereux se feront en Lannion dans la presqu'île de Crozon."
+},
+{
+"br": "Un ugent den bennak zo bet lazhet ha meur a gant den gloazet zo.",
+"refs": [
+"Quelques vingt personnes ont été tuées et plus de cent personnes blessées."
+],
+"hyp": "Un grand nombre de gens quelconques ont été tués et beaucoup d'autres ont été blessés."
+},
+{
+"br": "Un droidigezh c'hallek a vo dav kas gant al lizher.",
+"refs": [
+"Une traduction en français sera requise avec la lettre."
+],
+"hyp": "Une traduction française est nécessaire pour l'envoi de la lettre."
+},
+{
+"br": "An destenn a rank bezañ etre 10 ha 30 linenn.",
+"refs": [
+"Le texte doit faire entre 10 et 30 lignes."
+],
+"hyp": "Le texte doit être traduit en français comme suit :"
+},
+{
+"br": "Gwelet hon eus pegen bras e oa an dislavar etre diskleriadennoù ar gouarnamant diwar-benn an endro hag ar pezh a veze graet gantañ.",
+"refs": [
+"Nous avons pu mesurer la distance entre les déclarations du gouvernement au sujet de l'environnement et ses actions."
+],
+"hyp": "On a vu comme c'était important l'opposition entre les décisions du gouvernement au sujet de l'environnement et ce qu'il faisait avec lui."
+},
+{
+"br": "Fentus eo pa soñjer e c'hallfe bezañ degemeret e Gwened er mizioù a zeu ar... Paris Sant-Jermen marteze.",
+"refs": [
+"C'est comique quand on pense que Vannes pourrait peut-être accueillir prochainement... le Paris-Saint-Germain."
+],
+"hyp": "C'est drôle d'être peut-être accueilli à Gwen en mois qui viennent du Paris Saint-Germain peut-être."
+},
+{
+"br": "Un nebeud mizioù a chom deoc'h neuze evit dont a-benn da vont e-barzh unan eus oberennoù pennañ istor ar rock.",
+"refs": [
+"Il vous reste donc quelques mois pour arriver à intégrer une des œuvres principales de l'histoire du rock."
+],
+"hyp": "Un peu de mois est resté à toi depuis alors pour venir à bout de l'un des œuvres principales de l'histoire du rock."
+},
+{
+"br": "D'an 18 a viz Ebrel e oa bet lakaet da dalvezout en Europa al lezenn nevez diwar-benn penaos heuliañ an OGM ha menegiñ anezhe war an tikedennoù.",
+"refs": [
+"La nouvelle loi de traçage et mention des OGM sur les étiquettes a été ratifiée ce 18 avril."
+],
+"hyp": "Le 18 avril, une loi nouvelle concernant la manière de suivre les OGM et de les mentionner sur les étiquettes a été mise en vigueur en Europe."
+},
+{
+"br": "Sellit ouzh an tikedennoù eta da c'houzout petra zo e-barzh ar pezh a brenit.",
+"refs": [
+"Regardez-donc les étiquettes pour savoir le contenu de ce que vous achetez."
+],
+"hyp": "Je regarde les petites choses donc je veux savoir quoi il y a à l'intérieur de la pièce qu'on a acheté."
+},
+{
+"br": "Souezhus e vefe eta gwelet ur gall o c'hounit an tournamant er bloaz-mañ.",
+"refs": [
+"Il serait donc étonnant de voir un Français gagner le tournoi cette année."
+],
+"hyp": "C'est étonnant qu'il y ait vu un Français à leur tournoi l'an dernier."
+},
+{
+"br": "Adarre a c'houlenner a wir galon, hag a vo graet moarvat.",
+"refs": [
+"Nous demandons de nouveau sincèrement, et serons sans doute exaucés."
+],
+"hyp": "Il faut recommencer à faire ce qui est juste, et cela sera certainement fait."
+},
+{
+"br": "Er bloavezh 2057, emañ heol hon c'hoskoriad o vervel.",
+"refs": [
+"En 2057 se meurt l'étoile de notre système solaire."
+],
+"hyp": "Dans l'année 2057, le soleil est en train de mourir."
+},
+{
+"br": "Kaset eo skipailh ICARUS II en egor da gas ur vombezenn nukleel en Heol evit ma c'hanfe ur steredenn nevez diwarnañ.",
+"refs": [
+"L'équipe d'ICARUS II est envoyée dans l'espace pour projeter une bombe nucléaire dans le Soleil pour que naisse de lui une nouvelle étoile."
+],
+"hyp": "L'envoi est l'équipe ICARUS II dans l'espace pour lancer un missile nucléaire vers le soleil afin de faire chanter une nouvelle étoile à partir de lui."
+},
+{
+"br": "Ne vo ket aes an traoù evito siwazh...",
+"refs": [
+"Hélas les choses ne seront pas faciles pour eux..."
+],
+"hyp": "Il n'y a pas de choses qui vont bien pour eux, hélas."
+},
+{
+"br": "Ha ne cheñch ket an traoù e 2007.",
+"refs": [
+"Et la situation ne change pas en 2007."
+],
+"hyp": "Il n'y a pas eu de changement en 2007."
+},
+{
+"br": "Ar Yaou da noz a vo gouestlet, evel warlene, d'ar sonerezh gall.",
+"refs": [
+"Thursday evening will be dedicated, like last year, to French music.",
+"Le jeudi soir sera dédié, comme l'année dernière, à la musique française."
+],
+"hyp": "Le jeudi soir est consacré, comme l'an dernier, à la musique française."
+},
+{
+"br": "Pedet eo an holl da lidañ 30 vloaz skolioù Diwan.",
+"refs": [
+"Les écoles Diwan invitent toutes et tous à célébrer leurs 30 ans."
+],
+"hyp": "Le monde entier est à célébrer 30 ans d'écoles Diwan."
+},
+{
+"br": "Start e vo ober an dibab!",
+"refs": [
+"Il sera difficile de choisir !"
+],
+"hyp": "Il faut choisir l'action !"
+},
+{
+"br": "Kinniget e vo ivez ur romant nevez savet gant skolidi Diwan, un dastumad skridoù 30 linenn, savet gant 30 den diwar-benn ar skolioù brezhonek...",
+"refs": [
+"Les écoliers Diwan présenteront aussi un nouveau roman qu'ils ont créé, un recueil de textes de 30 lignes écrits par 30 personnes sur les écoles bretonnes."
+],
+"hyp": "L'offre est faite aussi d'un roman nouveau présenté par les élèves de Diwan, une collection d'écrits de 30 lignes, présentée par 30 personnes au sujet des écoles bretonnes."
+},
+{
+"br": "En Euskadi, Okitania, Korsika ... e vo kinniget obererezhioù tro-dro d'an darvoud-mañ en holl yezhoù.",
+"refs": [
+"Des œuvres seront présentées à l'occasion de cet évènement dans toutes les langues au Pays Basque, en Occitanie, en Corse..."
+],
+"hyp": "Dans le Pays Basque, l'Occitanie, la Corse... on présente des activités autour de cet événement dans toutes les langues."
+},
+{
+"br": "Perak eo mat?",
+"refs": [
+"Pourquoi est-elle bien ?"
+],
+"hyp": "Pourquoi c'est bien ?"
+},
+{
+"br": "Tri fezh-c'hoari e brezhoneg a vo kinniget d'an 10, 19 ha 24.",
+"refs": [
+"Trois pièces de théâtre en breton seront présentées les 10, 19 et 24."
+],
+"hyp": "Trois jeux de société en breton seront proposés aux 10, 19 et 24."
+},
+{
+"br": "An holl a oar dija piv a zeuy da Gerampuilh d'ar Yaou 20, setu kenkoulz eo lakaat ar gaoz war ar peurrest eus ar gouel.",
+"refs": [
+"Tout le monde sait déjà qui viendra à Kerampuilh le jeudi 20, donc autant parler du reste de la fête."
+],
+"hyp": "Tout le monde est déjà au courant de qui viendra à Kerampuilh le jeudi 20, voilà aussi bien ce que l'on met sur la conversation sur le reste de la fête."
+},
+{
+"br": "M'ho pez c'hoant da gemer perzh en ur stourm sokial pe bolitikel, e vo ar bloavezh mat evit kregiñ e-barzh.",
+"refs": [
+"Si vous avez envie de prendre part à une lutte sociale ou politique, ce sera la bonne année pour commencer."
+],
+"hyp": "Je ne sais pas si je vais commencer à prendre part à ce combat social ou politique, c'est à voir si ce sera une bonne année pour cela."
+},
+{
+"br": "War tachenn al labour e vo mat-kenañ lodenn gentañ 2006.",
+"refs": [
+"Côté professionnel, le début de 2006 s'annonce favorable."
+],
+"hyp": "Sur le terrain du travail, il y a une très bonne partie première de 2006."
+},
+{
+"br": "Sirius ha kempenn, gounit a reoc'h fiziañs ar re all.",
+"refs": [
+"Sérieux et ordonné, vous gagnerez la confiance des autres."
+],
+"hyp": "Sirius et les autres, je fais confiance à ceux qui sont ordonnés."
+},
+{
+"br": "Ur sinadeg a zo bet kinniget zoken evit ma vefe paouezet d'ober ganto.",
+"refs": [
+"Il a même été proposé une pétition pour cesser leur utilisation."
+],
+"hyp": "Un dictionnaire donne le sens de certains mots, sous la forme : mot = lemme : sens possibles."
+},
+{
+"br": "E-pad an hañv e kinnigo Kamp Etrekeltiek Ar Vrezhonegerion e 60vet staj.",
+"refs": [
+"\"Kamp Etrekeltiek ar Vrezhonegerion\" proposera son 60ème stage cet été."
+],
+"hyp": "Pendant l'été, en stage au camp interceltique des Bretons, il a fait 60 ans."
+},
+{
+"br": "Kentelioù war implij ar video a vo kinniget e-pad an eil sizhunvezh.",
+"refs": [
+"Il proposera des leçons sur l'utilisation de la vidéo pendant la deuxième semaine."
+],
+"hyp": "Les cours seront présentés sur l'emploi de la vidéo pendant la deuxième semaine."
+},
+{
+"br": "Kaset e vo ar programm resis gant an aozerien d'an dud dedennet.",
+"refs": [
+"Les organisateurs enverront le programme détaillé aux intéressés."
+],
+"hyp": "Le courant est dans l'envoi du programme précis avec l'auteur des gens intéressés."
+},
+{
+"br": "An teuliad peder fajennad zo gouestlet en niverenn-mañ d'an dud nammet.",
+"refs": [
+"Le dossier de quatre pages est consacré dans ce numéro aux personnes handicapées."
+],
+"hyp": "Ce dictionnaire est consacré à la personne handicapée."
+},
+{
+"br": "Mankout a ra an awen da broduerien filmoù sinema ar Stadoù-Unanet, anat eo.",
+"refs": [
+"Il est évident que les producteurs de films de cinéma aux États-Unis sont en panne d'inspiration."
+],
+"hyp": "Il manque à les producteurs de films américains, c'est évident."
+},
+{
+"br": "E 2002 e oa bet gwerzhet 15 % eus an dilhad er chadennoù bras-se.",
+"refs": [
+"15% des habits vendus en 2002 l'ont été par ces grandes chaînes."
+],
+"hyp": "En 2002, il y avait été vendu 15 % des vêtements dans les chaînes de grands magasins là."
+},
+{
+"br": "Hervez kont eo bet kresket ar c'heitad-mañ a 50 % en daou vloaz diwezhañ, ar pezh a gas betek tost ur c'hard eus ar marc'had.",
+"refs": [
+"Cette moyenne a apparemment augmenté de 50% ces deux dernières années, ce qui représente jusqu'à près du quart du marché."
+],
+"hyp": "Selon le compte, il y a augmenté la moyenne-ci de 50 % en deux ans derniers, ce qui a conduit à un prix proche d'un quart du marché."
+},
+{
+"br": "Er bloavezhioù 80, e Sina",
+"refs": [
+"Dans les années 80, en Chine"
+],
+"hyp": "Dans les années 80, en Chine."
+},
+{
+"br": "Mignoniezh a sav etre an div blac'h yaouank, ha karantez zoken...",
+"refs": [
+"Les deux jeunes filles se prennent d'amitié, et même d'amour..."
+],
+"hyp": "L'amitié est montée entre les deux filles jeunes, et l'amour même..."
+},
+{
+"br": "Mat-tre eo an disoc'h.",
+"refs": [
+"Le résultat est très bon."
+],
+"hyp": "C'est un très bon résultat."
+},
+{
+"br": "Poanius, trist ha tener",
+"refs": [
+"Pénible, triste et tendre"
+],
+"hyp": "C'est pénible d'être triste et tendre."
+},
+{
+"br": "Dimeurzh tremenet eo aet an traoù war-raok en Iwerzhon an Hanternoz.",
+"refs": [
+"La situation a évolué mardi dernier en Irlande du Nord."
+],
+"hyp": "Mardi dernier, il est allé en Irlande du Nord."
+},
+{
+"br": "Disklêriet en deus ar pastor 81 bloaz e oa Iwerzhon an Hanternoz o voulc'hañ ur maread a beoc'h.",
+"refs": [
+"Le pasteur de 81 ans a déclaré que l'Irlande du Nord était en train d'entamer une ère de paix."
+],
+"hyp": "Le pasteur a déclaré avoir 81 ans en Irlande du Nord qui entamait une époque de paix."
+},
+{
+"br": "Ur film dudius eo neuze, met hep a-walc'h a bersonelezh evit ma vefe dispar.",
+"refs": [
+"C'est donc un film divertissant, mais sans assez de personnalité pour sortir du lot."
+],
+"hyp": "Un film intéressant est alors, mais sans assez de personnalité pour être super."
+},
+{
+"br": "Skipailh Frañs, a veze sellet outañ evel ouzh unan kreñv, n'eo ket bet d'al live gortozet.",
+"refs": [
+"L'équipe de France, qui passait pour solide, n'a pas eu le niveau attendu."
+],
+"hyp": "L'équipe de France, elle est regardée comme contre un fort, elle n'est pas à ce niveau attendu."
+},
+{
+"br": "Cheñchet o deus, met e gwirionez n'o deus ket cheñchet.",
+"refs": [
+"Ils ont changé, mais sans changer en vérité."
+],
+"hyp": "Il a changé son métal, mais il n'a pas changé la vérité."
+},
+{
+"br": "Poazhit war an daou du.",
+"refs": [
+"Cuisez des deux côtés."
+],
+"hyp": "Cuit sur le deuxième novembre."
+},
+{
+"br": "Mirit a-gostez.",
+"refs": [
+"Réservez."
+],
+"hyp": "Conservez de côté."
+},
+{
+"br": "Meskit an daou zoare toaz.",
+"refs": [
+"Mélangez les deux pâtes différentes."
+],
+"hyp": "Je mets la pâte de deux manières."
+},
+{
+"br": "Un tañva eus he labour abaoe miz Meurzh 2005 a zo lakaet war wel aze, gant skeudennoù ha skritelloù arouezius eus al liammoù bet skoulmet etre he obererezhioù.",
+"refs": [
+"On peut y voir un avant-goût de son travail depuis mars 2005, avec des images et des affiches représentatives des liens entre ses œuvres."
+],
+"hyp": "Depuis un mois, un goûter de son travail depuis le mardi 2005 a été mis en place là, avec des images et des affiches significatives des liens conclus entre ses activités."
+},
+{
+"br": "E penn-kentañ ar sizhun dremenet ez eus tremenet un destenn evit ma vefe paouezet da dabutal diwar-benn al lezenn.",
+"refs": [
+"Un texte a circulé en début de semaine passée pour prévenir qu'ait lieu le débat sur la loi."
+],
+"hyp": "Au début de la semaine dernière, il y a eu un article pour savoir si on allait cesser de débattre au sujet de la loi."
+},
+{
+"br": "Adwelet eo bet hounnezh, met n'eus bet cheñchet netra enni, hag evel-se ne savo tabut ebet war ar 56 testenn-kemm a vez kinniget.",
+"refs": [
+"Elle a été revue, mais sans modification, prévenant ainsi le débat sur les 56 amendements proposés."
+],
+"hyp": "Il faut revoir cela, il est celui-là, mais il n'y a pas eu de changement en lui, et comme ça il n'y a pas eu de dispute sur le texte de changement qui est proposé."
+},
+{
+"br": "Emañ ar PS o vont da sevel klemm dirak al lezenn, hervezañ n'eo ket diouzh al lezenn ober seurt traoù.",
+"refs": [
+"The PS will file a complaint, this being illegal according to it.",
+"Le PS portera plainte, ceci étant illégal selon lui."
+],
+"hyp": "Le PS est là pour aller construire une plainte devant la loi, selon la loi, il ne fait pas des choses de ce genre."
+},
+{
+"br": "Evel-se e vo aesoc'h lakaat hon evezh war ar c'hanaouennoù.",
+"refs": [
+"Nous pourrons ainsi plus facilement nous concentrer sur les chansons."
+],
+"hyp": "C'est comme ça qu'il est facile de mettre notre attention sur les chansons."
+}
+]

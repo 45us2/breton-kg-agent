@@ -24,7 +24,7 @@ def lookup(form: str, prev: str = "", next: str = "") -> list[dict]:
 @mcp.tool()
 def lemmatise(sentence: list[str]) -> list[dict]:
     """Lemma of each word of a Breton sentence, given as a list of words: graph first, unknown words analysed on the spot."""
-    lemmas = evaluate.lemmatise([[(w, "") for w in sentence]], None, kg, freq if kg.examined else None)[0][0]
+    lemmas = evaluate.lemmatise(sentence, kg, freq if kg.examined else None)[0]
     return [{"form": w, "lemma": l} for w, l in zip(sentence, lemmas)]
 
 

@@ -3,3 +3,4 @@ networkx>=3.2,<4
 datasets>=2.19,<6
 mcp>=1.2,<2
 gradio>=4.40,<7
+sacrebleu>=2.3,<3

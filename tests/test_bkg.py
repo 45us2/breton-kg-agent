@@ -1,6 +1,7 @@
 """python -m unittest discover tests      no API key and no request needed"""
-import collections, unittest
-from bkg import team
+import collections, tempfile, unittest
+from unittest import mock
+from bkg import react, team
 from bkg.corpus import SPLITS, load_ud, norm
 from bkg.kg import KG
 from bkg.tools import demutate, related, strip_suffix, verb_candidates
@@ -51,6 +52,20 @@ class Agent(unittest.TestCase):
 
     def test_answers_one_object(self):
         self.assertEqual(team.answers('{"1": "tad", "2": null}'), {"1": "tad", "2": None})
+
+
+    def test_react_loop_must_conclude(self):
+        """Real MCP server, false LLM that repeats the same call until it is only given give_lemma."""
+        class Llm:
+            model = "test"
+
+            def call_tool(self, messages, tools, only=None):
+                return {"tool": only, "args": {"lemma": "tad"}} if only else {"tool": "demutate", "args": {"form": "zad"}}
+
+        with tempfile.TemporaryDirectory() as logs, mock.patch.object(react, "LOG", logs):
+            lemma, steps = react.solve_all([("zad", "e zad")], Llm())[0]
+        self.assertEqual((lemma, len(steps)), ("tad", 4))
+        self.assertIn('"radical": "tad"', steps[0]["observation"])
 
 
 class Data(unittest.TestCase):

@@ -1,5 +1,6 @@
 """Gold data (UD_Breton-KEB) and raw corpus (Breton Wikipedia, filtered against the UD sentences)."""
-import collections, gzip, json, os, re, urllib.request
+import collections, gzip, json, os, re, ssl, urllib.request
+import certifi
 
 DATA = os.environ.get("BKG_DATA", "data")
 UD_URL = "https://raw.githubusercontent.com/UniversalDependencies/UD_Breton-KEB/master/br_keb-ud-test.conllu"
@@ -13,7 +14,12 @@ def norm(w):
 def _fetch(path, url):
     if not os.path.exists(path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        urllib.request.urlretrieve(url, path)
+        context = ssl.create_default_context()
+        context.load_verify_locations(certifi.where())        # Python on macOS comes without certificates
+        with urllib.request.urlopen(url, context=context) as r:
+            data = r.read()
+        with open(path, "wb") as f:                           # only once the download is complete
+            f.write(data)
     with open(path, encoding="utf-8") as f:
         return f.read()
 

@@ -112,13 +112,14 @@ def lemmatise_react(part, llm, kg, kg_version):
 
 def evaluate(system, split_name, bs=15, kg_version=DEFAULT, unknown=True, model=LLAMA):
     part, zero = split(split_name), system in ("baseline", "baseline-conv")
-    llm = None if system in ("copy", "rules", "tools") else LLM(model, replay=system != "react")
+    llm = None if system in ("copy", "rules", "tools") else LLM(model, replay=True)
     no_kg = system == "copy" or zero
     kg = None if no_kg else without_llm(Corpus().freq) if system == "tools" else KG.load(kg_version)
     second = kg_version.startswith(("team", "seed2"))    # graphs of the second agent: unknown words are analysed on the spot
     spot = system == "rules" and unknown and second
     freq = Corpus(full=spot).freq if spot or system == "v4" else None
-    name = system if no_kg else f"{system}-{kg_version}" + "-graphonly" * (second and not spot)
+    label = "react-native" if system == "react" else system       # the first version, "react", wrote its calls as text
+    name = system if no_kg else f"{label}-{kg_version}" + "-graphonly" * (second and not spot)
     name += (f"@{llm.model.split('/')[-1]}" if llm else "") + (f"-bs{bs}" if llm and bs != 15 else "")      # 15 sentences by default
     react = lemmatise_react(part, llm, kg, kg_version) if system == "react" else None
 

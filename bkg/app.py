@@ -6,11 +6,10 @@ from .corpus import Corpus, norm
 from .evaluate import lemmatise, lemmatise_targeted
 from .kg import DEFAULT, KG
 from .llm import LOG, LLM
-from .react import solve_all
+from .react import recorded, solve_all
 
 kg = KG.load()
 freq = Corpus(full=bool(kg.examined)).freq       # the counts that the graph was built with
-REACT = f"{LOG}/react_v3.3-llama8b.jsonl"        # recorded runs of the ReAct agent
 
 
 def tokenise(sentence):
@@ -60,20 +59,17 @@ def traces(words):
              ", ".join(l for l, _ in kg.lookup(w)) or "(no link)"] for w in wanted if (d := DECISIONS.get(w))]
 
 
-def recorded(word):
-    """Last run of the ReAct agent on this word in the logs, if any."""
-    runs = map(json.loads, open(REACT, encoding="utf-8")) if os.path.exists(REACT) else []
-    return next(((r["lemma"], r["steps"], r["sentence"]) for r in reversed(list(runs)) if norm(r["word"]) == norm(word)), None)
-
-
 def watch(word, sentence):
+    word, sentence = word.strip(), sentence.strip() or word.strip()
     try:
-        lemma, steps = solve_all([(word.strip(), sentence or word)])[0]
+        lemma, steps = solve_all([(word, sentence)], LLM())[0]
     except SystemExit as e:                      # no key or no credit: show a recorded run instead
-        if not (past := recorded(word.strip())):
+        runs = {**recorded("v3.3-llama8b"), **recorded()}
+        run = runs.get((word, sentence)) or next((r for (w, _), r in runs.items() if norm(w) == norm(word)), None)
+        if not run:
             raise gr.Error(str(e))
-        lemma, steps, seen_in = past
-        gr.Info(f"{e} Showing a recorded run, for the sentence: {seen_in}")
+        lemma, steps = run["lemma"], run["steps"]
+        gr.Info(f"{e} Showing a recorded run, for the sentence: {run['sentence']}")
     return lemma, [[n, s.get("thought", ""), s.get("tool", "(answer)"),
                     json.dumps(s.get("args", s.get("lemma", "")), ensure_ascii=False), s.get("observation", "")]
                    for n, s in enumerate(steps, 1)]
@@ -89,8 +85,8 @@ with gr.Blocks(title="Breton morphological KG") as demo:
         w = gr.Textbox(label="Word", value="gontadenn")
         ws = gr.Textbox(label="Sentence", value="Lennet he devoa ur gontadenn d'he bugel")
         wl = gr.Textbox(label="Lemma")
-        wt = gr.Dataframe(headers=["step", "thought", "tool", "arguments", "observation"], wrap=True,
-                          column_widths=["8%", "30%", "14%", "18%", "30%"])
+        wt = gr.Dataframe(headers=["step", "thought", "tool", "arguments", "observation"], wrap=True, max_height=900,
+                          column_widths=["8%", "26%", "18%", "18%", "30%"])
         gr.Button("Run the agent (without an API key: recorded runs, e.g. gontadenn, gompren, ket)").click(watch, [w, ws], [wl, wt])
     with gr.Tab("Explore the graph"):
         l = gr.Textbox(label="Lemma", value="bezañ")
@@ -102,4 +98,4 @@ with gr.Blocks(title="Breton morphological KG") as demo:
         gr.Button("Load").click(traces, n, o3)
 
 if __name__ == "__main__":
-    demo.launch(server_name="0.0.0.0", server_port=7860)
+    demo.launch()                                # port 7860, or the next free one

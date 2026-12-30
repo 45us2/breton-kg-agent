@@ -8,15 +8,15 @@
     translate  Breton to French with Llama and a dictionary looked up with or without the graph
     analyse    tables of the report: confidence intervals, one role or three, comparison with Apertium
     react      ReAct agent (the LLM chooses its own tools through MCP), on dev and dev2
-    all        everything but react
+    all        everything
 
-Every answer of the models is in logs/ and is replayed: these stages need no API key and cost nothing. Only react sends new
-requests. To run everything again, move logs/ away first and put an OpenRouter key in .env.
+Every answer of the models is in logs/ and is replayed: this needs no API key and costs nothing. To send the requests again,
+move logs/ away first and put an OpenRouter key in .env.
 """
 import subprocess, sys
 import bkg                                                      # loads .env
 
-STAGES = ("first", "team", "baselines", "translate", "analyse")
+STAGES = ("first", "team", "baselines", "translate", "analyse", "react")
 FIRST = "v3.3-llama8b"
 
 
@@ -58,7 +58,7 @@ def run(stage):
 
 
 stage = sys.argv[1] if len(sys.argv) == 2 else ""
-if stage not in STAGES + ("react", "all"):
+if stage not in STAGES + ("all",):
     sys.exit(__doc__)
 for s in STAGES if stage == "all" else (stage,):
     run(s)

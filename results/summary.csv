@@ -142,3 +142,5 @@ time,system,split,model,accuracy,correct,words
 2026-12-30 13:12,baseline-conv@llama-3.1-8b-instruct-bs1,held,meta-llama/llama-3.1-8b-instruct,0.4501,2138,4750
 2026-12-30 13:12,baseline-conv@gpt-5,held,openai/gpt-5,0.9303,4419,4750
 2026-12-30 13:12,baseline@llama-3.1-8b-instruct,test,meta-llama/llama-3.1-8b-instruct,0.6128,1654,2699
+2026-12-30 17:14,react-native-v3.3-llama8b@llama-3.1-8b-instruct,dev,meta-llama/llama-3.1-8b-instruct,0.8269,215,260
+2026-12-30 17:20,react-native-v3.3-llama8b@llama-3.1-8b-instruct,dev2,meta-llama/llama-3.1-8b-instruct,0.7644,438,573

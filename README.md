@@ -13,10 +13,10 @@ Python 3.10 or later.
 ```bash
 pip install -r requirements.txt
 python -m bkg.app             # web interface: http://localhost:7860
-python run.py all             # replays every experiment except ReAct, in about two minutes
+python run.py all             # replays every experiment, in about two minutes
 ```
 
-No API key is needed: every answer of the models is in `logs/` and is replayed. Only the two dictionaries of Apertium are downloaded, the first time. To send new requests, copy `.env.example` to `.env` and put an OpenRouter key in it.
+No API key is needed: every answer of the models is in `logs/` and is replayed. Only the two dictionaries of Apertium are downloaded, the first time. To send new requests, copy `.env.example` to `.env` and put an OpenRouter key in it, or the address of another OpenAI-compatible server (vLLM, Ollama...).
 
 With Docker (web interface):
 
@@ -62,7 +62,8 @@ A lemma must be one of the candidates, or be attested in the corpus and share th
 | `python run.py baselines` | Llama and GPT-5 zero-shot, with and without the conventions of the treebank |
 | `python run.py translate` | Breton to French with a dictionary, looked up with or without the graph |
 | `python run.py analyse` | Confidence intervals, one role or three, coverage, comparison with Apertium |
-| `python run.py react` | ReAct agent, which chooses its own tools through MCP. Sends new requests |
+| `python run.py react` | ReAct agent, which chooses its own tools through MCP, with native tool calling |
+| `python -m bkg.react gontadenn "Lennet he devoa ur gontadenn d'he bugel"` | The ReAct agent on one word, step by step. A new word needs an API key |
 | `python -m unittest discover tests` | Tests |
 
 Splits (the treebank has a single file): dev = sentences 0–49, test = 50–249, check = 250–299, dev2 = 300–399, held = 400–883. The agents were designed on dev, check and dev2, then scored once on test and held.
@@ -91,7 +92,7 @@ Tools: `lemmatise`, `lookup`, `forms_of`, `demutate`, `verb_candidates`, `plural
 | `logs/` | Every LLM call, every decision of the agents, every step of the ReAct agent |
 | `results/` | Predictions for each sentence, and `summary.csv` with one line per run |
 
-`logs/` and `results/` also keep the runs of the earlier versions of the first agent (v2 to v3.2), described in the report. Their code is in the history of the repository (commit 3985e5f).
+`logs/` and `results/` also keep the runs of the earlier versions of the first agent (v2 to v3.2) and of the first ReAct agent, which wrote its calls as text. Their code is in the history of the repository (commits 3985e5f and 8b38c4d).
 
 ## Sources
 

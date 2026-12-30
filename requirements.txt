@@ -2,5 +2,6 @@ openai>=1.40,<4
 networkx>=3.2,<4
 datasets>=2.19,<6
 mcp>=1.2,<2
-gradio>=4.40,<7
+gradio>=5,<7
+certifi
 sacrebleu>=2.3,<3

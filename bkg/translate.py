@@ -5,7 +5,7 @@ tad 'père' is. What changes between the systems is only how each word is turned
 
   none   the sentence alone
   form   dictionary, looked up with the form as it is written
-  rules  dictionary, looked up with the lemma given by the hand-written part of the graph (seed 2)
+  rules  dictionary, looked up with the lemma given by the predefined part of the graph (seed 2)
   tools  dictionary, looked up with the lemma of the graph built without the LLM
   graph  dictionary, looked up with the lemma of the second agent's graph
   gold   dictionary, looked up with the treebank's lemma (upper bound)

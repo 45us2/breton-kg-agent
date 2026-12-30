@@ -1,7 +1,7 @@
 """Lemmatisation systems and evaluation on UD_Breton-KEB splits.
 
     python -m bkg.evaluate --system rules --split held               # final graph, no API key
-    python -m bkg.evaluate --system rules --split test --kg seed     # hand-written rules only
+    python -m bkg.evaluate --system rules --split test --kg seed     # predefined rules only
     python -m bkg.evaluate --system baseline --split test --bs 1
 
 Systems:

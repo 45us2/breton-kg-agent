@@ -2,6 +2,8 @@
 
 An agent running on Llama 3.1 8B reads Breton Wikipedia and helps to build a morphological knowledge graph: form → lemma links, each with the rule that explains it and its origin (grammar, treebank conventions or agent). The graph lemmatises Breton without calling the model again. Every graph is also built without the model, to measure what the model adds.
 
+The [article](docs/article.pdf) gives the main results, and the [report](docs/report.pdf) the successive versions and the choices made.
+
 M2 TAL, Université Paris Cité, *AI Agents* final project (L. Jourdain), Enzo Dos Reis Batista, December 2026.
 
 ## Install and run
@@ -39,7 +41,7 @@ docker run -p 7860:7860 breton-kg
 | Second agent with the proposer alone | 86.7% | 87.3% |
 | **Second agent (final graph)** | **86.6%** | **87.3%** |
 
-The graph is much better than the model that helped to build it, but most of its value comes from the rules, the hand-written seed and the corpus. The model adds two points when the tools are limited, and nothing significant to the final graph.
+The graph is much better than the model that helped to build it, but most of its value comes from the rules, the predefined seed and the corpus. The model adds two points when the tools are limited, and nothing significant to the final graph.
 
 ## How the final graph is built (`bkg/team.py`)
 
@@ -78,12 +80,13 @@ Tools: `lemmatise`, `lookup`, `forms_of`, `demutate`, `verb_candidates`, `plural
 
 | Path | Content |
 | --- | --- |
-| `bkg/rules.py`, `bkg/tools.py`, `bkg/corpus.py` | Hand-written rules and tables; tools; data and splits |
+| `bkg/rules.py`, `bkg/tools.py`, `bkg/corpus.py` | Predefined rules and tables; tools; data and splits |
 | `bkg/agent.py`, `bkg/team.py`, `bkg/react.py` | First agent; second agent; ReAct agent |
 | `bkg/kg.py` | Knowledge graph |
 | `bkg/evaluate.py`, `bkg/analyse.py`, `bkg/reference.py`, `bkg/translate.py` | Systems and scores; analyses; comparison with Apertium; translation |
 | `bkg/llm.py` | LLM client: every call is logged and can be replayed |
 | `bkg/app.py`, `bkg/mcp_server.py` | Web interface; MCP server |
+| `docs/` | Article and report |
 | `data/` | Gold data, corpus (3,000 articles), word counts of the full corpus, graphs |
 | `logs/` | Every LLM call, every decision of the agents, every step of the ReAct agent |
 | `results/` | Predictions for each sentence, and `summary.csv` with one line per run |

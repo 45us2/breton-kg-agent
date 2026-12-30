@@ -1,4 +1,4 @@
-"""Hand-written seed knowledge.
+"""Predefined seed knowledge.
 
 Mutations, endings and paradigms: standard Breton grammar. Lemma conventions (an, un, prpers, indirect): the KEB treebank's
 own choices, noted on the dev sentences; the UD guidelines for Breton do not describe them."""

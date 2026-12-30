@@ -16,7 +16,7 @@ class KG:
 
     @classmethod
     def seed(cls, full=False):
-        """Hand-written knowledge. full=True adds the full verb tables, irregular plurals and conventions of the second agent."""
+        """Predefined knowledge. full=True adds the full verb tables, irregular plurals and conventions of the second agent."""
         kg = cls()
         for lemma, forms in PARADIGMS.items():
             for f in forms.split(","):
@@ -39,7 +39,7 @@ class KG:
 
     @classmethod
     def load(cls, version=DEFAULT):
-        """version: "seed" or "seed2" (hand-written part of the first and second agent) or the tag of a saved agent graph.
+        """version: "seed" or "seed2" (predefined part of the first and second agent) or the tag of a saved agent graph.
         A wrong tag is an error."""
         if version in ("seed", "seed2"):
             return cls.seed(full=version == "seed2")
